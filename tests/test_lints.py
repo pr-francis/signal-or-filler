@@ -1,4 +1,4 @@
-"""Linear Thompson sampling (experiment G, PROTOCOL.md §9.1): numerical and behavioural checks."""
+"""Linear Thompson sampling: numerical and behavioural checks."""
 import json
 
 import numpy as np

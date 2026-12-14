@@ -1,4 +1,4 @@
-"""L1: rule-based library detection and the 14-d context vector x(q) (Tech Spec §3)."""
+"""L1: rule-based library detection and the 14-d context vector x(q)."""
 from __future__ import annotations
 
 import math

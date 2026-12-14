@@ -1,4 +1,4 @@
-"""Common bandit interface (Tech Spec §5): select(x), update(x, arm, reward), greedy(x), state(), load()."""
+"""Common bandit interface: select(x), update(x, arm, reward), greedy(x), state(), load()."""
 from __future__ import annotations
 
 from typing import Any

@@ -2,7 +2,7 @@
 
 Tasks are joined transitively when they share an origin root, an identical question, an identical
 question after collapsing whitespace, or any stored model prompt. Folds deal whole groups round-robin
-after shuffling them within each library (Gate Protocol §2.1). Nothing here reads an outcome.
+after shuffling them within each library. Nothing here reads an outcome.
 """
 from __future__ import annotations
 
@@ -140,7 +140,7 @@ def load_closure(con: sqlite3.Connection) -> dict[str, Any]:
 
 def deal_folds(group_labels: list[str], group_library: dict[str, str], k: int, rng: np.random.Generator) -> dict[str, int]:
     """Whole groups shuffled within each library (sorted library order) and dealt round-robin with a
-    running offset, as Gate Protocol §2.1 and the historical routing analysis A1."""
+    running offset across libraries."""
     fold, offset = {}, 0
     for L in sorted(set(group_library[g] for g in group_labels)):
         gs = sorted((g for g in group_labels if group_library[g] == L), key=label_key)

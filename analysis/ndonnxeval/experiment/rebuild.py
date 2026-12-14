@@ -3,7 +3,7 @@
 The first run built its prompts with a rule that skips a passage whose body equals the body of a passage
 already taken.  A corpus unit without a docstring has an empty body, so every such unit after the first
 was skipped as a duplicate, and the arms ``D``, ``O`` and ``O_all`` held one signature-only passage at
-most (``EXPERIMENT_NOTE_2026-12-03.md``).  The rebuilt run is described in ``EXPERIMENT_REBUILD_2026-12-03.md``.
+most. The rebuilt run preserves distinct signatures even when their docstrings are empty.
 
 Nothing of the bound code is edited.  This module runs the bound ``hosted_bridge.run_hosted_prepare`` and,
 for the time of that one call, hands the bound ``prepare.prepare_experiment`` three corrected things:

@@ -108,33 +108,39 @@ def ds1000(tables, figures):
     ]:
         check(n_stats.holm([r[key]["p_signflip"] for r in records.values()]), [ref[m] for m in MODELS], key)
 
-    tables["1"] = [["Arm", "Real (%)", "Filler (%)", "Real - filler (pp) [95% CI]"]]
+    tables["1"] = [["Arm", "Retrieved (%)", "Placebo (%)", "Retrieved - placebo (pp) [95% CI]"]]
     tables["2"] = [
         [
             "DS-1000 contrast",
             *[f"{label} (A0 {post[m]['A0_passes'] / 10:.1f}%) [95% CI]" for m, label in MODELS.items()],
         ]
     ]
-    for key, title in [("content", "Average pass rate, real - filler"), ("room", "Hindsight coverage, real - filler")]:
+    for key, title in [
+        ("content", "Average pass rate, retrieved - placebo"),
+        ("room", "Hindsight coverage, retrieved - placebo"),
+    ]:
         tables["2"].append([title, *(ci(r[key]) for r in records.values())])
     gates = [ci([r["gate"]["H_ctx_star_pp"], *r["gate"]["ci_pp"]]) for r in records.values()]
     tables["2"].append(["Held-out selection, library rule - fixed arm", *gates])
-    tables["3"] = [["Policy", "Model", "Estimate [95% CI]"]]
-    for i, label in enumerate(MODELS.values()):
-        tables["3"].append(["Library rule" if not i else "", label, gates[i]])
+    tables["3"] = [["Policy", "Model", "Fixed", "Estimate [95% CI]"]]
+    for i, (model, label) in enumerate(MODELS.items()):
+        gate = records[model]["gate"]
+        fixed = round(gate["n"] * gate["L0_star"])
+        tables["3"].append(["Library rule" if not i else "", label, fixed, gates[i]])
     primary = load(paths.CONTROLS / "part_a/results.json")["primary"]
     for name in ("Zero-shot router", "Concatenate-All"):
-        tables["3"].append([name, "7B", ci(primary["N: " + name])])
+        row = primary["N: " + name]
+        tables["3"].append([name, "7B", round(row["n"] * row["b_mean"]), ci(row)])
 
     tables["D1"] = [
         [
             "Model",
             "Arm",
-            "Pass % R / P",
-            "Real - Filler [95% CI]",
+            "Pass % Retrieved / Placebo",
+            "Retrieved - placebo [95% CI]",
             "Holm p",
-            "Real - A0 [95% CI]",
-            "Filler - A0 [95% CI]",
+            "Retrieved - A0 [95% CI]",
+            "Placebo - A0 [95% CI]",
         ]
     ]
     labels = [
@@ -151,24 +157,24 @@ def ds1000(tables, figures):
     ]
     tables["D2"] = [["Comparison", *(f"{m} [95% CI]" for m in MODELS.values())], *[[x] for x in labels]]
     labels = [
-        "Arms per menu (K)",
+        "Arms per set (J)",
         "Baseline failures",
-        "Rescue partition",
-        "Baseline passes (A)",
-        "Breakage partition",
+        "Rescue partition (Retrieved only / Placebo only / Both / Neither)",
+        "Baseline passes (N0)",
+        "Breakage partition (Retrieved only / Placebo only / Both / Neither)",
         "Rescued tasks (U_R / U_P)",
         "Extra passes on rescued tasks (E_R / E_P)",
-        "Distinct broken tasks (R / P)",
+        "Distinct broken tasks (Retrieved / Placebo)",
         "Broken cells (B_R / B_P)",
         "Passing cells (T_R / T_P)",
         "(E_R-E_P)-(B_R-B_P)",
         "T_R-T_P",
         "Difference (pp)",
-        "Pooled Real - A0",
-        "Pooled Filler - A0",
+        "Pooled Retrieved - A0",
+        "Pooled Placebo - A0",
     ]
     tables["D4"] = [["DS-1000", *MODELS.values()], *[[x] for x in labels]]
-    figures["2"] = [["y", "rescues", "extra_passes", "negative_breaks", "net"]]
+    figures["3"] = [["y", "rescues", "extra_passes", "negative_breaks", "net"]]
     tables["D5"] = [["Pair", "Source", "k", *MODELS.values()]]
     for j, name in enumerate(ARMS, 1):
         tables["D5"].append([f"R_{j},P_{j}", *name.split()])
@@ -198,7 +204,7 @@ def ds1000(tables, figures):
         for row, value in zip(tables["D2"][1:], [*comp["sensitivities"], comp["gd"]], strict=True):
             row.append(ci(value))
         cells, changes = accounting(post[m], audit["public"][m], rec)
-        figures["2"].append([50 + 36 * i, *changes])
+        figures["3"].append([50 + 36 * i, *changes])
         for row, value in zip(tables["D4"][1:], cells, strict=True):
             row.append(value)
         for j, row in enumerate(tables["D5"][1:], 1):
@@ -293,7 +299,8 @@ def whole_document(tables, fast):
         return [100 * diff.mean(), *np.percentile(100 * draws, [2.5, 97.5])]
 
     estimates = {}
-    for item in load(root / "summary.json")["table"]:
+    summary = load(root / "summary.json")["table"]
+    for item in summary:
         name = item["policy"]
         values = interval(outcomes(rows, name) - fixed)
         np.testing.assert_allclose(values, item["vs_best_fixed_pp"], atol=1e-9)
@@ -303,7 +310,8 @@ def whole_document(tables, fast):
         np.testing.assert_allclose(values, item["vs_best_fixed_pp"], atol=1e-9)
         if item["policy"] == "FI supervised +R":
             print("Extended logistic vs fixed:", ci(values))
-    tables["3"].append(["Logistic router", "7B", estimates["FI supervised"]])
+    fixed_rate = next(item["pass"] for item in summary if item["policy"] == "FI best fixed")
+    tables["3"].append(["Logistic router", "7B", round(len(data.pids) * fixed_rate), estimates["FI supervised"]])
     tables["D7"] = [
         ["Policy", "All labels [95% CI]", "Uniform log [95% CI]", "One pass [95% CI]", "Ten passes [95% CI]"]
     ]
@@ -321,7 +329,7 @@ def embeddings(tables):
     for i, (model, label) in enumerate(MODELS.items()):
         row = load(paths.DS1000 / f"analysis/{model}_router.json")["router_minus_best_fixed"]
         tables["D8"].append([label, f"{round(1000 * row['a_mean'])} / {round(1000 * row['b_mean'])}", ci(row)])
-        tables["3"].append(["Embedding router" if not i else "", label, ci(row)])
+        tables["3"].append(["Embedding router" if not i else "", label, round(row["n"] * row["b_mean"]), ci(row)])
     synthetic = routers.synthetic_benchmark(variants=("orig_std_c01_10",))
     print(
         f"Synthetic oracle {synthetic['params']['oracle_gain_pp']:+.2f} pp, orig_std_c01_10",
@@ -347,9 +355,12 @@ def controls(tables, figures):
         check(value, expected[key], key)
     audit = strata.compute_audit(strata.read_jsonl(root / "prep/retrieval.jsonl"), scores, expected)
     groups = [list(audit["strata"][k]["primary_arm_minus_no_retrieval"].values()) for k in strata.STRATUM_NAMES]
-    tables["4"] = [["Arm", "Tokens", "R / B", "Estimate [95% CI]"]]
+    tables["4"] = [["Arm", "Tokens", "Resc. / Brk.", "Estimate [95% CI]"]]
     tables["E1"] = [
-        ["Arm", "Tokens", "R / B", "All 586 [95% CI]", "Holm p", "HumanEval (162) [95% CI]", "MBPP (424) [95% CI]"]
+        [
+            "Arm", "Tokens", "Resc. / Brk.", "All 586 [95% CI]", "Holm p",
+            "HumanEval (162) [95% CI]", "MBPP (424) [95% CI]",
+        ]
     ]
     figures["E1"] = [["y", "marker", "estimate_pp", "lo_pp", "hi_pp", "holm"]]
 
@@ -428,6 +439,13 @@ def ndonnxeval(tables):
     data = load(paths.NDONNX / "summary.json")
     order = "O_all-OP_all O-OP D-P D-A0 O-A0 O_all-A0 O_all-OP_same O_all-O OP_all-A0 OP-A0 P-A0 OP_same-A0".split()
     tables["5"] = [["Model", "Contrast", "Estimate [95% CI]"]]
+    contrasts = {
+        "O_all-OP_all": "Ref. docs - placebo",
+        "O_all-A0": "Ref. docs - no retr.",
+        "OP_all-A0": "Ref. placebo - no retr.",
+        "D-P": "Starter docs - placebo",
+        "D-A0": "Starter docs - no retr.",
+    }
     for number, run in [("C1", "first"), ("C2", "rebuilt")]:
         tables[number] = [["Model", "Contrast", "Rescue / break", "Estimate [Task 95% CI]", "Family 95% CI", "p"]]
         for m in ("7B", "14B"):
@@ -442,8 +460,8 @@ def ndonnxeval(tables):
                     [m if not j else "", key, f"{x} / {y}", ci(r["pp"]), f"[{lo},{hi}]", probability(p)]
                 )
             if run == "rebuilt":
-                for j in (0, 5, 8, 2, 3):
-                    tables["5"].append([m if not j else "", order[j], ci(rows[order[j]]["pp"])])
+                for j, (key, label) in enumerate(contrasts.items()):
+                    tables["5"].append([m if not j else "", label, ci(rows[key]["pp"])])
     tables["C3"] = [["Arm", "Tokens", "7B", "14B", "Same"]]
     same = data["repeat"]["7B"]["tasks_with_the_same_prompt_in_both_runs"]
     for arm in "A0 D P O OP O_all OP_all OP_same".split():
@@ -456,7 +474,7 @@ def ndonnxeval(tables):
 def write_results(tables, figures):
     out = paths.ROOT / "build"
     out.mkdir(exist_ok=True)
-    result = {"tables": {k: tables[k] for k in ORDER}, "figures": {k: figures[k] for k in ("1", "2", "B1", "E1")}}
+    result = {"tables": {k: tables[k] for k in ORDER}, "figures": {k: figures[k] for k in ("1", "3", "B1", "E1")}}
     lines = ["# Paper tables and figure coordinates", "", "Intervals are 95% confidence intervals.", ""]
     for group, blocks in result.items():
         for number, rows in blocks.items():

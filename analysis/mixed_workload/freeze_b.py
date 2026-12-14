@@ -120,7 +120,7 @@ def cmd_prompts(_args) -> None:
     cfg = load_config(MODEL_FILE)
     model, tok, params = model_identity(cfg), model_tokenizer(cfg), decode_params(cfg)
     limits = cfg["pipeline"]["truncation"]
-    # the decode hash names this part's own contract and extraction rule, so a part B prompt can never
+    # the decode hash names this part's own contract and extraction rule, so a control prompt can never
     # share a hash with a DS-1000 prompt of the same text
     dh = "w-b-" + sha_bytes(json.dumps({"decode": params, "contract": contract_b.CONTRACT,
                                         "system_sha256": sha_bytes(contract_b.SYSTEM.encode()),

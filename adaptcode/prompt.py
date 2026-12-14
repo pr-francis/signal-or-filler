@@ -1,4 +1,4 @@
-"""Prompt template v1, snippet truncation (Tech Spec §8.2) and prompt building."""
+"""Prompt template v1, snippet truncation and prompt building."""
 from __future__ import annotations
 
 import json

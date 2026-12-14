@@ -1,4 +1,4 @@
-"""Bandit algorithms (Tech Spec §5). All share select / update / greedy / state / load."""
+"""Bandit algorithms. All share select / update / greedy / state / load."""
 from bandits.linucb import LinUCB
 from bandits.ts import CTS
 

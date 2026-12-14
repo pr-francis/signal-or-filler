@@ -1,4 +1,4 @@
-"""Linear Thompson sampling with disjoint per-action models (Agrawal and Goyal, 2013), experiment G.
+"""Linear Thompson sampling with disjoint per-action models (Agrawal and Goyal, 2013).
 
 Per action a: precision B_a = lam I + sum x x', f_a = sum r x, posterior mean mu_a = B_a^-1 f_a. A draw is
 theta = mu_a + v L z with L L' = B_a^-1 and z standard normal; the action with the highest x' theta is

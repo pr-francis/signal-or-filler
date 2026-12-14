@@ -32,7 +32,7 @@ def write_json(path: Path, value) -> None:
 
 
 def read_jsonl(path: Path) -> list[dict]:
-    # newline only: str.splitlines() would split inside strings at U+2028 (N's amendment 1)
+    # newline only: str.splitlines() would split inside strings at U+2028
     return [json.loads(line) for line in path.read_text(encoding="utf-8").split("\n") if line.strip()]
 
 
@@ -112,7 +112,7 @@ def cmd_score(args) -> None:
 
 # analysis
 def contrast(cells: dict, tasks: list[dict], a: str, b: str) -> dict:
-    """a minus b over the tasks, by E's statistics (whole library groups, seed 20261026). A pair whose two
+    """a minus b over the tasks, with grouped resampling (whole library groups, seed 20261026). A pair whose two
     modules are byte-identical counts as zero difference whether or not it was scored; any other pair
     without a score is left out of the estimate, listed, and the estimate is also given with each such pair
     counted for and against condition a."""

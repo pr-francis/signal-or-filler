@@ -163,7 +163,7 @@ def condition_units(qs: list[dict]) -> dict[str, dict[str, list[dict]]]:
 
 
 def make_database(path: Path, cfg: dict) -> sqlite3.Connection:
-    """A new database for the model: the problems without their reference code, the arms of section 6."""
+    """A new database for the model: the problems without their reference code, the model-specific arms."""
     from adaptcode.db import connect
     from adaptcode.pipeline import init_db
     if path.exists():

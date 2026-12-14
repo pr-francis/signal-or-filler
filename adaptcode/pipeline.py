@@ -41,7 +41,7 @@ def problems(con: sqlite3.Connection) -> list[sqlite3.Row]:
 
 def build_retrievals(con: sqlite3.Connection, cfg: dict[str, Any], log=print, arm0_only: bool = False) -> int:
     """Cache top-5 per (problem, source); the k=1 arm is the first of the same ranking. `arm0_only` caches
-    only the no-retrieval arm (experiment F's drafts) and loads no index."""
+    only the no-retrieval arm and loads no index."""
     from adaptcode.index import SourceRetriever, available_sources
 
     srcs = [] if arm0_only else available_sources(cfg)
@@ -113,7 +113,7 @@ def build_prompts(con: sqlite3.Connection, cfg: dict[str, Any], out_path: Path, 
 
 
 def ingest(con: sqlite3.Connection, gen_path: Path, log=print) -> dict[str, int]:
-    """First stored generation per (prompt_hash, model_id, sample_idx) is permanent (§6)."""
+    """First stored generation per (prompt_hash, model_id, sample_idx) is permanent."""
     frozen = get_config(con, "frozen_model_id")
     stats = {"inserted": 0, "already_cached": 0, "unknown_prompt": 0, "refused_fake": 0}
     with open(gen_path, encoding="utf-8") as fh:
@@ -176,7 +176,7 @@ def execute(con: sqlite3.Connection, cfg: dict[str, Any], slots: int | None = No
     t0 = time.time()
 
     def on_result(key, res):
-        if res["error_type"] == INFRA:   # no reward observed != reward 0 (§8.4)
+        if res["error_type"] == INFRA:   # no reward observed != reward 0
             stats["infra_skipped"] += 1
             log(f"infra failure for {key[:2]}: {res['stderr_tail'][-300:]}")
             return

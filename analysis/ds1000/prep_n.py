@@ -104,7 +104,7 @@ def cmd_passages(_args) -> None:
     WORK.mkdir(parents=True, exist_ok=True)
     report = {"max_chars": part_e.MAX_CHARS, "libraries": list(core.LIBRARIES), "sources": {}}
 
-    # documentation: R Part E's passages, with the library of the page's document id
+    # documentation: the passages from `part_e.py`, with the library of the page's document id
     started = time.monotonic()
     ids, _texts, _urls = part_e.load_pages(config())
     arr = part_e.load_passages()

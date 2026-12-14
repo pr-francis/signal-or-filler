@@ -1,1 +1,1 @@
-"""Experiment G: grouped routing comparisons on the existing seven-action matrix."""
+"""Grouped routing comparisons on the existing seven-action matrix."""

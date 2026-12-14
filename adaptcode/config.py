@@ -1,4 +1,4 @@
-"""Configuration loading and the cache-key hashes of Tech Spec §6."""
+"""Load configurations and compute cache keys for prompts and generations."""
 from __future__ import annotations
 
 import hashlib
@@ -13,7 +13,7 @@ from adaptcode import paths
 
 DEFAULT_CONFIG = paths.CONFIGS / "ds1000.yaml"
 
-# Spec §2 arm table. arm 7 (Concatenate-All) is not built in the demo.
+# Arm 7 (Concatenate-All) is not built in the demo.
 ARMS: list[dict[str, Any]] = [
     {"arm_id": 0, "source": "none", "top_k": 0},
     {"arm_id": 1, "source": "docs", "top_k": 1},
@@ -58,7 +58,7 @@ def decode_params(cfg: dict[str, Any]) -> dict[str, Any]:
 
 
 def decode_hash(cfg: dict[str, Any]) -> str:
-    """sha256 over decoding params + the three frozen pipeline items (spec §6)."""
+    """sha256 over decoding params + the three frozen pipeline items."""
     from adaptcode.prompt import template_sha  # local import: avoids a cycle
 
     p = cfg["pipeline"]
@@ -76,7 +76,7 @@ def prompt_hash(model_id: str, dhash: str, full_prompt_text: str) -> str:
 
 
 def model_identity(cfg: dict[str, Any]) -> dict[str, Any] | None:
-    """The pinned build of a config whose model section names its revisions (experiment F), else None.
+    """The pinned build of a config whose model section names its revisions, else None.
     `provider_version` is the string the Colab notebook writes for that build."""
     m = cfg["model"]
     if "revision" not in m:

@@ -1,7 +1,7 @@
 """Resumable vLLM blinded-prompt generator for the NdonnxEval documentation check.
 
-Runs on a Colab GPU runtime (T4, L4, or A100) using the frozen model pins from
-EXPERIMENT_FREEZE.md (greedy decoding: temperature=0, top_p=1, max_tokens=512,
+Runs on a Colab GPU runtime (T4, L4, or A100) with pinned model revisions
+(greedy decoding: temperature=0, top_p=1, max_tokens=512,
 end-of-turn stop only). Reads only blinded `{prompt_hash, messages}` JSONL.GZ
 and writes `{prompt_hash, raw_response, model_id, prompt_tokens, gen_tokens,
 finish_reason}` JSONL plus its exact `merged_<model>.json` SHA-256 manifest.
@@ -87,7 +87,7 @@ def run_model(model_key: str, prompts_gz: Path, out_jsonl: Path, manifest_json: 
             "gpu_memory_utilization": pin["gpu_memory_utilization"],
             "seed": 0,
         }
-        # On 15 GiB T4 with 14B AWQ, cap concurrency/prefill just like Experiment N/U
+        # On 15 GiB T4 with 14B AWQ, cap concurrency/prefill as in the DS-1000 and GitChameleon runs
         if "T4" in gpu_name and model_key == "qwen-14b":
             llm_kwargs["max_num_seqs"] = 16
             llm_kwargs["max_num_batched_tokens"] = 2048

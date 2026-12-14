@@ -1,4 +1,4 @@
-# L1 library-detection rules (Tech Spec §3). Data, not code.
+# L1 library-detection rules.
 libraries: [numpy, pandas, scipy, sklearn, matplotlib, tensorflow, pytorch, other]   # one-hot order (features 1-8)
 
 # Rule 1: explicit imports. Top-level module name -> library label.
@@ -16,7 +16,7 @@ import_alias:
   torch: pytorch
   torchvision: pytorch
 
-# Fixed priority, most specific first (revision B).
+# Fixed priority, most specific first.
 priority: [tensorflow, pytorch, sklearn, matplotlib, scipy, pandas, numpy]
 
 # Benchmark-label normalisation (DS-1000 metadata, lower-cased, then this map).

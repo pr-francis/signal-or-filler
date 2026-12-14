@@ -1,4 +1,4 @@
-"""SQLite storage (subset of Tech Spec §7 plus a `prompts` table for the Colab hand-off)."""
+"""SQLite storage schema for DS-1000 prompts, generations and executions."""
 from __future__ import annotations
 
 import sqlite3
@@ -10,7 +10,7 @@ SCHEMA = """
 CREATE TABLE IF NOT EXISTS problems (
   problem_id   TEXT PRIMARY KEY,          -- 'ds1000/<Library>/q<library_problem_id>'
   ds1000_id    INTEGER,
-  library      TEXT NOT NULL,             -- normalised (§3): numpy, pandas, ...
+  library      TEXT NOT NULL,             -- normalised: numpy, pandas, ...
   prompt       TEXT NOT NULL,
   test_code    TEXT NOT NULL,             -- DS-1000 code_context
   reference_code TEXT,
@@ -31,7 +31,7 @@ CREATE TABLE IF NOT EXISTS retrievals (
   retrieval_ms   REAL,
   PRIMARY KEY (problem_id, arm_id)
 );
--- Prompts built locally and shipped to Colab (prompts.jsonl). Not in the spec schema.
+-- Prompts built locally and shipped to Colab (prompts.jsonl).
 CREATE TABLE IF NOT EXISTS prompts (
   prompt_hash  TEXT PRIMARY KEY,
   problem_id   TEXT NOT NULL REFERENCES problems,
@@ -61,7 +61,7 @@ CREATE TABLE IF NOT EXISTS generations (
 -- One row per experiment condition: the full prompt built for this problem, arm and sample. Written by
 -- the prompt builders for every condition, also when an identical prompt was already written for another
 -- problem or arm (they then share one generation). `execute` runs exactly this prompt's answer against
--- this problem's test. Not in the spec schema (correction of 2026-10-27, analysis/README.md).
+-- this problem's test.
 CREATE TABLE IF NOT EXISTS conditions (
   problem_id   TEXT NOT NULL REFERENCES problems,
   arm_id       INTEGER NOT NULL REFERENCES arms,

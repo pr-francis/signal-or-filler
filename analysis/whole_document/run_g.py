@@ -524,7 +524,7 @@ def estimate(
         fam.append({"a": a_, "b": b_, "diff_pp": mm})
         log(f"   {a_:28} minus {b_:28} {mm[0]:+6.2f} [{mm[1]:+6.2f}, {mm[2]:+6.2f}]")
 
-    # decision rules (section 8)
+    # decision rules
     fam_d = {(x["a"], x["b"]): x["diff_pp"] for x in fam}
     learn = [
         (a_, b_)

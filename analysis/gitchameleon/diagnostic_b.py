@@ -24,7 +24,7 @@ from adaptcode import paths  # noqa: E402
 
 from analysis.gitchameleon import u_core as core  # noqa: E402
 
-SEALED_FIELD = "name_of_class_or_func"          # fixed by the amendment; the only sealed field ever read
+SEALED_FIELD = "name_of_class_or_func"          # only sealed field read by the diagnostic
 OWNERS = ("operator", "evaluator")
 OUT = core.OUT / "diagnostic_b"
 WORK = core.WORK / "diagnostic_b"
@@ -33,7 +33,7 @@ MODELS = ("qwen-7b", "qwen-14b")
 TOP_K, UNIT_TOKENS = core.TOP_K, core.UNIT_TOKENS      # 3 units of at most 512 tokens, as condition D
 ATTEMPTS = 3
 MIN_NAMED = 150        # fewer tasks with a readable name: stop, the field is not what the schema says
-ROSTER_SIZE = 184      # U's frozen tasks; the assent covers these and no other dataset row
+ROSTER_SIZE = 184      # frozen GitChameleon tasks; the assent covers these and no other dataset row
 TIERS = ("exact", "suffix", "shortened")
 BASES = ("generated", "reuse_d", "no_b_prompt")
 # what the private condition map carries of a task's description, for the coverage counts of the analysis
@@ -65,7 +65,7 @@ def write_jsonl(path: Path, rows: list[dict]) -> str:
 
 # the seal
 def check_assent(record: dict) -> None:
-    """Both owners named, each with a date and a statement, for exactly this field and U's 184 tasks."""
+    """Both owners named, each with a date and a statement, for exactly this field and the 184 GitChameleon tasks."""
     if record.get("field") != SEALED_FIELD:
         raise SystemExit(f"the assent record is for field {record.get('field')!r}, not {SEALED_FIELD!r}")
     if record.get("roster_tasks") != ROSTER_SIZE:
@@ -116,7 +116,7 @@ def require_evaluator_side(marker: Path | None = None) -> None:
 
 
 def authorized_roster() -> list[str]:
-    """The example ids of U's frozen 184 tasks: E's roster, which must equal the tasks of U's frozen
+    """The example ids of the 184 frozen GitChameleon tasks: the roster must match the frozen
     condition map for both models. This list is the only authorization to read the sealed field."""
     ids = [str(row["example_id"]) for row in core.roster()]
     if len(ids) != ROSTER_SIZE or len(set(ids)) != ROSTER_SIZE:
@@ -163,7 +163,7 @@ def read_field(data: bytes, authorized: list[str]) -> tuple[dict[str, object], d
 
 
 def sealed_values() -> tuple[dict[str, object], dict]:
-    """The one sealed field, by example id, for U's 184 tasks and no other row, with the access counts.
+    """The one sealed field, by example id, for the 184 GitChameleon tasks and no other row, with the access counts.
     Nothing else of a dataset row leaves this function."""
     require_assent()
     require_evaluator_side()
@@ -266,7 +266,7 @@ def cut(text: str, tokenizer, limit: int = UNIT_TOKENS) -> tuple[str, int, int]:
 
 def task_units(value, row: dict, units: list[dict], passages: list[tuple[int, int, int]], texts: list[str],
                bodies: list[str], scores: dict[int, float], tokenizer) -> tuple[list[dict], dict]:
-    """B's units for one task, and a description that holds no name and no text."""
+    """Diagnostic units for one task, and a description that holds no name and no text."""
     names = api_names(value)
     qualified = [u["q"] for u in units]
     order = {"exact": 0, "suffix": 1, "shortened": 2, "none": 3}
@@ -449,14 +449,14 @@ def cmd_prompts(args) -> None:
 def prompt_rows(tasks: list[dict], units: dict[str, list[dict]], model_id: str, decode_hash: str, params: dict,
                 require: dict, count_tokens, hash_prompt, frozen: dict[str, tuple[str, str]] | None = None,
                 described: dict[str, dict] | None = None) -> tuple[list[dict], list[dict]]:
-    """B's prompt file and the condition map. The map holds one row for EVERY task, with its basis:
+    """The diagnostic prompt file and the condition map. The map holds one row for EVERY task, with its basis:
 
     generated     the task has units and its B prompt is new: one row in the prompt file;
     reuse_d       the task has units and its B prompt is byte-identical to its own frozen D prompt for this
                   model: no new prompt, the stored D answer and score stand in for B (REUSE_RULE);
-    no_b_prompt   the task has no unit. Its B prompt would be E's prompt itself, so its A0 answer stands in.
+    no_b_prompt   the task has no unit. Its B prompt would be the baseline prompt itself, so its A0 answer stands in.
 
-    A B prompt that equals any other frozen prompt of U, or the B prompt of another task, stops the build."""
+    A B prompt that equals any other frozen prompt in the original run, or the B prompt of another task, stops the build."""
     frozen = frozen or {}
     described = described or {}
     rows, cmap = [], []
@@ -507,7 +507,7 @@ def cmd_split(args) -> None:
 
 
 def cmd_record(args) -> None:
-    """The merge record of B's answers for a model, from the split folder after `pieces.py merge`: checksums
+    """The merge record of diagnostic answers for a model, from the split folder after `pieces.py merge`: checksums
     only. It is committed and pushed before any hidden test; `score` refuses otherwise."""
     require_assent()
     require_evaluator_side()
@@ -581,7 +581,7 @@ def scoring_inputs(model: str, with_answers: bool = True) -> tuple[list[dict], d
 
 
 def cmd_score(args) -> None:
-    """U's scoring rule on B's answers, with U's score cache, so that a module U
+    """GitChameleon scoring rule on diagnostic answers, with the same score cache, so that a module the evaluator
     already scored for the task is not scored again. Prints counts only."""
     from adaptcode.evaluation.conversation import accepted_module
     from adaptcode.evaluation.scoring import score as isolated_score
@@ -622,9 +622,9 @@ def cmd_score(args) -> None:
 
 # analysis
 def b_cells(u_scores: list[dict], b_scores: list[dict], cmap: list[dict]) -> dict:
-    """U's cells with B's beside them, by the condition map's explicit basis for each task:
+    """Original GitChameleon cells with diagnostic outcomes beside them, by the condition map's explicit basis for each task:
 
-    generated     B's own score row. If it is missing, the analysis stops: an A0 cell never fills that gap;
+    generated     the diagnostic score row. If it is missing, the analysis stops: an A0 cell never fills that gap;
     reuse_d       the task's stored D cell (REUSE_RULE), so B minus D is zero and B minus A0 is D minus A0;
     no_b_prompt   the task's A0 cell, so B minus A0 is zero and B minus D stays A0 minus D.
 

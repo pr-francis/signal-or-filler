@@ -24,7 +24,7 @@ FULL_DB = paths.ARTIFACTS / "full" / "adaptcode.db"
 N7B_CANARY = paths.ARTIFACTS / "ds1000" / "qwen-7b" / "canary.jsonl"
 MODEL_FILE = paths.MODELS / "qwen-7b.yaml"
 
-CA_STORED, CA_V2 = 7, 8                     # arm ids in W's database
+CA_STORED, CA_V2 = 7, 8                     # arm ids in the routing database
 CA_SOURCES = (("docs", 2), ("stackoverflow", 4), ("github", 6))   # the k = 5 arm of each source, in this order
 CA_PER_SOURCE = 2
 ROUTE_PARAMS = {"temperature": 0, "top_p": 1, "max_tokens": 16, "stop": []}
@@ -90,8 +90,8 @@ def stored_units() -> dict[str, list[dict]]:
 
 
 def v2_units(pids: list[str]) -> dict[str, list[dict]]:
-    """Arm 8: the first two units of each source from retriever v2 (N's private unit files, checked unit by
-    unit against N's committed record)."""
+    """Arm 8: the first two units of each source from retriever v2 (private DS-1000 units checked against
+    the saved retrieval record)."""
     public = {r["problem_id"]: r for r in map(json.loads, (ncore.OUT / "retrieval_v2.jsonl").read_text().splitlines())}
     out: dict[str, list[dict]] = {p: [] for p in pids}
     for source, _arm in CA_SOURCES:

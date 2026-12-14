@@ -1,5 +1,5 @@
 """Settings test of the 14B model on made-up prompts: which load settings start, survive the longest prompt,
-and how fast they answer the same 33 prompts (the one-unit, five-unit and long prompts of N's serving
+and how fast they answer the same 33 prompts (the one-unit, five-unit and long prompts of the DS-1000 serving
 check). Each variant is its own split with one batch of 33 prompts, run by the pinned runner in its own
 process; this script reads what the runs left behind and compares them with variant v0 (the working
 settings of the serving check).

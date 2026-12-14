@@ -18,7 +18,7 @@ def now() -> str:
 
 
 def engine_record() -> dict:
-    """The engine as it is now, beside the record that F's bundle pins, with the fields that differ."""
+    """The engine as it is now, beside the record that the environment bundle pins, with the fields that differ."""
     from adaptcode.evaluation.hashing import canonical, sha
     from adaptcode.evaluation import environments as cpu
     from adaptcode.evaluation.environments import engine
@@ -41,7 +41,7 @@ def engine_record() -> dict:
 
 
 def attest_one(row: dict) -> dict:
-    """Repeat F's per-image checks for one environment row of the bundle."""
+    """Repeat the per-image checks for one environment row of the bundle."""
     from packaging.utils import canonicalize_name
     from adaptcode.evaluation import environments as cpu
     from adaptcode.evaluation import gitchameleon as vp

@@ -1,16 +1,14 @@
-"""W part B's answer contract (preparation, not frozen): the complete-module contract of K's follow-up
-(`adaptcode/service/contracts.py`, `complete_module_v1`, on `main` at `3d78528`), adapted to the abstention
-control: the retrieved context of template v1 goes before the task, and no visible test is shown (evaluator:
-public task text and a mechanical signature, no hidden assertions). Extraction is the service's rule
-(`adaptcode/service/core.py` `extract_service_code`: the first ```python or unlabelled fence, unclosed fences
-run to the end, otherwise the raw text). The scorer runs the extracted module, then the task's own tests.
+"""Complete-module answer contract for the HumanEval and MBPP abstention control.
+
+Place retrieved context before the task and signature. The prompt contains no tests.
+Extract the first Python or unlabelled code fence, reading to the end if unclosed,
+or use the raw answer if unfenced. Run the module before the task's tests.
 """
 from __future__ import annotations
 
 from adaptcode.prompt import CONTEXT_BLOCK, CONTEXT_HEADER
 
 CONTRACT = "w_b_complete_module_v1"
-# K's MODULE_SYSTEM without its last sentence, which is about visible tests that part B does not show.
 SYSTEM = (
     "Solve the task as a complete, standalone Python 3.11 module using only the "
     "Python standard library. Include every required function definition and import, "

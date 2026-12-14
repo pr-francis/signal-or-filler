@@ -1,4 +1,4 @@
-"""Task D, runs inside the sandbox image (pinned library versions, no network): does each page in
+"""Run inside the sandbox image (pinned library versions, no network): does each page in
 CodeRAG-Bench's DS-1000 docs lists name something that exists under that path in our versions?
 
 A title like `sklearn.modules.generated...#sklearn.linear_model.ElasticNet` carries the exact path after

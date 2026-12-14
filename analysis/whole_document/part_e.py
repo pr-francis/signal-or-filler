@@ -18,7 +18,7 @@ text stays in the gitignored artifacts/whole_document/part_e/. From the reposito
     uv run --extra retrieval python -m analysis.whole_document.part_e passages
     uv run --extra retrieval python -m analysis.whole_document.part_e build-p
 
-For the comparison, put the authorized labels.csv in the private Part E work
+For the comparison, put the authorized labels.csv in the private retrieval work
 directory. Run feasibility-h, threads-h, run --retriever C, run --retriever P,
 project-h, then (if the projection allows it) build-h and run --retriever H.
 The last step is summarise. Add --extra onnx for encoder steps.
@@ -54,7 +54,7 @@ WORK = paths.ARTIFACTS / "whole_document" / "part_e"
 DB = paths.ARTIFACTS / "full" / "adaptcode.db"
 IMAGE = "adaptcode/ds1000-env:v2"
 
-MAX_CHARS = 1200             # passage length cap (section 8)
+MAX_CHARS = 1200             # passage length cap
 TOP_K = 5                    # returned units, as the control's 5-snippet action
 CAND = 50                    # P and dense candidates fused by H
 RRF_K = 60
@@ -68,7 +68,7 @@ ENC_DIM = 384
 ENC_PASSAGE_TOKENS = 256
 ENC_QUERY_TOKENS = 512
 ENC_QUERY_PREFIX = "Represent this sentence for searching relevant passages: "
-ENC_THREADS = 1              # amendment 4: 8 threads cost 2.5 times the CPU of 1 for identical vectors
+ENC_THREADS = 1              # Eight threads cost 2.5 times the CPU of 1 for identical vectors
 H_WORKERS = 2               # single-thread encoder processes run side by side for the build
 H_CHUNK = 4096              # passages tokenized and length-sorted together
 ENC_BATCH = 64
@@ -527,8 +527,8 @@ def cmd_threads_h(args, cfg) -> None:
 
 
 def cmd_project_h(args, cfg) -> None:
-    """Amendment 4's CPU rule, applied after the P build and the C and P runs: H is built only if the R
-    total stays within the ceiling with the encoder projection (1 thread) multiplied by the margin."""
+    """After running C and P, check whether hybrid retrieval fits the CPU budget.
+    Apply the safety margin to the single-thread encoder projection."""
     m8 = json.loads((RES / "part_e_feasibility_h.json").read_text())
     th = json.loads((RES / "part_e_h_threads.json").read_text())
     one = next(r for r in th["settings"] if r["threads"] == 1)

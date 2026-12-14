@@ -109,7 +109,7 @@ def _one_seed(args) -> dict:
 def replay(R: np.ndarray, key: np.ndarray, X: np.ndarray, fold: np.ndarray, eligible: np.ndarray,
            seeds: tuple = SEEDS, epochs: int = EPOCHS, n_keys: int | None = None, learners: tuple = LEARNERS,
            workers: int = 1) -> dict:
-    """The replay of section 6 over every seed and fold. `chosen[name]` has one row per seed and one column
+    """Replay over every seed and fold. `chosen[name]` has one row per seed and one column
     per request (-1 where the request is not eligible)."""
     if np.isnan(R[eligible]).any():
         raise ValueError("an eligible request lacks a verdict")
@@ -264,7 +264,7 @@ def estimate(rs: Resampler, v: np.ndarray, scope: str, scale: float = 1.0, level
 
 # claims
 def share_statement(lo: float, hi: float) -> str:
-    """Section 8: the no-retrieval share of a family with its two-sided 95 % interval."""
+    """The no-retrieval share of a family with its two-sided 95 % interval."""
     if lo > ABSTAIN_MIN:
         return "abstains"
     if hi < RETRIEVE_MAX:
@@ -287,7 +287,7 @@ def headline(control_abstain_lo: float, share_diff_lo: float, pinned_minus_a0_lo
 
 # analysis
 def completeness(R: np.ndarray, family: np.ndarray, population: np.ndarray, ids: list) -> dict:
-    """Section 2: a task missing any of its seven verdicts is left out and listed; a family with fewer than
+    """A task missing any of its seven verdicts is left out and listed; a family with fewer than
     98 % complete tasks is stopped."""
     complete = ~np.isnan(R).any(axis=1)
     out = {}
@@ -352,7 +352,7 @@ def analyse(data: dict, chosen: dict, fallback: np.ndarray, eligible: np.ndarray
             num, nb = rs.scope(p["tokens"], scope)
             den, db = rs.scope(rows["best_retrieval"]["tokens"], scope)
             block["token_ratio_to_best_retrieval"][scope] = {"value": num / den, "ci": interval(nb / db)}
-        # section 8
+        # Control abstention interval
         st = block["statements"]
         for fam in rs.parts:
             lo, hi = out["policies"][name][fam]["no_retrieval_share"]["ci"]
@@ -379,7 +379,7 @@ def analyse(data: dict, chosen: dict, fallback: np.ndarray, eligible: np.ndarray
 
 
 def withhold(result: dict, stopped: list) -> dict:
-    """Section 2: when a family has fewer than 98 % complete tasks, its rows, the stream rows and the
+    """When a family has fewer than 98 % complete tasks, its rows, the stream rows and the
     headline are not evaluable. The numbers stay in the record; every statement that touches a stopped
     family or the stream is replaced by "not evaluable", so that no claim is made from them."""
     if not stopped:
