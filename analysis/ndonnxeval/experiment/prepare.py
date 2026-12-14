@@ -122,7 +122,7 @@ def build_base_prompt(task: Mapping[str, Any]) -> list[dict[str, str]]:
 def build_context_prompt(
     base_messages: Sequence[Mapping[str, str]], selected: Sequence[Mapping[str, Any]]
 ) -> list[dict[str, str]]:
-    """Apply U's context header and block format without changing the base message."""
+    """Apply the GitChameleon context header and block format without changing the base message."""
     messages = [dict(message) for message in base_messages]
     if not selected:
         return messages
@@ -184,7 +184,7 @@ def reconstruct_u_donor_pools(
     expected_dataset_sha256: str | None = None,
     index_loader: Callable[[Path, int], Any] = u_core.load_index,
 ) -> dict[str, dict]:
-    """Reproduce U's top-three units and top-50 donor pools.
+    """Reproduce the GitChameleon top-three units and top-50 donor pools.
 
     The archive contains only documentation corpora and BM25 indexes.  The pinned
     GitChameleon JSONL supplies visible query fields, never solutions or tests.
@@ -352,8 +352,8 @@ def _cross_library_placebo(
         donor: [_token_count(text, tokenizer) for text in texts]
         for donor, texts in pool_texts.items()
     }
-    # Prefixing the id passed to U's function gives each arm an independent,
-    # deterministic donor order while retaining U's exact search unchanged.
+    # Prefixing the id passed to the donor search gives each arm an independent,
+    # deterministic donor order while retaining the search algorithm unchanged.
     choice = u_core.placebo_from_pool(
         order_key + identifier,
         list(real_lengths),
@@ -364,7 +364,7 @@ def _cross_library_placebo(
         seed=SEED,
     )
     if not choice.get("exact", False) or choice.get("donor") is None:
-        # U has a closest-donor fallback.  Section 9c forbids using it here.
+        # Require a match within tolerance; do not fall back to the closest donor.
         return {
             "placebo_matched": False,
             "donor": None,

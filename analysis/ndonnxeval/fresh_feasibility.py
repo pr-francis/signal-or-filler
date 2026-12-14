@@ -35,9 +35,9 @@ IDENTICAL_TEST_GROUP_STOP = 10              # a stop-for-review heuristic (see S
 SHARED_TEST_RULE = ("a test shared by more than 10 tasks stops the step for review; this is a stop-for-review "
                     "heuristic and does not show that tests shared by fewer tasks are task-specific")
 
-# ---- calibration (draft, section 6)
+# ---- calibration
 RUNS, ATTEMPTS = 2, 3
-TASK_SECONDS, OUTER_SECONDS = 240, 250      # E's limits
+TASK_SECONDS, OUTER_SECONDS = 240, 250
 CLASSES = ("eligible", "fails", "runs_disagree", "timeout", "infrastructure_failure", "environment_not_usable",
            "no_test")
 
@@ -76,7 +76,7 @@ def git_blob_sha1(raw: bytes) -> str:
 
 
 def read_jsonl_text(text: str) -> list[dict]:
-    # newline only: str.splitlines() would also split inside strings at U+2028 (N's amendment 1)
+    # newline only: str.splitlines() would also split inside strings at U+2028
     return [json.loads(line) for line in text.split("\n") if line.strip()]
 
 
@@ -405,7 +405,7 @@ def image_spec_sha(image: dict) -> str:
 
 
 def ndonnx_spec(image: dict) -> dict:
-    """The environment in the shape of E's declarations, so that its key is made as E's keys are."""
+    """The environment in the shape of the evaluator declarations, so that its key is made in the same way."""
     others = {**image["pins"], **{a["package"]: a["declared_version"] for a in image.get("additions", [])}}
     others.pop(image["library"])
     return {"python": image["python"], "library": image["library"], "version": image["pins"][image["library"]],
@@ -417,8 +417,8 @@ BASE_IMAGE_TOOLS = ("pip", "setuptools", "wheel")      # what the official Pytho
 
 
 def ndonnx_recipe(base_reference: str, image: dict, pins: dict[str, str]) -> tuple[str, str, str]:
-    """(recipe, constraints, key). The recipe has the lines of E's production recipe (wheels resolved
-    once, installed from them, `pip check`); E's own function accepts Python 3.7, 3.9 and 3.10 only, so
+    """(recipe, constraints, key). The recipe has the lines of the evaluator recipe (wheels resolved
+    once, installed from them, `pip check`); the evaluator helper accepts Python 3.7, 3.9 and 3.10 only, so
     the lines are written here. The constraints hold every declared pin, so that whatever pip installs
     as a dependency is installed at its declared version."""
     if not re.fullmatch(r"[^\s@]+@sha256:[0-9a-f]{64}", base_reference):
@@ -434,7 +434,7 @@ def ndonnx_recipe(base_reference: str, image: dict, pins: dict[str, str]) -> tup
              "XDG_CACHE_HOME=/tmp/adaptcode-cache MPLBACKEND=Agg MPLCONFIGDIR=/tmp/matplotlib",
              "COPY constraints.txt /opt/adaptcode-constraints.txt"]
     # the base image's own tools at the versions that the benchmark's file declares, before anything is built: the
-    # first environment revision of 29 November failed on the base image's setuptools (the dated amendment of 30 November)
+    # first environment revision of 29 November failed on the base image's setuptools
     for tool in BASE_IMAGE_TOOLS:
         if tool in pins:
             lines.append("RUN " + json.dumps(["python", "-m", "pip", "install", "--no-cache-dir", "-c",
@@ -509,8 +509,8 @@ def closure(nodes: list, edges) -> dict:
 
 
 def similar_pairs(ids: list, texts: dict, threshold: float) -> list[tuple]:
-    """Pairs whose similarity is at least the threshold: the measure of E's screen (Python's
-    `SequenceMatcher` ratio with `autojunk=False`, on the text after E's own normalisation)."""
+    """Pairs whose similarity is at least the threshold: the similarity screen (Python's
+    `SequenceMatcher` ratio with `autojunk=False`, on the text after normalisation)."""
     from adaptcode.evaluation.gitchameleon import _neutral
 
     plain = {i: _neutral(texts[i]) for i in ids}
@@ -799,9 +799,9 @@ def read_worker_result(rc: int, out: bytes, files: dict[str, str], elapsed: floa
 
 def container_run(image: str, files: dict[str, str], kind: str, target: str, test_lines: tuple[int, int],
                   *, outer_seconds: int = OUTER_SECONDS) -> dict:
-    """One reference against its tests in a fresh container, with E's isolation arguments unchanged
+    """One reference against its tests in a fresh container, with the evaluator’s isolation arguments unchanged
     (no network, read-only root, 1 CPU, 2 GiB, unprivileged user). The run gets at most `outer_seconds`
-    and the hard timer inside it ten seconds less: E's 250 and 240 by default, less when a deadline leaves
+    and the hard timer inside it ten seconds less: 250 and 240 seconds by default, less when a deadline leaves
     less (the NdonnxEval smoke test)."""
     from adaptcode.evaluation.runner import _bounded_process, docker_arguments, remove_container
 
@@ -913,7 +913,7 @@ LINE_BREAK = re.compile(r"\r\n|\r|\n")
 
 def inserted_test(part: dict, test_text: str) -> str:
     """The text that the assembly inserts for the task test: the test itself, or, for a part with `wrapped_in`, the
-    test wrapped in one pytest function of that name (the dated amendment of 29 November). NdonnxEval's tests are
+    test wrapped in one pytest function of that name. NdonnxEval's tests are
     scripts that the benchmark's own runner runs as a whole. Wrapped, the function first declares global every name
     that the script binds at its top level, so that the script binds them where it would as a script (the reference
     then sees a module that only the test imports, and a helper's `global` holds); it sets a local `__name__` of

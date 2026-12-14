@@ -38,7 +38,7 @@ CONTRASTS = (
     "O_all-O",
 )
 
-# The first four labels are evaluator's Section 9c wording, unchanged.
+# The first four labels use the evaluator’s outcome categories.
 CONTRAST_LABELS = {
     "D-P": "Prespecified supplementary content check, labelled underpowered in advance.",
     "D-A0": "Descriptive net change from adding one-call retrieved documentation versus no context.",

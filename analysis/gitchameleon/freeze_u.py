@@ -20,15 +20,15 @@ OUT = core.OUT / "freeze"
 WORK = core.WORK
 MODELS = ("qwen-7b", "qwen-14b")
 N_MODELS = paths.MODELS
-MODEL_ID = {"qwen-7b": "qwen2.5-coder-7b-instruct-awq@hf-8e8ed243bbe6+vllm-0.15.1-colab-t4",       # E's
-            "qwen-14b": "qwen2.5-coder-14b-instruct-awq@hf-eb3172f06a6d+vllm-0.15.1-colab-t4"}     # N's
+MODEL_ID = {"qwen-7b": "qwen2.5-coder-7b-instruct-awq@hf-8e8ed243bbe6+vllm-0.15.1-colab-t4",
+            "qwen-14b": "qwen2.5-coder-14b-instruct-awq@hf-eb3172f06a6d+vllm-0.15.1-colab-t4"}
 CONDITIONS = ("A0", "D", "P")
-# E's decoding (run_20261031/config.json): greedy, 512 tokens, no text stop; the model's end-of-turn tokens stop it
+# Baseline decoding: greedy, 512 tokens, no text stop; the model's end-of-turn tokens stop it
 PARAMS = {"temperature": 0, "top_p": 1, "max_tokens": 512, "stop": []}
 WRAPPER = "u-context-v1: header and block of DS-1000 template v1 in front of E's user message"
 BATCH_SIZE, BATCHES_PER_PIECE = 64, 8
 ENV = {"qwen-7b": {}, "qwen-14b": {"PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True"}}
-# the nine tasks of E's NumPy 1.21.0 image (environment 93fa01c2...), outside U's primary population
+# the nine tasks of the NumPy 1.21.0 image (environment 93fa01c2...), outside the primary GitChameleon population
 NUMPY_1210_TASKS = ("66", "67", "68", "70", "76", "77", "78", "79", "80")
 
 
@@ -134,7 +134,7 @@ def cmd_split(args) -> None:
     record = json.loads((OUT / args.model / "prompts.json").read_text())
     if sha_bytes((work / "prompts.jsonl").read_bytes()) != record["prompt_file"]["sha256"]:
         raise SystemExit("the prompt file differs from its record")
-    canary = paths.ARTIFACTS / "ds1000" / args.model / "canary.jsonl"     # N's canary for the same pin
+    canary = paths.ARTIFACTS / "ds1000" / args.model / "canary.jsonl"     # DS-1000 canary for the same pin
     manifest = pieces.split(work / "prompts.jsonl", f"U-{args.model}", BATCH_SIZE, BATCHES_PER_PIECE,
                             ENV[args.model], "Tesla T4", canary, work / "split")
     raw = (work / "split" / "manifest.json").read_bytes()

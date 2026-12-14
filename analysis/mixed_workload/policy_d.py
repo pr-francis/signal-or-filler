@@ -8,18 +8,18 @@ import numpy as np
 from analysis.mixed_workload import policy_c as pc
 
 FAMILIES = ("ds1000", "control")
-# feedback conditions (section 4): the reference, the condition under test, a reference with no information,
-# and the sensitivity rule of the technical specification
+# feedback conditions: the reference, the condition under test, a reference with no information,
+# and the sensitivity rule
 CONDITIONS = ("verdict", "ran", "constant", "ran_live")
 REFERENCE, UNDER_TEST = "verdict", "ran"
 NO_FEEDBACK_ERRORS = ("ImportError", "ModuleNotFoundError")
-NI_MARGIN_PP = pc.NI_MARGIN_PP                       # 0.5 points, part C's margin
-CPU_CEILING_S = 4 * 3600                             # section 16
+NI_MARGIN_PP = pc.NI_MARGIN_PP                       # 0.5 points, the mixed-workload margin
+CPU_CEILING_S = 4 * 3600
 
 
 # the proxy
 def ran_ds1000(exec_success, error_type, live: bool = False) -> float:
-    """DS-1000 (section 2): the stored `exec_success` of the execution, which the sandbox runner set from
+    """DS-1000: the stored `exec_success` of the execution, which the sandbox runner set from
     the answer run inside the hidden-test harness. With `live` (the technical specification's rule) an import
     error gives no feedback (NaN)."""
     if live and error_type in NO_FEEDBACK_ERRORS:
@@ -30,7 +30,7 @@ def ran_ds1000(exec_success, error_type, live: bool = False) -> float:
 
 
 def ran_control(cls: str, error: str | None, live: bool = False) -> float:
-    """The control (section 2), from part B's stored `class` and `error`: ran when the class is pass, or
+    """Infer execution from `class` and `error`. Count a pass as having run, or a
     fail with `AssertionError` as the last error class; not ran for any other failure, a timeout or an
     out-of-memory kill; an infrastructure failure is left out (NaN). With `live` an import error gives no
     feedback (NaN)."""
@@ -140,8 +140,8 @@ def replay_gaps(F: np.ndarray, key: np.ndarray, X: np.ndarray, fold: np.ndarray,
 
 def replay(condition: str, F: np.ndarray, key: np.ndarray, X: np.ndarray, fold: np.ndarray, eligible: np.ndarray,
            **kwargs) -> dict:
-    """The replay of section 5 for one condition. Conditions with a value for every answer go through part
-    C's frozen `policy_c.replay`, unchanged; only `ran_live` uses `replay_gaps`."""
+    """Replay one condition. Conditions with a value for every answer go through
+    the original `policy_c.replay`, unchanged; only `ran_live` uses `replay_gaps`."""
     if condition not in CONDITIONS:
         raise ValueError(f"unknown condition {condition}")
     if condition == "ran_live":
@@ -169,7 +169,7 @@ def scopes_of(rs: pc.Resampler) -> list[str]:
 
 
 def proxy_as_label(R: np.ndarray, P: np.ndarray, rs: pc.Resampler) -> dict:
-    """Section 7 A, a description: per family and arm the share of answers that ran, the pass rate, the share
+    """Per family and arm the share of answers that ran, the pass rate, the share
     of the answers that ran which fail the hidden tests, and the share of answers where proxy and verdict
     agree; the arms ranked by each of the two."""
     out = {}
@@ -193,7 +193,7 @@ def proxy_as_label(R: np.ndarray, P: np.ndarray, rs: pc.Resampler) -> dict:
 
 # statements
 def control_statement(lo: float, hi: float) -> str:
-    """Section 8 A, part C's rule on the no-retrieval share of the control with its two-sided 95 % interval.
+    """Estimate the no-retrieval share of the control with its two-sided 95 % interval.
     Not meeting "abstains" is reported as "abstention not established", which is not evidence that the policy
     does not abstain."""
     got = pc.share_statement(lo, hi)
@@ -210,7 +210,7 @@ def direction(ci: list[float], lower: str = "lower", higher: str = "higher") -> 
 
 
 def pass_statement(ci95: list[float], ci90: list[float]) -> dict:
-    """Section 8 C: the pass rate of the proxy-fed policy minus the verdict-fed policy, in points.
+    """The pass rate of the proxy-fed policy minus the verdict-fed policy, in points.
     "Statistically lower" and "non-inferior within 0.5 points" are separate rules and can both hold."""
     return {"direction": direction(ci95, "statistically lower", "statistically higher"),
             "non_inferior_within_margin": bool(ci90[0] > -NI_MARGIN_PP)}
@@ -218,7 +218,7 @@ def pass_statement(ci95: list[float], ci90: list[float]) -> dict:
 
 # analysis
 def completeness(R: np.ndarray, P: np.ndarray, family: np.ndarray, ids: list) -> tuple[np.ndarray, dict]:
-    """Section 3: a task missing any of its seven verdicts or proxy values is left out and listed; a family
+    """A task missing any of its seven verdicts or proxy values is left out and listed; a family
     with fewer than 98 % complete tasks is stopped."""
     complete = ~np.isnan(R).any(axis=1) & ~np.isnan(P).any(axis=1)
     out = {}
@@ -234,7 +234,7 @@ def completeness(R: np.ndarray, P: np.ndarray, family: np.ndarray, ids: list) ->
 
 def analyse(data: dict, chosen: dict, fallback: dict, eligible: np.ndarray, reps: int = pc.REPS,
             seed: int = pc.BOOT_SEED) -> dict:
-    """Sections 6 to 8. `data` holds R (verdicts), P (the proxy), T (prompt tokens), family, group, fold and
+    """`data` holds R (verdicts), P (the proxy), T (prompt tokens), family, group, fold and
     ids; `chosen[condition][learner]` the held-out choices (seeds by requests); `fallback[condition]` the
     requests that got the pooled learner's arm. Every policy is valued on R: feedback never enters the
     evaluation."""
@@ -306,7 +306,7 @@ def analyse(data: dict, chosen: dict, fallback: dict, eligible: np.ndarray, reps
 
 
 def withhold(result: dict, stopped: list) -> dict:
-    """Section 3: when a family has fewer than 98 % complete tasks, no statement is made. The numbers stay
+    """When a family has fewer than 98 % complete tasks, no statement is made. The numbers stay
     in the record and every statement is replaced by "not evaluable"."""
     if not stopped:
         return result
@@ -318,5 +318,5 @@ def withhold(result: dict, stopped: list) -> dict:
 
 
 def within_ceiling(cpu_seconds_used: float) -> bool:
-    """Section 16: no replay starts once the CPU time used has reached the ceiling of four CPU hours."""
+    """No replay starts once the CPU time used has reached the ceiling of four CPU hours."""
     return cpu_seconds_used < CPU_CEILING_S

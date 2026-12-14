@@ -27,8 +27,8 @@ N_DB = paths.ARTIFACTS / "ds1000" / "qwen-7b" / "adaptcode.db"
 FULL_DB = paths.ARTIFACTS / "full" / "adaptcode.db"
 N_CONDITIONS = paths.DS1000 / "freeze" / "qwen-7b" / "conditions.jsonl"
 B_SCORES = paths.CONTROLS / "part_b" / "scores.jsonl"
-# the replays of section 5: (data set, feedback condition). The stream is the main analysis; the two
-# DS-1000 replays are the rows promised on 10 November, kept as a description (section 9).
+# Replay inputs: (data set, feedback condition). The stream is the main analysis; the two
+# DS-1000 replays are descriptive comparisons.
 JOBS = [("stream", "verdict"), ("stream", "ran"), ("stream", "constant"), ("stream", "ran_live"),
         ("ds1000_n", "verdict"), ("ds1000_n", "ran"), ("ds1000_stored", "verdict"), ("ds1000_stored", "ran")]
 DATASETS = ("stream", "ds1000_n", "ds1000_stored")
@@ -66,8 +66,8 @@ def verify_freeze(manifest_path: Path | None = None, root: Path = DEMO) -> dict:
 
 # data
 def requests() -> list[dict]:
-    """Part C's request rows (text, group, fold, version flag, L1 cluster) for DS-1000 and the control, in
-    part C's order. No outcome is involved."""
+    """Mixed-workload request rows (text, group, fold, version flag, L1 cluster) for DS-1000 and the control, in
+    the original replay order. No outcome is involved."""
     from analysis.mixed_workload import prep_c
     return [r for r in prep_c.requests() if r["family"] in pd.FAMILIES]
 
@@ -92,7 +92,7 @@ def ds1000_cells(db: Path) -> dict:
 
 
 def control_cells(rows: list[dict]) -> dict:
-    """Part B's score rows: the verdict, the proxy inputs (`class`, `error`) and the prompt tokens, by
+    """Control score rows: the verdict, the proxy inputs (`class`, `error`) and the prompt tokens, by
     (task, arm)."""
     cells = {(r["task_id"], int(r["arm_id"])): {"class": r["class"], "error": r.get("error") or ""} for r in rows}
     tokens = {(r["task_id"], int(r["arm_id"])): float(r["prompt_tokens"]) for r in rows}
@@ -100,8 +100,8 @@ def control_cells(rows: list[dict]) -> dict:
 
 
 def assemble(rows: list[dict], ds: dict, control: dict | None) -> dict:
-    """The arrays of one data set from the request rows and the stored cells. R is the verdict, P the proxy
-    of section 2, P_live the proxy under the technical specification's rule; NaN where a cell is missing."""
+    """The arrays of one data set from the request rows and the stored cells. R is the verdict, P indicates
+    execution, and P_live treats import errors as missing feedback. Missing cells use NaN."""
     from analysis.mixed_workload import analyse_c as ac
     verdicts, ran, ran_live, tokens = {}, {}, {}, {}
     for (pid, a), c in ds["cells"].items():
@@ -133,13 +133,13 @@ def assemble(rows: list[dict], ds: dict, control: dict | None) -> dict:
 
 
 def load() -> dict:
-    """The three data sets of section 5: the stream (DS-1000 on N's 7B matrix with the control), and DS-1000
-    alone on N's 7B matrix and on the stored matrix."""
+    """Combine the 7B passage matrix with the control tasks for the mixed stream.
+    Also replay DS-1000 alone on both the passage and whole-document matrices."""
     from analysis.ds1000 import analyse_n
     rows = requests()
     ds_rows = [r for r in rows if r["family"] == "ds1000"]
     n7b = ds1000_cells(N_DB)
-    # the verdicts and prompt tokens of N's matrix exactly as part C read them
+    # the verdicts and prompt tokens of the DS-1000 passage matrix in the original replay order
     cells = analyse_n.model_matrix("qwen-7b")["cells"]
     for a in range(pc.N_ARMS):
         for pid, v in cells.get("A0" if a == 0 else f"R{a}", {}).items():

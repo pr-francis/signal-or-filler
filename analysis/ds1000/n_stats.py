@@ -14,7 +14,7 @@ FOLD_SEED, BOOT_SEED, K_FOLDS, REPS = 42, 20261026, 5, 10_000
 
 # groups and folds
 def origin_groups(problem_ids: list[str], origin_ids: list[str]) -> list[str]:
-    """The Origin problem each problem's perturbation chain ends at, as 'Library/qN' (gate protocol 2.1).
+    """The Origin problem each problem's perturbation chain ends at, as 'Library/qN'.
     `origin_ids` are DS-1000's perturbation_origin_id values, which index problems within one library."""
     origin_of = {}
     for p, o in zip(problem_ids, origin_ids):
@@ -34,8 +34,7 @@ def origin_groups(problem_ids: list[str], origin_ids: list[str]) -> list[str]:
 
 
 def group_order(key: str):
-    """'Library/qN' sorts as (Library, N), the order step 3 gives its groups; another order would deal
-    the groups to other folds."""
+    """Sort 'Library/qN' by library and numeric task ID to reproduce the original fold assignments."""
     library, n = key.rsplit("/q", 1)
     return library, int(n)
 
@@ -46,7 +45,7 @@ class Design:
 
     def __init__(self, lib: np.ndarray, group_keys: list[str]):
         self.lib = np.asarray(lib, dtype=object)
-        keys = sorted(set(group_keys), key=group_order)    # step 3 sorts (library, number) tuples
+        keys = sorted(set(group_keys), key=group_order)
         index = {k: g for g, k in enumerate(keys)}
         self.keys = keys
         self.group = np.array([index[k] for k in group_keys])
@@ -73,7 +72,7 @@ def _group_sums(R: np.ndarray, d: Design) -> np.ndarray:
 
 
 def cross_fit(GS: np.ndarray, d: Design, c: np.ndarray) -> tuple[float, float]:
-    """L0* and H_ctx* with group weights c (gate protocol 5.3, the reference computation)."""
+    """L0* and H_ctx* with group weights c."""
     s_tot = c_tot = 0.0
     for f in range(K_FOLDS):
         tr, te = d.gfold != f, d.gfold == f

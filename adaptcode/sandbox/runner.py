@@ -1,4 +1,4 @@
-"""L3 grounding verifier: one fresh, hardened Docker container per execution (cold path, §8.1).
+"""L3 grounding verifier: one fresh, hardened Docker container per execution.
 
 Contract: verify(...) -> {passed, exec_success, error_type, exec_ms, stderr_tail}. Never raises.
 """

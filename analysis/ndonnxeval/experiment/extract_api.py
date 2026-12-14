@@ -394,7 +394,7 @@ def extract_target_calls(prompt_code: str, reference_body: str,
 
 
 def match_calls_to_corpus(calls: list[str], units: list[dict]) -> dict:
-    """Match unique resolved names with B's exact, suffix, then shortened rule."""
+    """Match unique resolved names with the exact, suffix, then shortened rule."""
     qualified = [unit["q"] for unit in units]
     per_call: dict[str, dict] = {}
     for name in calls:

@@ -80,8 +80,7 @@ def prompt_tokens(db: Path, arms: list[int], pids: list[str], model_id: str) -> 
 
 
 def cross_fitted_fixed(R: np.ndarray, d: st.Design) -> tuple[np.ndarray, list[int]]:
-    """Per problem, the outcome of the arm with the most passes on the other folds' groups (gate protocol 5.3,
-    unit group weights)."""
+    """Per problem, the outcome of the arm with the most passes on the other folds' groups with unit group weights."""
     out, chosen = np.empty(len(R)), []
     for f in range(st.K_FOLDS):
         tr, te = d.fold != f, d.fold == f

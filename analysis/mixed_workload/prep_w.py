@@ -387,8 +387,8 @@ ALIASES = {"scikit-learn": "sklearn", "pillow": "PIL", "beautifulsoup4": "bs4", 
 
 
 def retrieval_rows(queries: list[dict], sources: tuple[str, ...]) -> dict[str, dict[str, list[dict]]]:
-    """Retriever v2 for arbitrary request texts: the index of the detected library (N's for the seven, the
-    `other` index otherwise), five units per source with N's duplicate rule. Returns, per source, per id,
+    """Retriever v2 for arbitrary request texts: the index of the detected library (DS-1000 for the seven libraries, the
+    `other` index otherwise), five units per source with the DS-1000 duplicate rule. Returns, per source, per id,
     the units with their text."""
     from adaptcode.l1.features import detect_library
     from analysis.gitchameleon.u_core import load_index
@@ -438,7 +438,7 @@ def retrieval_rows(queries: list[dict], sources: tuple[str, ...]) -> dict[str, d
 
 
 def cmd_retrieve_u(_args) -> None:
-    """evaluator's 'wider library coverage if U advances': StackOverflow and GitHub units for U's 184 tasks,
+    """Stack Overflow and GitHub units for the 184 GitChameleon tasks,
     from the request text, and how often they name the task's own library (label-free)."""
     from analysis.mixed_workload.version_flag import pins
     u = paths.ARTIFACTS / "gitchameleon" / "qwen-7b" / "prompts.jsonl"

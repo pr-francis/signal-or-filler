@@ -28,7 +28,7 @@ B_CONDITIONS = paths.CONTROLS / "part_b" / "freeze" / "conditions.jsonl"
 U_PROMPTS = paths.ARTIFACTS / "gitchameleon" / "qwen-7b" / "prompts.jsonl"
 PARSER = DEMO / "analysis" / "mixed_workload" / "version_flag.py"
 FOLD_SEED, K_FOLDS = 42, 5
-NUMPY_1210_TASKS = {"66", "67", "68", "70", "76", "77", "78", "79", "80"}     # outside U's primary population
+NUMPY_1210_TASKS = {"66", "67", "68", "70", "76", "77", "78", "79", "80"}     # outside the primary GitChameleon population
 
 
 def write_json(path: Path, value) -> None:
@@ -42,7 +42,7 @@ def jsonl(path: Path) -> list[dict]:
 
 # requests
 def ds1000() -> list[dict]:
-    """DS-1000 in the order of `adaptcode.matrix.load_matrix` (library, then id), with N's origin groups."""
+    """DS-1000 in the order of `adaptcode.matrix.load_matrix` (library, then id), with DS-1000 origin groups."""
     from analysis.ds1000 import n_stats as st
     con = sqlite3.connect(f"file:{FULL_DB}?mode=ro", uri=True)
     rows = con.execute("SELECT problem_id, library, prompt, perturbation_origin_id FROM problems "
@@ -55,7 +55,7 @@ def ds1000() -> list[dict]:
 
 
 def control() -> list[dict]:
-    """Part B's 586 tasks with part B's own folds (`analyse_b.folds_of`, in roster order)."""
+    """The 586 HumanEval and MBPP tasks with their original folds (`analyse_b.folds_of`, in roster order)."""
     from analysis.mixed_workload import analyse_b
     ids = json.loads(B_ROSTER.read_text())["task_ids"]
     with gzip.open(WORK / "tasks.jsonl.gz", "rt", encoding="utf-8") as fh:
@@ -67,7 +67,7 @@ def control() -> list[dict]:
 
 
 def pinned() -> list[dict]:
-    """U's 184 tasks (the A0 request text). Folds: E's 19 library groups, the largest first, each
+    """Baseline requests for the 184 GitChameleon tasks. Folds: the 19 library groups, the largest first, each
     given to the fold that has the fewest tasks so far (ties to the lowest fold), so a whole library group
     is always held out together and the folds are close in size. No seed is involved."""
     rows = [r for r in jsonl(U_PROMPTS) if r["condition"] == "A0"]

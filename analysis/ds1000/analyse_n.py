@@ -142,7 +142,7 @@ def cmd_analyse(args) -> None:
         "placebo_vs_A0": {f"P{a}": st.paired_values(plac[:, i], a0, groups) for i, a in enumerate(pairs)},
     }
     result["per_pair_holm"] = dict(zip(result["per_pair"], st.holm([v["p_signflip"] for v in result["per_pair"].values()])))
-    # sensitivity analyses fixed in section 9
+    # sensitivity analyses
     mask = exact_mask(kp, pairs)
     result["sensitivity"] = {
         "content_exact_placebos_only": st.content(real, plac, groups, mask=mask),
@@ -176,8 +176,8 @@ def _no_docs(pids: list[str]) -> set[str]:
 
 
 def stored_7b(kp: list[str], cells: dict, design: st.Design, groups: np.ndarray) -> dict:
-    """7B only: N4 (each v2 arm against the stored arm of the old retriever), the stored A0 against N's A0
-    (answers and outcomes), and the gate with the stored A0 in place of N's (sensitivity)."""
+    """7B only: N4 (each v2 arm against the stored arm of the old retriever), the stored A0 against the passage A0
+    (answers and outcomes), and the gate with the stored A0 in place of the passage baseline (sensitivity)."""
     con = sqlite3.connect(f"file:{FULL_DB}?mode=ro", uri=True)
     stored = {(p, a): int(v) for p, a, v in con.execute(
         "SELECT problem_id, arm_id, passed FROM executions WHERE sample_idx=0 AND arm_id BETWEEN 0 AND 6 AND model_id=? "

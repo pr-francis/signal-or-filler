@@ -119,7 +119,7 @@ def load_piece(manifest: dict, root: Path, piece_id: str) -> list[tuple[dict, li
     if sha256(raw) != entry["sha256"]:
         raise Refused(f"piece {piece_id}: sha256 {sha256(raw)}, not {entry['sha256']}")
     # split on newline only: str.splitlines() also splits inside JSON strings at U+2028, U+2029 and U+0085,
-    # which json.dumps(ensure_ascii=False) leaves as they are (N's prompt files hold 34 of U+2028)
+    # which json.dumps(ensure_ascii=False) leaves as they are
     rows = [json.loads(line) for line in raw.decode("utf-8").split("\n") if line]
     pin = manifest["pin"]
     for r in rows:

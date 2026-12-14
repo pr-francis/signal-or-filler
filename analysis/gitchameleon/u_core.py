@@ -19,14 +19,14 @@ ROSTER = OUT / "roster.jsonl"  # task_id and group_id only
 
 # Retrieval settings
 WALK = {"max_depth": 6, "max_units": 60000, "max_seconds": 240, "max_doc_chars": 20000, "import_seconds": 20}
-MAX_CHARS = 1200          # passage length cap, header line included (the passage rule of experiment N)
+MAX_CHARS = 1200          # passage length cap, header line included
 HEADER_MAX = 200          # the qualified name and signature that start every passage
 TOP_K = 3                 # units in the prompt, as in the benchmark's own retrieval setting
 CANDIDATES = 50           # ranked passages examined when duplicates are skipped
 UNIT_TOKENS = 512         # each unit is cut to this many Qwen tokens
 PLACEBO_SEED = 20261111
 QWEN_TOKENIZER = "Qwen/Qwen2.5-Coder-7B-Instruct"
-QWEN_REV = "c03e6d358207e414f1eca0bb1891e29f1db0e242"      # the revision R Part E pinned
+QWEN_REV = "c03e6d358207e414f1eca0bb1891e29f1db0e242"
 CONTEXT_HEADER = "The following retrieved context may help. It may also be irrelevant.\n\n"
 CONTEXT_BLOCK = "[Retrieved context {i}/{k}: {snippet} (source: {source})]"
 IMPORT_NAMES = {"pillow": "PIL", "scikit-learn": "sklearn"}
@@ -53,7 +53,7 @@ def exposure_path() -> Path:
 
 
 def roster() -> list[dict]:
-    """E's 184 tasks with their library group and local image, in numeric task order."""
+    """The 184 GitChameleon tasks with their library group and local image, in numeric task order."""
     from adaptcode.evaluation import gitchameleon as vp
 
     cases, envs = vp.load_cases(), vp.bundle()
@@ -132,7 +132,7 @@ def corpus_passages(units: list[dict]) -> tuple[list[str], list[tuple[int, int, 
 
 # index
 def build_index(texts: list[str], out: Path, k1: float, b: float) -> dict:
-    """R Part E's passage index (Lucene BM25 over word tokens plus identifier tokens), unchanged."""
+    """Passage index (Lucene BM25 over word tokens plus identifier tokens), unchanged."""
     from analysis.whole_document import part_e
 
     arr = np.asarray([(i, 0, len(text)) for i, text in enumerate(texts)], dtype=np.int64).reshape(-1, 3)
@@ -140,7 +140,7 @@ def build_index(texts: list[str], out: Path, k1: float, b: float) -> dict:
 
 
 def load_index(path: Path, n_passages: int):
-    """The stored index with R Part E's query path (`PIndex.query_ids`, `PIndex.ranked`)."""
+    """The stored index with the passage query path (`PIndex.query_ids`, `PIndex.ranked`)."""
     import bm25s
     from adaptcode.index import make_tokenizer
     from analysis.whole_document import part_e
@@ -311,8 +311,8 @@ def cut_to_tokens(text: str, n_tokens: int, tokenizer) -> tuple[str, int]:
 
 # prompts
 def context_messages(task, units: list[dict]) -> list[dict[str, str]]:
-    """E's baseline conversation with a context block in front of the user message (CANDIDATE
-    wrapper: the header and block of prompt template v1). Without units it is E's prompt exactly."""
+    """The baseline conversation with a context block in front of the user message (CANDIDATE
+    wrapper: the header and block of prompt template v1). Without units it is the baseline prompt exactly."""
     from adaptcode.evaluation.conversation import baseline_messages
 
     messages = baseline_messages(task)

@@ -10,7 +10,7 @@ is "absent_class" (it may be an instance attribute set at run time, such as scik
 "accepted" when every keyword is a parameter of inspect.signature (or the signature takes
 **kwargs: "unknown"), "rejected" when some are not, "unknown" when no signature is available.
 
-Part E instead submits a list of [name, keywords] pairs. In that case the key
+The passage comparison instead submits a list of [name, keywords] pairs. In that case the key
 is name|kw1,kw2 so calls of one function can have different states.
 
     docker run --rm --network none -v <dir>:/w:ro -v <this dir>:/a:ro -e HOME=/tmp \

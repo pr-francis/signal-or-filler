@@ -33,7 +33,7 @@ N_CONDITIONS = paths.DS1000 / "freeze" / "qwen-7b" / "conditions.jsonl"
 HIDDEN = paths.ARTIFACTS / "gitchameleon" / "sealed_hidden"
 HIDDEN_INDEX = paths.ARTIFACTS / "gitchameleon" / "hidden_asset_index.json"
 ATTEMPTS = 3                       # an infrastructure miss is tried at most twice more
-JOB_CEILING = 3400                 # section 12: hidden scoring jobs, attempts included
+JOB_CEILING = 3400                 # hidden scoring jobs, attempts included
 POPULATIONS = ("primary", "sensitivity_184")
 
 
@@ -85,7 +85,7 @@ def committed_merge() -> dict:
 def cmd_record(_args) -> None:
     """After `pieces.py merge` wrote the merged answers and `run/merge_report.json`: copy the session
     records and logs and write `run/merged.json` (checksums of the manifest, the merged answers, every
-    attempt file and every returned download; the canary compared with N's first 7B session)."""
+    attempt file and every returned download; the canary compared with the first DS-1000 7B session)."""
     split, run = fc.WORK / "split", RES / "run"
     report = json.loads((run / "merge_report.json").read_text())
     (run / "logs").mkdir(parents=True, exist_ok=True)
@@ -231,8 +231,8 @@ def assemble(requests: list[dict], verdicts: dict, tokens: dict) -> dict:
 
 
 def load() -> dict:
-    """The three families: N's 7B matrix (A0 and R1 to R6), part B's scores, and for the version-pinned
-    family U's stored A0 scores with part C's scores for arms 1 to 6."""
+    """The three families: the DS-1000 7B matrix (A0 and R1 to R6), HumanEval and MBPP scores, and for the version-pinned
+    family the saved GitChameleon A0 scores with mixed-workload scores for arms 1 to 6."""
     from analysis.ds1000 import analyse_n
     from analysis.mixed_workload import prep_c
     requests = prep_c.requests()

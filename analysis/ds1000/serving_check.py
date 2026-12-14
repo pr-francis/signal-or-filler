@@ -16,7 +16,7 @@ from adaptcode import paths  # noqa: E402
 
 from analysis.ds1000 import n_core as core  # noqa: E402
 
-MODELS = {"qwen-1.5b": 13578, "qwen-14b": 7802}       # answers N plans for the model (PREPARATION.md, section 8)
+MODELS = {"qwen-1.5b": 13578, "qwen-14b": 7802}       # planned DS-1000 answers per model
 NO_RETRIEVAL_PROMPT_TOKENS = 420                      # mean of the stored no-retrieval prompts, rounded up
 CHECK_ARM = 91                                        # outside the bandit arms and every experiment arm
 SOURCES = ("docs", "stackoverflow", "github")
@@ -66,7 +66,7 @@ def retrieved_units(question: str, source: str, tok, limits: dict) -> list[dict]
 
 
 def long_question() -> str:
-    """About 6,000 tokens: above the longest prompt of N's arms (5,656 tokens, PREPARATION.md), so that
+    """About 6,000 tokens: above the longest prompt of the DS-1000 arms (5,656 tokens), so that
     the memory needed for the largest real prompt is covered with room to spare."""
     from adaptcode.evaluation.canary import question
     rows = ", ".join(f"[{i}, {i * 3 % 17}, {i * 7 % 11}.5]" for i in range(440))
@@ -76,7 +76,7 @@ def long_question() -> str:
 
 def build(cfg: dict) -> list[tuple[str, str, list[dict]]]:
     """(label, group, messages): 64 questions without context, 16 with one retrieved unit, 16 with five,
-    and one long question that is above the longest prompt N will send."""
+    and one long question that is above the longest DS-1000 prompt."""
     from adaptcode.prompt import build_messages, model_tokenizer
     from adaptcode.evaluation.canary import TASKS, question
 
@@ -123,7 +123,7 @@ def write(name: str) -> None:
 
 
 def planned_prompt_tokens(name: str) -> int | None:
-    """Prompt tokens of the batches N plans for the model, from the preparation's own counts: the six
+    """Prompt tokens of the batches planned for the model, from the preparation's own counts: the six
     arms and their placebos (the 14B model: the three five-unit arms only), the bound and its placebo,
     and the no-retrieval arm. Counted with the 7B tokenizer, which shares its vocabulary. Prompts
     without units are in the arm means, so this is slightly high."""
@@ -199,7 +199,7 @@ def report(name: str) -> None:
         "prompt_tokens_per_second": round(tokens_in / seconds) if seconds else None,
         "planned_answers": MODELS[name],
         # Two readings of the same run. By prompt count it is too low, because two thirds of the check's
-        # prompts carry no context and N's mostly do. By prompt tokens it is the better guide.
+        # prompts carry no context whereas most DS-1000 prompts do. By prompt tokens it is the better guide.
         "projected_t4_hours_by_prompt_count": round(per_prompt_ms * MODELS[name] / 3.6e6, 1),
         "planned_prompt_tokens": planned_tokens,
         "projected_t4_hours_by_prompt_tokens": (round(planned_tokens / (tokens_in / seconds) / 3600, 1)

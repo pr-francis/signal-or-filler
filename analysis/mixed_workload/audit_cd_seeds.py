@@ -1,6 +1,6 @@
 """Bootstrap mixed workloads over tasks and seeds.
 
-The replay order is DS-1000, controls, then version-pinned tasks (part C only).
+The replay order is DS-1000, controls, then version-pinned tasks (three-family replay only).
 Resample whole library groups for the last segment and single tasks for controls.
 Draw one common seed per replicate to preserve paired differences across families.
 """
@@ -80,7 +80,7 @@ def vp_order_and_groups(u_rows: list[dict]) -> tuple[list[str], list[str]]:
 
 def control_verdicts(b_rows: list[dict], control_ids: list[str]) -> np.ndarray:
     """Control pass matrix: pass is 1, any non-infrastructure failure 0, infrastructure NaN
-    (`analyse_c.load` on part B's rows)."""
+    (`analyse_c.load` on the control rows)."""
     index = {t: i for i, t in enumerate(control_ids)}
     R = np.full((len(control_ids), 7), np.nan)
     for r in b_rows:
@@ -90,7 +90,7 @@ def control_verdicts(b_rows: list[dict], control_ids: list[str]) -> np.ndarray:
 
 
 def vp_verdicts(u_rows: list[dict], c_rows: list[dict], vp_ids: list[str]) -> np.ndarray:
-    """Version-pinned pass matrix: arm 0 from U's A0 scores, arms 1-6 from part C's scores."""
+    """Version-pinned pass matrix: arm 0 from GitChameleon A0 scores, arms 1-6 from mixed-workload scores."""
     index = {t: i for i, t in enumerate(vp_ids)}
     R = np.full((len(vp_ids), 7), np.nan)
     for r in u_rows:
@@ -103,7 +103,7 @@ def vp_verdicts(u_rows: list[dict], c_rows: list[dict], vp_ids: list[str]) -> np
 
 # segments
 def segment_slices(n_total: int, n_control: int, n_vp: int = 0) -> tuple[slice, slice, slice | None]:
-    """(ds1000, control, version_pinned) slices of a replay array in part C / part D stream order."""
+    """(ds1000, control, version_pinned) slices of a replay array in stream order."""
     n_ds = n_total - n_control - n_vp
     if n_ds < 0:
         raise ValueError(f"{n_total} requests cannot hold {n_control} control + {n_vp} version-pinned tasks")
@@ -340,7 +340,7 @@ def _choices(npz: dict, n_total: int) -> dict[str, np.ndarray]:
     return out
 
 
-# part C
+# Three-family replay
 def compute_part_c(data: dict, reps: int = REPS, boot_seed: int = BOOT_SEED) -> tuple[dict, dict]:
     results, all_diffs = {}, {}
     checks_all: list[tuple[str, float, float]] = []
@@ -444,7 +444,7 @@ def compute_part_c(data: dict, reps: int = REPS, boot_seed: int = BOOT_SEED) -> 
     return results, combined
 
 
-# part D
+# Feedback replay
 def compute_part_d(data: dict, reps: int = REPS, boot_seed: int = BOOT_SEED) -> tuple[dict, dict]:
     committed = data["part_d_results"]["stream"]
     control_ids = data["control_ids"]

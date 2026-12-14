@@ -23,7 +23,7 @@ U_WORK = paths.ARTIFACTS / "gitchameleon"
 N7B_CANARY = paths.ARTIFACTS / "ds1000" / "qwen-7b" / "canary.jsonl"
 MODEL = "qwen-7b"
 
-# arm ids as everywhere in the project; arm 0 (no retrieval) is U's stored A0 and is not generated again
+# arm ids as everywhere in the project; arm 0 (no retrieval) is the saved GitChameleon A0 and is not generated again
 ARMS = {1: ("docs", 1), 2: ("docs", 5), 3: ("stackoverflow", 1), 4: ("stackoverflow", 5),
         5: ("github", 1), 6: ("github", 5)}
 UNIT_TOKENS, CONTEXT_TOKENS = 512, 2600
@@ -51,7 +51,7 @@ def write_json(path: Path, value) -> None:
 
 
 def read_jsonl(path: Path) -> list[dict]:
-    # newline only: str.splitlines() would also split inside strings at U+2028 (N's amendment 1)
+    # newline only: str.splitlines() would also split inside strings at U+2028
     opener = gzip.open if str(path).endswith(".gz") else open
     with opener(path, "rt", encoding="utf-8") as fh:
         return [json.loads(line) for line in fh.read().split("\n") if line.strip()]
@@ -59,15 +59,15 @@ def read_jsonl(path: Path) -> list[dict]:
 
 # units
 def cut(text: str, tokenizer, limit: int = UNIT_TOKENS) -> tuple[str, int]:
-    """U's cut: a text longer than the limit keeps its first `limit` tokens. Returns the text and its
+    """A text longer than the limit keeps its first `limit` tokens. Returns the text and its
     token count before the cut."""
     ids = tokenizer.encode(text, add_special_tokens=False)
     return (text if len(ids) <= limit else tokenizer.decode(ids[:limit])), len(ids)
 
 
 def docs_units(pool: list[dict], k: int, tokenizer) -> list[dict]:
-    """The first k entries of U's ranked pool for the task (duplicates already skipped by U), each cut as U
-    cut its three units. The label is U's source label."""
+    """The first k entries of the deduplicated GitChameleon pool, with the same token cap
+    and source labels as the original documentation arm."""
     if len(pool) < k:
         raise SystemExit(f"the documentation pool has {len(pool)} entries, {k} are needed")
     out = []
@@ -98,7 +98,7 @@ def arm_units(arm: int, pool: list[dict], web: dict[str, list[dict]], tokenizer)
 
 
 def check_against_d(task_id: str, units: list[dict], committed: list[str]) -> None:
-    """The first units of a documentation arm are U's condition D units: their checksums are in U's
+    """The first units of a documentation arm are the original condition D units. Check them against the
     committed retrieval record."""
     got = [sha_text(u["text"]) for u in units[:len(committed)]]
     if got != committed[:len(units)]:
@@ -106,7 +106,7 @@ def check_against_d(task_id: str, units: list[dict], committed: list[str]) -> No
 
 
 def decode_hash() -> str:
-    """Part C's own decode hash, so that none of its prompts can share a hash with a prompt of U."""
+    """Use a separate decode hash to distinguish mixed prompts from GitChameleon prompts."""
     from analysis.gitchameleon import freeze_u
     return "w-c-" + sha_text(json.dumps({"params": freeze_u.PARAMS, "wrapper": freeze_u.WRAPPER,
                                          "extraction": "raw-on-extraction-error-v1", "unit_tokens": UNIT_TOKENS,
@@ -120,9 +120,9 @@ def prompt_hash(model_id: str, dh: str, messages: list[dict]) -> str:
 
 def build(tasks: list[dict], pools: dict, web: dict, committed_d: dict, tokenizer, count_tokens, messages_of,
           model_id: str, dh: str, params: dict, require: dict, numpy_tasks: tuple) -> tuple[list[dict], list[dict]]:
-    """The prompt rows and the condition map. `tasks` are U's roster rows; `pools[task]` the ranked
-    documentation pool; `web[source][task]` the five units; `committed_d[task]` the checksums of U's three D
-    units; `messages_of(task, units)` U's wrapper; `count_tokens(messages)` the complete prompt's tokens."""
+    """The prompt rows and the condition map. `tasks` are GitChameleon roster rows; `pools[task]` the ranked
+    documentation pool; `web[source][task]` the five units; `committed_d[task]` the checksums of the three original D
+    units; `messages_of(task, units)` the GitChameleon wrapper; `count_tokens(messages)` the complete prompt's tokens."""
     rows, cmap, seen = [], [], set()
     for arm in sorted(ARMS):
         for row in tasks:
@@ -157,7 +157,7 @@ def cmd_prompts(_args) -> None:
     if (WORK / "prompts.jsonl").exists():
         raise SystemExit("part C's prompts are built once")
     require, chat_tok = freeze_u.model_pin(MODEL)
-    cut_tok = prep_u.tokenizer()                     # the tokenizer that cut U's units
+    cut_tok = prep_u.tokenizer()                     # the tokenizer that cut the original units
     model_id = freeze_u.MODEL_ID[MODEL]
     tasks = core.roster()
     if len(tasks) != EXPECTED_TASKS:
@@ -263,7 +263,7 @@ FROZEN_FILES = [
     "bandits/linucb.py",
     "artifacts/gitchameleon/hidden_asset_index.json",
 ]
-# Records of the three families that part C reads. They are pinned by checksum here, unread: the stored
+# Records of the three families used in the mixed replay. They are pinned by checksum here, unread: the stored
 # outcomes are what the replay uses, and they must be the bytes that existed at the freeze.
 INPUT_RECORDS = [
     "results/ds1000/freeze/qwen-7b/conditions.jsonl",
@@ -282,7 +282,7 @@ N7B_DB = paths.ARTIFACTS / "ds1000" / "qwen-7b" / "adaptcode.db"
 def cmd_manifest(_args) -> None:
     files = {rel: sha_file(DEMO / rel) for rel in FROZEN_FILES}
     inputs = {rel: sha_file(DEMO / rel) for rel in INPUT_RECORDS}
-    inputs["artifacts/ds1000/qwen-7b/adaptcode.db"] = sha_file(N7B_DB)     # N's 7B executions (not in git)
+    inputs["artifacts/ds1000/qwen-7b/adaptcode.db"] = sha_file(N7B_DB)     # the DS-1000 7B executions (not in git)
     records = {p.name: sha_file(p) for p in sorted(OUT.glob("*")) if p.is_file() and p.name != "freeze_manifest.json"}
     write_json(OUT / "freeze_manifest.json", {"experiment": "W part C", "files": files, "input_records": inputs,
                                               "records": records})

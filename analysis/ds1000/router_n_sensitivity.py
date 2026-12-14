@@ -52,7 +52,7 @@ N3_BOUND_ARMS = (16, 17, 18)
 
 # folds
 def load_frozen_folds(pids: list[str], path: Path | None = None) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
-    """(outer, inner, closure groups) for `pids` from G's frozen folds.csv; mirrors `router_n.g_folds`."""
+    """(outer, inner, closure groups) for `pids` from the whole-document folds.csv; mirrors `router_n.g_folds`."""
     rows = keyed_csv(path or G_FOLDS)
     missing = [p for p in pids if p not in rows]
     if missing:
@@ -503,7 +503,7 @@ def embedding_check(vectors: np.ndarray, pids: list[str], freeze_json: Path = FR
 
 
 def compute_question_embeddings(prompts: list[str]) -> tuple[np.ndarray, dict]:
-    """Experiment N's pinned encoder (bge-small-en-v1.5 at 5c38ec7c, ONNX on CPU, 1 thread)."""
+    """Pinned DS-1000 encoder (bge-small-en-v1.5 at 5c38ec7c, ONNX on CPU, 1 thread)."""
     try:
         from analysis.whole_document.part_e import Encoder
         enc = Encoder()
@@ -516,7 +516,7 @@ def compute_question_embeddings(prompts: list[str]) -> tuple[np.ndarray, dict]:
 
 
 def _load_n_matrix(db_path, model: str, pids_all: list[str]):
-    """Complete (pids, R, labels) for one Experiment N model database: the model's frozen condition
+    """Complete (pids, R, labels) for one DS-1000 passage database: the model's frozen condition
     map (A0 + its real arms) when available, else the direct arms 0..6 at the frozen decode hash."""
     freeze_conditions = paths.DS1000 / "freeze" / model / "conditions.jsonl"
     if freeze_conditions.exists():

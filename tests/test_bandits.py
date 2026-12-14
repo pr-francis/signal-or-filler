@@ -1,4 +1,4 @@
-"""Synthetic Bernoulli tests (Tech Spec §5): each algorithm recovers the best of 7 arms."""
+"""Synthetic Bernoulli tests: each algorithm recovers the best of 7 arms."""
 import numpy as np
 import pytest
 

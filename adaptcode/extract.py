@@ -1,4 +1,4 @@
-"""Code-extraction rule v2 (Tech Spec §8.2).
+"""Code-extraction rule v2.
 
 1. Take the first fenced code block if one exists (an unterminated fence, as produced by the
    "```\\n\\n" stop sequence, runs to the end of the reply); else the full reply text.

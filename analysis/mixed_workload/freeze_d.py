@@ -20,7 +20,7 @@ FROZEN_FILES = [
     "analysis/mixed_workload/policy_d.py",
     "analysis/mixed_workload/analyse_d.py",
     "analysis/mixed_workload/freeze_d.py",
-    # what part D calls or quotes, pinned so that it cannot change under it
+    # Pin the code used in the feedback replay.
     "analysis/mixed_workload/policy_c.py",
     "analysis/mixed_workload/analyse_c.py",
     "analysis/mixed_workload/prep_c.py",
@@ -34,14 +34,14 @@ FROZEN_FILES = [
     "bandits/base.py",
     "bandits/linucb.py",
 ]
-# Stored records part D reads. Pinned by checksum here, unread.
+# Pin the feedback replay inputs by checksum.
 INPUT_RECORDS = [
     "results/ds1000/freeze/qwen-7b/conditions.jsonl",
     "results/controls/part_b/freeze/roster.json",
     "results/controls/part_b/scores.jsonl",
     "results/mixed_workload/prep/part_c_keys.json",
     "results/mixed_workload/prep/version_flag_v2.json",
-    "artifacts/ds1000/qwen-7b/adaptcode.db",          # N's 7B executions (not in git)
+    "artifacts/ds1000/qwen-7b/adaptcode.db",          # the DS-1000 7B executions (not in git)
     "artifacts/full/adaptcode.db",                         # the full run's executions (not in git)
     "artifacts/mixed_workload/prep/tasks.jsonl.gz",            # the control's shown texts (not in git)
 ]

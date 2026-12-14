@@ -1,4 +1,4 @@
-"""Disjoint LinUCB (Li et al., 2010), §5.1. A_a <- I_d, b_a <- 0; ties -> uniform random."""
+"""Disjoint LinUCB (Li et al., 2010). A_a <- I_d, b_a <- 0; ties -> uniform random."""
 from __future__ import annotations
 
 import numpy as np

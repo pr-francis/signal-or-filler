@@ -71,6 +71,8 @@ Run `python scripts/score.py ds1000 holm` after all three. For the separate rout
 
 ## Other benchmarks
 
+We retain [`count_step.py`](../analysis/ndonnxeval/count_step/count_step.py) verbatim for checksum-verified replay of the dated NdonnxEval analysis record. Its historical document references belong to that record. The paper tables use the [aggregate summaries](../results/ndonnxeval/summary.json).
+
 - HumanEval and MBPP: run `python scripts/prepare_data.py controls` with `passages`, `index`, `tasks`, `retrieve`, `leakage`, `calibrate --pass 1`, `calibrate --pass 2` and `certify`. Use `freeze-controls` for `roster`, `prompts`, `split` and `manifest`. After generation, run `python scripts/score.py controls score` and `python scripts/score.py controls analyse`.
 - GitChameleon needs [62 images](../results/gitchameleon/environments.json), a persistent rootless Docker engine with cgroup v2 and systemd, and the [local evaluator bundle](../adaptcode/evaluation/gitchameleon.py). Run `python scripts/prepare_data.py gitchameleon engine` and then `attest` before extracting documentation or scoring. Repeat both after changing engines.
 - Mixed workloads use the completed 7B runs. See `python scripts/prepare_data.py mixed --help` and `python scripts/score.py part-c --help` for replay inputs.

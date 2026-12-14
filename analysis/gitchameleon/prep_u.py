@@ -67,7 +67,7 @@ def cmd_attest(_args) -> None:
 
 # corpus
 def run_worker(image: str, payload: dict) -> tuple[list[dict], dict, dict]:
-    """One documentation walk in a fresh container with E's isolation settings (no network, read-only
+    """One documentation walk in a fresh container with the evaluator’s isolation settings (no network, read-only
     root, 1 CPU, 2 GiB, unprivileged user). Returns the units, the worker's summary and the receipt."""
     from adaptcode.evaluation.runner import _bounded_process, docker_arguments, remove_container
 
