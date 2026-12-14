@@ -1,0 +1,58 @@
+{
+ "families": {
+  "control": {
+   "flagged": 0,
+   "fold_sizes": [
+    118,
+    117,
+    117,
+    117,
+    117
+   ],
+   "groups": 586,
+   "keys": {
+    "matplotlib|not pinned": 2,
+    "numpy|not pinned": 52,
+    "other|not pinned": 532
+   },
+   "requests": 586,
+   "share_of_stream": 0.3694829760403531
+  },
+  "ds1000": {
+   "flagged": 47,
+   "fold_sizes": [
+    202,
+    191,
+    197,
+    207,
+    203
+   ],
+   "groups": 452,
+   "keys": {
+    "matplotlib|not pinned": 161,
+    "numpy|not pinned": 194,
+    "pandas|not pinned": 307,
+    "pandas|pinned": 2,
+    "pytorch|not pinned": 70,
+    "scipy|not pinned": 112,
+    "sklearn|not pinned": 107,
+    "tensorflow|not pinned": 2,
+    "tensorflow|pinned": 45
+   },
+   "requests": 1000,
+   "share_of_stream": 0.6305170239596469
+  }
+ },
+ "folds": 5,
+ "requests": 1586,
+ "unseen_keys": {
+  "control": {
+   "held_out_requests": 586,
+   "key_unseen_in_training": 0
+  },
+  "ds1000": {
+   "held_out_requests": 1000,
+   "key_unseen_in_training": 4
+  }
+ }
+}

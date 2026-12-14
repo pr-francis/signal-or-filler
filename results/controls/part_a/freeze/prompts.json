@@ -1,0 +1,59 @@
+{
+ "answer_prompts": {
+  "cells": 2000,
+  "rows": 1992,
+  "sha256": "5cdc5d0a6a45dc8e638563df68d4493d7020d1d4b764d62c7fbff453bc1f3b08"
+ },
+ "conditions_file_sha256": "2e07724c7cfb4ec5cd8971c5059dba17e57f4efc9a82ed48cdd7a5e5991fbe23",
+ "decode_hash": "f6631cf60694e652bcc73d11529dee93e8eded84a1be22c03ea951b6574c0650",
+ "inputs": {
+  "full_db_retrievals": "artifacts/full/adaptcode.db, table retrievals, arms 2, 4, 6",
+  "retrieval_v2.jsonl": "6d24744f5350a107400c9daf75359bdce072ad392ff7a168d19dd49c5f84767d"
+ },
+ "model_id": "qwen2.5-coder-7b-instruct-awq@selfhost-vllm-colab-t4",
+ "prompt_tokens": {
+  "answers": {
+   "max": 5717,
+   "median": 2926,
+   "total": 5488725
+  },
+  "routing": {
+   "max": 2950,
+   "median": 334,
+   "total": 765478
+  }
+ },
+ "provider_version": "vllm-0.15.1/Qwen/Qwen2.5-Coder-7B-Instruct-AWQ@8e8ed243bbe6",
+ "require": {
+  "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+  "engine": "vllm==0.15.1",
+  "load": {
+   "dtype": "half",
+   "gpu_memory_utilization": 0.82,
+   "max_model_len": 8192,
+   "num_gpu_blocks_override": 5539,
+   "quantization": "awq",
+   "seed": 0
+  },
+  "model": "Qwen/Qwen2.5-Coder-7B-Instruct-AWQ",
+  "revision": "8e8ed243bbe6f9a5aff549a0924562fc719b2b8a",
+  "tokenizer": "Qwen/Qwen2.5-Coder-7B-Instruct-AWQ",
+  "tokenizer_revision": "8e8ed243bbe6f9a5aff549a0924562fc719b2b8a"
+ },
+ "route_decode_hash": "route-v1-64eae49ff7aa",
+ "routing_conditions_file_sha256": "a1da66d790783ff8df3652eb96dd455003b191d81a03abf32b919242035bc69a",
+ "routing_prompts": {
+  "cells": 2000,
+  "rows": 1992,
+  "sha256": "e0cfc231c19e8549619eb188c6ed1aec607ffa3537c7b16c6ee7ad0da4971ca5"
+ },
+ "units_per_prompt": {
+  "CA-S": {
+   "6": 1000
+  },
+  "CA-V": {
+   "4": 112,
+   "6": 888
+  }
+ }
+}

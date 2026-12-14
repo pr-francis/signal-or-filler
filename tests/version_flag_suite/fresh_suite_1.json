@@ -1,0 +1,1833 @@
+{
+ "definition": "A programming request is flagged when its text states an explicit version, or version range, for a named third-party Python library or package (not the Python interpreter, an operating system, CUDA, a driver, pip, conda or a non-Python tool, and not numbers or code comparisons that are not library versions).",
+ "cases": [
+  {
+   "id": "req-001",
+   "category": "requirements",
+   "text": "My requirements.txt has pandas==1.3.5 and I need to pivot a table of monthly sales by region so that missing months show as zero. How do I write the pivot?",
+   "flag": true,
+   "pins": [
+    [
+     "pandas",
+     "1.3.5"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "exact specifier inside a sentence"
+  },
+  {
+   "id": "req-002",
+   "category": "requirements",
+   "text": "Environment: numpy >= 1.21\nWrite a function that returns, for each row of a 2-D array, the column indices of its k largest values.",
+   "flag": true,
+   "pins": [
+    [
+     "numpy",
+     "1.21"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "lower bound with spaces around the operator"
+  },
+  {
+   "id": "req-003",
+   "category": "requirements",
+   "text": "we only allow scipy<2.0 in this repo. give me a sparse linear solver wrapper that falls back to a dense solve when the matrix is smaller than 200 rows",
+   "flag": true,
+   "pins": [
+    [
+     "scipy",
+     "2.0"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "upper bound, no spaces, lower-case prose"
+  },
+  {
+   "id": "req-004",
+   "category": "requirements",
+   "text": "setup.cfg says python_requires>=3.9. Can I use the match statement in the CLI entry point, or do I need an if/elif fallback?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "only the Python interpreter is constrained"
+  },
+  {
+   "id": "req-005",
+   "category": "requirements",
+   "text": "torch ~= 2.1.0 is what the cluster provides. How do I freeze the first two blocks of a ResNet and train only the classification head?",
+   "flag": true,
+   "pins": [
+    [
+     "torch",
+     "2.1.0"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "compatible-release specifier with spaces"
+  },
+  {
+   "id": "req-006",
+   "category": "requirements",
+   "text": "Our lock file says requests!=2.30.0 because of a proxy bug in that release. Can you write a session with retries and exponential backoff that I can reuse across modules?",
+   "flag": true,
+   "pins": [
+    [
+     "requests",
+     "2.30.0"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "exclusion specifier names an explicit version"
+  },
+  {
+   "id": "req-007",
+   "category": "requirements",
+   "text": "I ran\n    pip install \"django>=4.2,<5.0\"\nand now makemigrations complains that a new non-null field has no default. What is the cleanest fix for a table that already has rows?",
+   "flag": true,
+   "pins": [
+    [
+     "django",
+     "4.2"
+    ],
+    [
+     "django",
+     "5.0"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "quoted range in a pip install line"
+  },
+  {
+   "id": "req-008",
+   "category": "requirements",
+   "text": "requirements.txt:\nflask==2.2.5\nsqlalchemy==1.4.49\ngunicorn==21.2.0\n\nAdd a health-check endpoint that also pings the database and returns 503 when the ping fails.",
+   "flag": true,
+   "pins": [
+    [
+     "flask",
+     "2.2.5"
+    ],
+    [
+     "sqlalchemy",
+     "1.4.49"
+    ],
+    [
+     "gunicorn",
+     "21.2.0"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "requirements fragment with three exact pins; 503 is a status code"
+  },
+  {
+   "id": "req-009",
+   "category": "requirements",
+   "text": "pip install --upgrade \"pandas[excel]\"\nAfter upgrading, how do I convert a column of strings like '3,5' and '12,25' to floats?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "install line with an extra but no version; the numbers are data"
+  },
+  {
+   "id": "req-010",
+   "category": "requirements",
+   "text": "Library: nltk==3.6.3\nSplit the paragraph into sentences and count how many of them contain a modal verb.",
+   "flag": true,
+   "pins": [
+    [
+     "nltk",
+     "3.6.3"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "labelled library line with exact pin"
+  },
+  {
+   "id": "req-011",
+   "category": "requirements",
+   "text": "Deps are uvicorn[standard]==0.23.2 and fastapi==0.103.1. I want a websocket route that broadcasts every incoming message to all connected clients.",
+   "flag": true,
+   "pins": [
+    [
+     "uvicorn",
+     "0.23.2"
+    ],
+    [
+     "fastapi",
+     "0.103.1"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "extras before the operator; second pin ends the sentence"
+  },
+  {
+   "id": "req-012",
+   "category": "requirements",
+   "text": "pip install scikit-learn==1.2.2 worked, but my OneHotEncoder call now warns that an argument was renamed. Show me the call that returns a dense array without the warning.",
+   "flag": true,
+   "pins": [
+    [
+     "scikit-learn",
+     "1.2.2"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "hyphenated name pinned in a pip line"
+  },
+  {
+   "id": "req-013",
+   "category": "requirements",
+   "text": "requirements.txt\nnumpy\nscipy\nmatplotlib\n\nFit a damped sine to noisy samples and plot the residuals under the fit.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "requirements fragment with bare names, no versions"
+  },
+  {
+   "id": "req-014",
+   "category": "requirements",
+   "text": "Pinned in setup.cfg:\n    install_requires =\n        beautifulsoup4>=4.11\n        lxml>=4.9,<5\nScrape every table on a page into a list of dicts keyed by the header cells.",
+   "flag": true,
+   "pins": [
+    [
+     "beautifulsoup4",
+     "4.11"
+    ],
+    [
+     "lxml",
+     "4.9"
+    ],
+    [
+     "lxml",
+     "5"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "setup.cfg block, one lower bound and one range"
+  },
+  {
+   "id": "req-015",
+   "category": "requirements",
+   "text": "conda install -c conda-forge xarray=2023.6.0 dask=2023.7.1\nAfter that, how do I open 40 NetCDF files lazily and take the mean over time?",
+   "flag": true,
+   "pins": [
+    [
+     "xarray",
+     "2023.6.0"
+    ],
+    [
+     "dask",
+     "2023.7.1"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "conda single-equals pins of two libraries"
+  },
+  {
+   "id": "req-016",
+   "category": "requirements",
+   "text": "Need help with this pyproject:\n[tool.poetry.dependencies]\npydantic = \"^1.10.12\"\nhttpx = \"~0.24.1\"\nHow do I validate a nested list of addresses that comes back from an httpx call?",
+   "flag": true,
+   "pins": [
+    [
+     "pydantic",
+     "1.10.12"
+    ],
+    [
+     "httpx",
+     "0.24.1"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "poetry caret and tilde constraints"
+  },
+  {
+   "id": "req-017",
+   "category": "requirements",
+   "text": "PyYAML>=5.4,<6.0 -- what is the safe way to load a config file that uses anchors and merge keys?",
+   "flag": true,
+   "pins": [
+    [
+     "pyyaml",
+     "5.4"
+    ],
+    [
+     "pyyaml",
+     "6.0"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "mixed-case name with a range"
+  },
+  {
+   "id": "req-018",
+   "category": "requirements",
+   "text": "conda create -n etl python==3.10\nconda activate etl\nThen I want a script that walks a folder, reads every parquet file and prints the row count of each.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "conda line pins only the interpreter"
+  },
+  {
+   "id": "req-019",
+   "category": "requirements",
+   "text": "The Dockerfile does\nRUN pip install --no-cache-dir transformers==4.33.2 tokenizers==0.13.3\nHow do I batch-encode pairs of sentences so that only the second sentence gets truncated?",
+   "flag": true,
+   "pins": [
+    [
+     "transformers",
+     "4.33.2"
+    ],
+    [
+     "tokenizers",
+     "0.13.3"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "two exact pins in a Dockerfile RUN line"
+  },
+  {
+   "id": "req-020",
+   "category": "requirements",
+   "text": "Stuck with tensorflow==2.11.* on the build machine. Write a tf.data pipeline that shuffles, batches by 64 and prefetches.",
+   "flag": true,
+   "pins": [
+    [
+     "tensorflow",
+     "2.11.*"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "wildcard patch level is still an explicit version"
+  },
+  {
+   "id": "req-021",
+   "category": "requirements",
+   "text": "environment.yml\n  dependencies:\n    - python=3.10\n    - geopandas=0.13.2\n    - shapely=2.0.1\nJoin points to polygons spatially and keep the points that match nothing.",
+   "flag": true,
+   "pins": [
+    [
+     "geopandas",
+     "0.13.2"
+    ],
+    [
+     "shapely",
+     "2.0.1"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "environment block; the python line is not a library pin"
+  },
+  {
+   "id": "req-022",
+   "category": "requirements",
+   "text": "conda install cudatoolkit=11.8\nHow can I check from Python that the GPU is visible and how much of its memory is free?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "CUDA toolkit version only"
+  },
+  {
+   "id": "req-023",
+   "category": "requirements",
+   "text": "pip freeze | grep -i celery prints celery==5.3.4 . A task declared with bind=True retries forever; how do I cap it at 3 attempts with 30 seconds between them?",
+   "flag": true,
+   "pins": [
+    [
+     "celery",
+     "5.3.4"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "pip freeze output quoted in a sentence"
+  },
+  {
+   "id": "req-024",
+   "category": "requirements",
+   "text": "I need this to run under polars>=0.19.0. Group by customer, take the last 3 orders of each, and compute the mean basket value.",
+   "flag": true,
+   "pins": [
+    [
+     "polars",
+     "0.19.0"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "lower bound followed directly by a full stop"
+  },
+  {
+   "id": "req-025",
+   "category": "requirements",
+   "text": "requirements-dev.txt\npytest==7.4.2\npytest-cov==4.1.0\nhypothesis==6.87.0\n\nWrite a property test that says decode(encode(x)) == x for any bytes value.",
+   "flag": true,
+   "pins": [
+    [
+     "pytest",
+     "7.4.2"
+    ],
+    [
+     "pytest-cov",
+     "4.1.0"
+    ],
+    [
+     "hypothesis",
+     "6.87.0"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "three exact pins; the last == is a code comparison"
+  },
+  {
+   "id": "req-026",
+   "category": "requirements",
+   "text": "Using `pip install 'sqlmodel==0.0.8'`. How do I declare a many-to-many link table that carries an extra column?",
+   "flag": true,
+   "pins": [
+    [
+     "sqlmodel",
+     "0.0.8"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "single-quoted pin inside backticks"
+  },
+  {
+   "id": "req-027",
+   "category": "requirements",
+   "text": "python -m pip install --upgrade pip==23.2.1 setuptools wheel\nThe command ends with 'externally-managed-environment' on my distro. What is the right way around that?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "only pip itself has a version; pip is excluded by the definition"
+  },
+  {
+   "id": "req-028",
+   "category": "requirements",
+   "text": "We test against the pre-release: pip install --pre numpy==2.0.0rc1 . Which of these calls need changing: np.float_(x), np.NaN, np.round_(a, 2)?",
+   "flag": true,
+   "pins": [
+    [
+     "numpy",
+     "2.0.0rc1"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "pre-release exact pin"
+  },
+  {
+   "id": "req-029",
+   "category": "requirements",
+   "text": "Typer==0.9.0 , Rich==13.5.2\nMake a CLI with two sub-commands, 'sync' and 'status', that share one --verbose flag.",
+   "flag": true,
+   "pins": [
+    [
+     "typer",
+     "0.9.0"
+    ],
+    [
+     "rich",
+     "13.5.2"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "capitalised names, comma-separated pins"
+  },
+  {
+   "id": "req-030",
+   "category": "requirements",
+   "text": "tox.ini has deps = pytest>=7 ; attrs==23.1.0 . Why would attrs.define ignore my validator when I assign to the attribute after creation?",
+   "flag": true,
+   "pins": [
+    [
+     "pytest",
+     "7"
+    ],
+    [
+     "attrs",
+     "23.1.0"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "single-number lower bound plus an exact pin"
+  },
+  {
+   "id": "req-031",
+   "category": "requirements",
+   "text": "Dockerfile:\nFROM python:3.11-slim\nRUN apt-get install -y libpq-dev=15.4-0+deb12u1\nRUN pip install psycopg2\nWhy does the build stop with 'pg_config executable not found'?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "image tag and a Debian system package; psycopg2 has no version"
+  },
+  {
+   "id": "req-032",
+   "category": "requirements",
+   "text": "It has to install with\n  pip install \"spacy>=3.5,<3.7\" \"thinc>=8.1.8\"\nWrite a custom pipeline component that marks tokens written entirely in upper case.",
+   "flag": true,
+   "pins": [
+    [
+     "spacy",
+     "3.5"
+    ],
+    [
+     "spacy",
+     "3.7"
+    ],
+    [
+     "thinc",
+     "8.1.8"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "two quoted requirements, one a range"
+  },
+  {
+   "id": "req-033",
+   "category": "requirements",
+   "text": "(venv) $ pip list\nPackage    Version\nclick      8.1.7\nJinja2     3.1.2\nMarkupSafe 2.1.3\nFrom a click command, render a template held in a string with autoescape switched on.",
+   "flag": true,
+   "pins": [
+    [
+     "click",
+     "8.1.7"
+    ],
+    [
+     "jinja2",
+     "3.1.2"
+    ],
+    [
+     "markupsafe",
+     "2.1.3"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "pip list table gives installed versions of three libraries"
+  },
+  {
+   "id": "req-034",
+   "category": "requirements",
+   "text": "Our Pipfile:\n[packages]\npsycopg2-binary = \"==2.9.7\"\nalembic = \">=1.11\"\nWrite a migration that adds a nullable JSONB column and backfills it in batches of 5000 rows.",
+   "flag": true,
+   "pins": [
+    [
+     "psycopg2-binary",
+     "2.9.7"
+    ],
+    [
+     "alembic",
+     "1.11"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "Pipfile entries with the operator inside the quotes"
+  },
+  {
+   "id": "req-035",
+   "category": "requirements",
+   "text": "lightgbm===3.3.5 (yes, three equals signs, our mirror only carries that wheel). Train a ranker with query groups and report NDCG at 10.",
+   "flag": true,
+   "pins": [
+    [
+     "lightgbm",
+     "3.3.5"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "arbitrary-equality operator"
+  },
+  {
+   "id": "req-036",
+   "category": "requirements",
+   "text": "pip install -r requirements.txt fails with\nERROR: Could not find a version that satisfies the requirement torch (from versions: none)\non Python 3.13. What should I change?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "error mentions torch without a version; only the Python version is given"
+  },
+  {
+   "id": "req-037",
+   "category": "requirements",
+   "text": "I must keep pillow>=9.5,!=10.0.0 . Resize every PNG in a folder to 512 px wide and keep the transparency.",
+   "flag": true,
+   "pins": [
+    [
+     "pillow",
+     "9.5"
+    ],
+    [
+     "pillow",
+     "10.0.0"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "lower bound plus an excluded release"
+  },
+  {
+   "id": "req-038",
+   "category": "requirements",
+   "text": "setup.py excerpt:\n    install_requires=['networkx>=2.8', 'pyvis==0.3.2'],\nDraw the largest connected component with node size proportional to degree.",
+   "flag": true,
+   "pins": [
+    [
+     "networkx",
+     "2.8"
+    ],
+    [
+     "pyvis",
+     "0.3.2"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "install_requires list in setup.py"
+  },
+  {
+   "id": "req-039",
+   "category": "requirements",
+   "text": "numba==0.57.1 ; python_version < \"3.11\"\nllvmlite==0.40.1\n\nJIT-compile a rolling median over a 1-D float array, window 25.",
+   "flag": true,
+   "pins": [
+    [
+     "numba",
+     "0.57.1"
+    ],
+    [
+     "llvmlite",
+     "0.40.1"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "exact pins; the environment marker is about Python and is not a pin"
+  },
+  {
+   "id": "req-040",
+   "category": "requirements",
+   "text": "The notebook's first cell is `%pip install -q statsmodels==0.14.0 pmdarima==2.0.3`. Fit a seasonal ARIMA on weekly data and forecast 12 steps ahead.",
+   "flag": true,
+   "pins": [
+    [
+     "statsmodels",
+     "0.14.0"
+    ],
+    [
+     "pmdarima",
+     "2.0.3"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "notebook magic install line with two pins"
+  },
+  {
+   "id": "req-041",
+   "category": "requirements",
+   "text": "npm install chart.js@4.4.0 && pip install flask\nServe a JSON endpoint with 12 monthly totals that the chart on the page can read.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "the version belongs to an npm package; flask has none"
+  },
+  {
+   "id": "req-042",
+   "category": "requirements",
+   "text": "Given dependency: redis>=4.6 (the asyncio client is included there). Implement a sliding-window rate limiter, 100 calls per 60 s per user.",
+   "flag": true,
+   "pins": [
+    [
+     "redis",
+     "4.6"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "declared Python dependency with a lower bound"
+  },
+  {
+   "id": "req-043",
+   "category": "requirements",
+   "text": "uv add 'sqlalchemy[asyncio]>=2.0.20' 'asyncpg==0.28.0'\nShow a small repository class with get, list and upsert built on select() and an async session.",
+   "flag": true,
+   "pins": [
+    [
+     "sqlalchemy",
+     "2.0.20"
+    ],
+    [
+     "asyncpg",
+     "0.28.0"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "uv add line, extras, bound and exact pin"
+  },
+  {
+   "id": "req-044",
+   "category": "requirements",
+   "text": "Marshmallow<4,>=3.19 is what the service declares. I need a schema that renames snake_case fields to camelCase on dump only.",
+   "flag": true,
+   "pins": [
+    [
+     "marshmallow",
+     "4"
+    ],
+    [
+     "marshmallow",
+     "3.19"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "range written upper bound first, capitalised name"
+  },
+  {
+   "id": "req-045",
+   "category": "requirements",
+   "text": "In constraints.txt we force protobuf==3.20.3 and grpcio==1.56.2. Generate a server-streaming example where the client sets a deadline of 2.5 seconds.",
+   "flag": true,
+   "pins": [
+    [
+     "protobuf",
+     "3.20.3"
+    ],
+    [
+     "grpcio",
+     "1.56.2"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "two pins in prose; 2.5 is a duration"
+  },
+  {
+   "id": "req-046",
+   "category": "requirements",
+   "text": "conda install pytorch torchvision pytorch-cuda=11.8 -c pytorch -c nvidia\nAfter this, torch.cuda.is_available() is still False inside my notebook. What should I check first?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": true,
+   "note": "debatable: pytorch-cuda is a named conda package but 11.8 selects the CUDA version; the libraries themselves carry no version"
+  },
+  {
+   "id": "req-047",
+   "category": "requirements",
+   "text": "Dash==2.13.0, plotly==5.16.1, python 3.11. Build a page with a dropdown that filters a scatter plot by continent.",
+   "flag": true,
+   "pins": [
+    [
+     "dash",
+     "2.13.0"
+    ],
+    [
+     "plotly",
+     "5.16.1"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "two pins; the Python version beside them is not a pin"
+  },
+  {
+   "id": "req-048",
+   "category": "requirements",
+   "text": "pip install torch==2.1.0+cu118 --index-url https://download.pytorch.org/whl/cu118\nGive me a quick benchmark that times a 4096 by 4096 matmul on the GPU and on the CPU.",
+   "flag": true,
+   "pins": [
+    [
+     "torch",
+     "2.1.0+cu118"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "exact pin with a local version label"
+  },
+  {
+   "id": "req-049",
+   "category": "requirements",
+   "text": "pip install git+https://github.com/acme-labs/quantkit.git@v0.9.2\nWith that install, write a loader that reads tick data from CSV and resamples it to 5-minute bars.",
+   "flag": true,
+   "pins": [
+    [
+     "quantkit",
+     "0.9.2"
+    ]
+   ],
+   "ambiguous": true,
+   "note": "debatable: a git tag fixes the release but it is not a version specifier; best guess is a pin"
+  },
+  {
+   "id": "req-050",
+   "category": "requirements",
+   "text": "requires-python = \">=3.8,<3.12\"\ndependencies = [\"rich\", \"typer\"]\nWith this pyproject, how do I expose a console script called 'tidy' that calls main() in cli.py?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "range applies to Python; the two dependencies have no versions"
+  },
+  {
+   "id": "prose-001",
+   "category": "prose",
+   "text": "I'm using scikit-learn version 0.24.2 and need to calibrate a random forest's probabilities, then plot the reliability curve.",
+   "flag": true,
+   "pins": [
+    [
+     "scikit-learn",
+     "0.24.2"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "name, the word version, number"
+  },
+  {
+   "id": "prose-002",
+   "category": "prose",
+   "text": "Round 3.14159 to one decimal and then to three, and explain why 2.675 rounds down to 2.67 in Python.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "decimals in the task"
+  },
+  {
+   "id": "prose-003",
+   "category": "prose",
+   "text": "See section 2.1 of the attached spec: the parser must accept dates like 2024-03-15 and reject 2024-13-01. Write it with only the standard library.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "section number and dates"
+  },
+  {
+   "id": "prose-004",
+   "category": "prose",
+   "text": "With matplotlib v3.4, how can I put one shared colour bar to the right of a 2 by 3 grid of heat maps?",
+   "flag": true,
+   "pins": [
+    [
+     "matplotlib",
+     "3.4"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "name followed by v-prefixed version; the grid size is not a version"
+  },
+  {
+   "id": "prose-005",
+   "category": "prose",
+   "text": "I'm on Python 3.8, so no match statement and no union types written with a bar. Write a small dispatcher for five kinds of message.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "interpreter version only"
+  },
+  {
+   "id": "prose-006",
+   "category": "prose",
+   "text": "On version 2.0.1 of networkx, what replaces the old helper that returned the connected components as subgraphs?",
+   "flag": true,
+   "pins": [
+    [
+     "networkx",
+     "2.0.1"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "version X of name"
+  },
+  {
+   "id": "prose-007",
+   "category": "prose",
+   "text": "Ubuntu 22.04\nCUDA 11.8, driver 535.104\none RTX 3090, 24 GB\nWhy does my training script use only 2.3 GB and sit at 40 percent utilisation?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "operating system, CUDA, driver and hardware numbers"
+  },
+  {
+   "id": "prose-008",
+   "category": "prose",
+   "text": "Keep only the readings above a threshold of 0.75, then average them in windows of 2.5 seconds, with numpy.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "threshold and duration; numpy named without a version"
+  },
+  {
+   "id": "prose-009",
+   "category": "prose",
+   "text": "I have torch 1.13.1 installed. Write a training loop with gradient accumulation over 4 steps and mixed precision.",
+   "flag": true,
+   "pins": [
+    [
+     "torch",
+     "1.13.1"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "bare name and version, stated as installed"
+  },
+  {
+   "id": "prose-010",
+   "category": "prose",
+   "text": "My array has shape 3 by 224 by 224 and I need 224 by 224 by 3 for plotting with matplotlib. Which call does that without copying the data?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "array shapes"
+  },
+  {
+   "id": "prose-011",
+   "category": "prose",
+   "text": "This must work on pandas 0.25. Explode a column that holds lists into one row per element, keeping the other columns as they are.",
+   "flag": true,
+   "pins": [
+    [
+     "pandas",
+     "0.25"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "bare name and version at the end of a sentence"
+  },
+  {
+   "id": "prose-012",
+   "category": "prose",
+   "text": "Ping every host from 192.168.1.10 to 192.168.1.50 in parallel with asyncio and print the ones that answer within 1.5 seconds.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "IP addresses and a timeout"
+  },
+  {
+   "id": "prose-013",
+   "category": "prose",
+   "text": "Each ticket costs 12.50 and groups of 10 or more get 7.5 percent off. Write the function and a few pytest cases for it.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "money and a percentage; pytest has no version"
+  },
+  {
+   "id": "prose-014",
+   "category": "prose",
+   "text": "We are stuck on TensorFlow 1.15 for another quarter. How do I export a frozen graph from a session and load it again for inference?",
+   "flag": true,
+   "pins": [
+    [
+     "tensorflow",
+     "1.15"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "capitalised name and version"
+  },
+  {
+   "id": "prose-015",
+   "category": "prose",
+   "text": "In step 1.5 of the tutorial they normalise the features before the split, which leaks. Rewrite steps 1.4 to 1.6 with a scikit-learn pipeline so the scaler is fitted on the training fold only.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "tutorial step numbers next to a library name"
+  },
+  {
+   "id": "prose-016",
+   "category": "prose",
+   "text": "This has to run on pandas 1.x, so no copy-on-write tricks. What is an efficient way to build a frame row by row inside a loop?",
+   "flag": true,
+   "pins": [
+    [
+     "pandas",
+     "1.x"
+    ]
+   ],
+   "ambiguous": true,
+   "note": "debatable: a major line (1.x) rather than a specific version; best guess is a pin"
+  },
+  {
+   "id": "prose-017",
+   "category": "prose",
+   "text": "Compare the answers of Llama 3.1 and Mistral 7B on 200 prompts, compute the agreement rate, and store the table with pandas. GPT-2 is the baseline.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "model names, not library versions"
+  },
+  {
+   "id": "prose-018",
+   "category": "prose",
+   "text": "The server only has NumPy 1.19.5. Is there a way to get a sliding window view over an array without copying it?",
+   "flag": true,
+   "pins": [
+    [
+     "numpy",
+     "1.19.5"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "mixed-case name and version before a full stop"
+  },
+  {
+   "id": "prose-019",
+   "category": "prose",
+   "text": "Figure 4.2 in the report should become a grouped bar chart: 3 groups, 4 bars each, error bars of one standard deviation, drawn with seaborn.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "figure number and counts"
+  },
+  {
+   "id": "prose-020",
+   "category": "prose",
+   "text": "The warehouse is at latitude 30.0444 and longitude 31.2357. Compute the great-circle distance to each of 500 customers held in a pandas frame.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "coordinates and a count"
+  },
+  {
+   "id": "prose-021",
+   "category": "prose",
+   "text": "Target is SQLAlchemy 1.3 with the legacy Query API. Show a query that joins orders to customers and counts the orders per city.",
+   "flag": true,
+   "pins": [
+    [
+     "sqlalchemy",
+     "1.3"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "named library with its version as the target"
+  },
+  {
+   "id": "prose-022",
+   "category": "prose",
+   "text": "I'm on the latest numpy and np.bool is gone. What should I write instead in old code that used it?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": true,
+   "note": "debatable: 'latest' points at a version without stating one; best guess is no pin"
+  },
+  {
+   "id": "prose-023",
+   "category": "prose",
+   "text": "My job runs on a machine with 2 Xeon 6248 processors and 4 Tesla V100 cards. How should I set the number of data loader workers in PyTorch?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "hardware model numbers; PyTorch has no version"
+  },
+  {
+   "id": "prose-024",
+   "category": "prose",
+   "text": "Written against release 4.9.3 of lxml: strip all namespaces from an XML tree and write it back pretty-printed.",
+   "flag": true,
+   "pins": [
+    [
+     "lxml",
+     "4.9.3"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "release X of name"
+  },
+  {
+   "id": "prose-025",
+   "category": "prose",
+   "text": "Learning rate 0.001, weight decay 0.01, dropout 0.3, batch 64, for 20 epochs. Wrap this in a config dataclass and a keras training function.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "hyperparameters"
+  },
+  {
+   "id": "prose-026",
+   "category": "prose",
+   "text": "The deadline moved from 3.11 to 17.11, so recompute the working days left; the holidays are on 6.11 and 13.11. Use pandas for the calendar.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "day.month dates that look like versions"
+  },
+  {
+   "id": "prose-027",
+   "category": "prose",
+   "text": "Please keep it compatible with Flask 1.1.4 (yes, old). I want a before-request hook that rejects calls without an API key header.",
+   "flag": true,
+   "pins": [
+    [
+     "flask",
+     "1.1.4"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "compatible with name and version"
+  },
+  {
+   "id": "prose-028",
+   "category": "prose",
+   "text": "Infrastructure: PostgreSQL 15, a Redis 7.2 server for the cache, Node 20 for the front end. I need a Python worker that reads a queue and writes rows in batches of 500.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "database, cache server and Node versions are not Python libraries"
+  },
+  {
+   "id": "prose-029",
+   "category": "prose",
+   "text": "I upgraded pydantic from 1.10 to 2.4 and my validators stopped running. What is the new way to write a field validator that can see the other fields?",
+   "flag": true,
+   "pins": [
+    [
+     "pydantic",
+     "1.10"
+    ],
+    [
+     "pydantic",
+     "2.4"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "old and new version of the same library both stated"
+  },
+  {
+   "id": "prose-030",
+   "category": "prose",
+   "text": "I upgraded from Python 3.9 to 3.12 and my asyncio code now warns that there is no current event loop. What changed, and how should the entry point look?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "interpreter versions; asyncio is standard library"
+  },
+  {
+   "id": "prose-031",
+   "category": "prose",
+   "text": "We moved to torch 2 last month. Does compiling the model help for a small MLP with batch size 32, or is it only worth it for big networks?",
+   "flag": true,
+   "pins": [
+    [
+     "torch",
+     "2"
+    ]
+   ],
+   "ambiguous": true,
+   "note": "debatable: only a major number is given; best guess is a pin"
+  },
+  {
+   "id": "prose-032",
+   "category": "prose",
+   "text": "Chapter 7.3 asks for a trie with insert, search and prefix count. Give me a version with a dictionary per node and a version with arrays of 26.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "chapter number; 'version' means a variant of the solution"
+  },
+  {
+   "id": "prose-033",
+   "category": "prose",
+   "text": "Our grader runs beautifulsoup4 at version 4.9.3. Extract the text of every list item that has a link inside it.",
+   "flag": true,
+   "pins": [
+    [
+     "beautifulsoup4",
+     "4.9.3"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "name at version X"
+  },
+  {
+   "id": "prose-034",
+   "category": "prose",
+   "text": "The data sits in numpy: 2.5 million rows, 12 columns. What is the fastest way to z-score every column without a second copy in memory?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "row count right after the library name"
+  },
+  {
+   "id": "prose-035",
+   "category": "prose",
+   "text": "Windows 11, 16 GB of RAM, conda 23.7.4, pip 23.2.\nThe same pandas script takes 4.2 seconds here and 0.9 on my colleague's Mac. Where do I start looking?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "operating system, conda and pip versions, timings"
+  },
+  {
+   "id": "prose-036",
+   "category": "prose",
+   "text": "I want a box plot per group with the individual points jittered on top and the outliers hidden (seaborn 0.11, cannot upgrade).",
+   "flag": true,
+   "pins": [
+    [
+     "seaborn",
+     "0.11"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "bare name and version in a parenthesis"
+  },
+  {
+   "id": "prose-037",
+   "category": "prose",
+   "text": "Version 2 of our API returns prices as strings like 19.99. Write a requests call that fetches page 3 and sums the prices as decimals.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "the version is of the user's own API; price and page number"
+  },
+  {
+   "id": "prose-038",
+   "category": "prose",
+   "text": "Environment note:\nthe saved model was trained with gensim version 3.8.3 and has to be loaded with the same one.\nHow do I load the vectors and get the ten nearest words to a query?",
+   "flag": true,
+   "pins": [
+    [
+     "gensim",
+     "3.8.3"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "environment note in words, multi-line"
+  },
+  {
+   "id": "prose-039",
+   "category": "prose",
+   "text": "Draft 0.3 of the design doc says the cache should expire entries after 1.5 hours and hold at most 10000 keys. Implement it as a small class around an ordered dictionary.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "document draft number, duration and a count"
+  },
+  {
+   "id": "prose-040",
+   "category": "prose",
+   "text": "Any scikit-learn newer than 1.0 is fine. I need the output feature names after a column transformer that one-hot encodes two columns.",
+   "flag": true,
+   "pins": [
+    [
+     "scikit-learn",
+     "1.0"
+    ]
+   ],
+   "ambiguous": true,
+   "note": "debatable: a loose open range in words; best guess is a pin (lower bound)"
+  },
+  {
+   "id": "prose-041",
+   "category": "prose",
+   "text": "The sensor delivers samples at 12.5 kHz; I want a low-pass at 1.2 kHz with scipy, order 4, zero phase.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "frequencies and a filter order around the library name"
+  },
+  {
+   "id": "prose-042",
+   "category": "prose",
+   "text": "My laptop has opencv-python 4.5.5.64 and nothing newer installs. Find the largest contour in a grey image and draw its bounding box.",
+   "flag": true,
+   "pins": [
+    [
+     "opencv-python",
+     "4.5.5.64"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "hyphenated name with a four-part version"
+  },
+  {
+   "id": "prose-043",
+   "category": "prose",
+   "text": "On macOS 14.1 with an M2 chip, multiprocessing starts my workers with spawn and the globals are gone. How do I hand a large numpy array to them without pickling it every time?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "operating system version and chip name"
+  },
+  {
+   "id": "prose-044",
+   "category": "prose",
+   "text": "In the 0.18 release of polars the group-by method was renamed, I think. Using exactly that release, compute a rolling 7-day sum per store.",
+   "flag": true,
+   "pins": [
+    [
+     "polars",
+     "0.18"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "the X release of name, and the request is tied to it"
+  },
+  {
+   "id": "prose-045",
+   "category": "prose",
+   "text": "I use Java 17 and Maven 3.9.4 for the main service, and a small Python script calls it over HTTP on port 8080. Add retries and a 2.0 second timeout using requests.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "non-Python tools; 2.0 is a timeout beside the library name"
+  },
+  {
+   "id": "prose-046",
+   "category": "prose",
+   "text": "pytest 6.2.5 is frozen in our CI. How do I parametrize a fixture so that every test runs once against sqlite and once against postgres?",
+   "flag": true,
+   "pins": [
+    [
+     "pytest",
+     "6.2.5"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "bare name and version at the start of the text"
+  },
+  {
+   "id": "prose-047",
+   "category": "prose",
+   "text": "Our cluster runs Spark 3.4. Write a PySpark job that removes duplicate events by id and keeps the one with the latest timestamp.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": true,
+   "note": "debatable: Spark is the JVM engine, but the PySpark package normally shares its version; best guess is no pin"
+  },
+  {
+   "id": "prose-048",
+   "category": "prose",
+   "text": "ISO 8601 strings such as 2023-11-05T14:30:00.250 need to become timezone-aware datetimes in Cairo time. No third-party packages please.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "standard number and a timestamp"
+  },
+  {
+   "id": "prose-049",
+   "category": "prose",
+   "text": "Assume Scrapy at version 2.5 and Twisted at 21.7.0. Write a downloader middleware that changes the user agent on every request.",
+   "flag": true,
+   "pins": [
+    [
+     "scrapy",
+     "2.5"
+    ],
+    [
+     "twisted",
+     "21.7.0"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "two libraries, each with a version in words"
+  },
+  {
+   "id": "prose-050",
+   "category": "prose",
+   "text": "Git 2.42 and Docker 24.0.6 are on the runner. Write a Python script that builds the image, tags it with the short commit hash and pushes it.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "versions of non-Python tools"
+  },
+  {
+   "id": "code-001",
+   "category": "code",
+   "text": "Why does this return an empty array?\nvalues = arr[arr>1.5]\nprint(values.shape)",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "boolean mask comparison, no library version"
+  },
+  {
+   "id": "code-002",
+   "category": "code",
+   "text": "df[df.score >= 0.75] gives me a SettingWithCopyWarning as soon as I assign a new column to the result. What is the right way to write it?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "row filter with a threshold"
+  },
+  {
+   "id": "code-003",
+   "category": "code",
+   "text": "def clip(x):\n    if x<=2.0:\n        return x\n    return 2.0\nVectorise this for a numpy array.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "comparison in an if; numpy named without a version"
+  },
+  {
+   "id": "code-004",
+   "category": "code",
+   "text": "mask = iris.target == 2\nX_sub = iris.data[mask]\nHow do I also keep the matching feature names in a data frame?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "attribute compared with a class label"
+  },
+  {
+   "id": "code-005",
+   "category": "code",
+   "text": "I'm on pandas 1.5.3.\nsub = df[df.score >= 0.75]\nsub['rank'] = sub.score.rank()\nHow do I get rid of the SettingWithCopyWarning without just silencing it?",
+   "flag": true,
+   "pins": [
+    [
+     "pandas",
+     "1.5.3"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "first line pins pandas; the comparison in the code is not a pin"
+  },
+  {
+   "id": "code-006",
+   "category": "code",
+   "text": "while lr > 0.001:\n    lr = lr * 0.5\n    step(lr)\nTurn this into a scheduler class with a floor value.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "loop condition on a learning rate"
+  },
+  {
+   "id": "code-007",
+   "category": "code",
+   "text": "score>=0.9 and score<1.0 should map to 'A', score>=0.8 to 'B', anything else to 'C'. Write it with numpy.select instead of nested ifs.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "variable named score with unspaced comparisons"
+  },
+  {
+   "id": "code-008",
+   "category": "code",
+   "text": "torch_out = model(x)\nassert torch_out.shape[1]==10\nkeep = torch_out[torch_out>0.5]\nThe assert passes but keep comes out 1-D. How do I keep the batch dimension?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "variable torch_out compared with numbers"
+  },
+  {
+   "id": "code-009",
+   "category": "code",
+   "text": "np_val = np.float32(1.21)\nif np_val==1.21:\n    print('same')\nIt never prints. Why?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "float literal 1.21 that looks like a version"
+  },
+  {
+   "id": "code-010",
+   "category": "code",
+   "text": "values = arr[arr>1.5]\nnp_val = values.mean()\nif np_val>=1.21: print('high')\n\nrequirements.txt has numpy==1.21.6 and numba==0.56.4; can I jit the first two lines as they are?",
+   "flag": true,
+   "pins": [
+    [
+     "numpy",
+     "1.21.6"
+    ],
+    [
+     "numba",
+     "0.56.4"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "two real pins in the last line; the code comparisons are not pins"
+  },
+  {
+   "id": "code-011",
+   "category": "code",
+   "text": "result = [v for v in values if v>=3.8 and v<3.12]\nI expected 3.9 and 3.10 in the result, but 3.10 is missing because it is stored as the float 3.1. How should I store these numbers instead?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "list comprehension over floats; no library named"
+  },
+  {
+   "id": "code-012",
+   "category": "code",
+   "text": "sql = \"SELECT name FROM products WHERE price>=19.99 AND rating>4.5\"\ncur.execute(sql)\nHow do I pass the two numbers as parameters instead of writing them into the string?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "comparisons inside an SQL string"
+  },
+  {
+   "id": "code-013",
+   "category": "code",
+   "text": "lambda r: r.latency<=1.5 and r.status==200\nI pass this to filter() over a list of 2 million records and it is slow. What are faster options?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "lambda with attribute comparisons"
+  },
+  {
+   "id": "code-014",
+   "category": "code",
+   "text": "assert abs(total-3.14)<0.01\nassert ratio>=1.21\nThe second assert fails although ratio prints as 1.21. Is this floating point again?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "assert lines with version-looking floats"
+  },
+  {
+   "id": "code-015",
+   "category": "code",
+   "text": "With torch 2.0.1:\nwhile lr > 0.001:\n    lr *= 0.5\n    for g in opt.param_groups: g['lr'] = lr\nIs there a built-in scheduler that does this halving with a floor?",
+   "flag": true,
+   "pins": [
+    [
+     "torch",
+     "2.0.1"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "first line pins torch; the loop numbers are not pins"
+  },
+  {
+   "id": "code-016",
+   "category": "code",
+   "text": "x[1:3], x[::2], x[2.0:]\nThe last one raises TypeError: slice indices must be integers. I want everything from time 2.0 onwards in a pandas Series that has a float index.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "slices and a time value; pandas has no version"
+  },
+  {
+   "id": "code-017",
+   "category": "code",
+   "text": "def retry(fn, delay=0.25, factor=2.0, max_tries=5): ...\nFill in the body with exponential backoff and a little random jitter.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "default argument values"
+  },
+  {
+   "id": "code-018",
+   "category": "code",
+   "text": "print(f\"{name}=={value:.2f}\")\nprint(f\"numpy>={threshold}\")\nBoth lines work, but a reviewer finds the second f-string confusing. Is there a clearer way to build such comparison strings for a report?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "f-strings with operators and placeholders; no version number is stated"
+  },
+  {
+   "id": "code-019",
+   "category": "code",
+   "text": "df.loc[df.price<2.0, 'tier'] = 'low'\ndf.loc[df.price>=2.0, 'tier'] = 'high'\nCombine the two lines into one with numpy.where.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "comparisons inside loc brackets"
+  },
+  {
+   "id": "code-020",
+   "category": "code",
+   "text": "mask = iris.target == 2\nclf.fit(iris.data[~mask], iris.target[~mask])\n# scikit-learn version 1.3.0\nThe fit warns that it did not converge after 100 iterations. Which argument do I raise?",
+   "flag": true,
+   "pins": [
+    [
+     "scikit-learn",
+     "1.3.0"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "comment line pins scikit-learn; the mask comparison is not a pin"
+  },
+  {
+   "id": "code-021",
+   "category": "code",
+   "text": "if response.status_code==200 and response.elapsed.total_seconds()<1.5:\n    cache[url] = response.text\nTurn this check into a decorator I can put on any fetch function.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "status code and a timing comparison"
+  },
+  {
+   "id": "code-022",
+   "category": "code",
+   "text": "pseudo-code:\n  for each sample s:\n     if s.confidence >= 0.95 then accept\n     else if s.confidence >= 0.5 then review\n     else reject\nWrite it as one vectorised pandas expression.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "pseudo-code thresholds"
+  },
+  {
+   "id": "code-023",
+   "category": "code",
+   "text": "SELECT * FROM runs WHERE torch_time<=1.13 AND numpy_time<=1.24 ORDER BY id;\nTranslate this query to SQLAlchemy core.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "SQL columns named after libraries compared with timings"
+  },
+  {
+   "id": "code-024",
+   "category": "code",
+   "text": "threshold = 1.21\nflux = [f for f in readings if f>threshold]\ngigawatts = sum(flux)/1e9\nprint(gigawatts>=1.21)\nrewrite with numpy please",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "numeric literal 1.21 in assignments and comparisons"
+  },
+  {
+   "id": "code-025",
+   "category": "code",
+   "text": "pip install \"sqlalchemy>=1.4,<2.0\"\nstmt = select(User).where(User.age>=18, User.score<2.0)\nrows = session.execute(stmt).scalars().all()\nIs this already the future style, or do I need a flag on the engine?",
+   "flag": true,
+   "pins": [
+    [
+     "sqlalchemy",
+     "1.4"
+    ],
+    [
+     "sqlalchemy",
+     "2.0"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "install line pins a range; the where() comparisons are not pins"
+  },
+  {
+   "id": "code-026",
+   "category": "code",
+   "text": "plt.xlim(0, 2.5)\nplt.axhline(y=0.75, ls='--')\nplt.text(1.2, 0.8, 'cutoff')\nThe text overlaps the line when I resize the figure. How do I anchor it to the line?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "plot coordinates and keyword values"
+  },
+  {
+   "id": "code-027",
+   "category": "code",
+   "text": "version = 3.10\nif version>=3.9:\n    use_new_parser()\nThis takes the wrong branch. Why is 3.10 smaller than 3.9 here?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "a variable called version holding a float; no library is named"
+  },
+  {
+   "id": "code-028",
+   "category": "code",
+   "text": "arr = np.arange(10)/4\nprint(arr[arr==0.75], arr[arr!=1.5], arr[(arr>0.5)&(arr<2.0)])\nExplain the output of each of the three selections.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "name==number and name!=number inside index brackets"
+  },
+  {
+   "id": "code-029",
+   "category": "code",
+   "text": "scipy_res = optimize(f, x0)\nif scipy_res.fun<1.10 and scipy_res.nit<=50:\n    accept(scipy_res.x)\nWhat does it mean when nit reaches the limit but success is still True?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "attributes of a variable named scipy_res compared with numbers"
+  },
+  {
+   "id": "code-030",
+   "category": "code",
+   "text": "plt.plot(x[x<=2.0], y[x<=2.0])\nplt.axvline(1.5)\nOn matplotlib 3.7.2 the vertical line is hidden behind the curve. How do I control the drawing order?",
+   "flag": true,
+   "pins": [
+    [
+     "matplotlib",
+     "3.7.2"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "prose pins matplotlib; the masks and the line position are not pins"
+  },
+  {
+   "id": "code-031",
+   "category": "code",
+   "text": "if tf_idf>=0.3:\n    keep.append(word)\nelif tf_idf<0.05:\n    stop.append(word)\nCan I compute tf_idf for all words at once with scikit-learn and apply both cuts in one go?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "variable tf_idf with unspaced comparisons; scikit-learn has no version"
+  },
+  {
+   "id": "code-032",
+   "category": "code",
+   "text": "curl -s http://10.0.2.15:8000/v1.2/items?min_price=4.5\nreturns 422. The FastAPI handler is\nasync def items(min_price: float = 0.0): ...\nWhat am I missing?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "IP address, an API path version, a query value and a default argument"
+  },
+  {
+   "id": "code-033",
+   "category": "code",
+   "text": "for epoch in range(20):\n    if val_loss<best-0.001:\n        best = val_loss; patience = 0\n    elif patience>=5: break\nAdd checkpoint saving to this loop (PyTorch).",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "early-stopping comparisons; PyTorch has no version"
+  },
+  {
+   "id": "code-034",
+   "category": "code",
+   "text": "pd_ratio = pd_new/pd_old   # pd = probability of default\nflag = pd_ratio>1.5 or pd_ratio<0.67\nVectorise this across 3 million loans.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "variables starting with pd_ compared with ratios"
+  },
+  {
+   "id": "code-035",
+   "category": "code",
+   "text": "# env: polars==0.20.3, python 3.11\nout = df.filter((pl.col('price')>=9.99) & (pl.col('qty')<3))\nout = out.with_columns(total=pl.col('price')*pl.col('qty'))\nThe filter is slow on 80 million rows. Would a lazy frame help here?",
+   "flag": true,
+   "pins": [
+    [
+     "polars",
+     "0.20.3"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "comment pins polars; python 3.11 and the filter comparisons are not pins"
+  },
+  {
+   "id": "code-036",
+   "category": "code",
+   "text": "bins = [0, 18.5, 25.0, 30.0, 100]\nlabels = ['under', 'normal', 'over', 'obese']\ncat = 'normal' if 18.5<=bmi<25.0 else 'other'\nDo the full four-way split for a whole column with pandas.cut.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "bin edges and a chained comparison"
+  },
+  {
+   "id": "code-037",
+   "category": "code",
+   "text": "cells = [m[i][j]>=0.5 if i<=2 else m[i][j]<0.1 for i in range(4) for j in range(3)]\nI wrote this an hour ago and can no longer read it. Rewrite it so the intent is obvious.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "comparisons after index brackets in a comprehension"
+  },
+  {
+   "id": "code-038",
+   "category": "code",
+   "text": "filtered = filter(lambda numpy_row: numpy_row[2]>=1.26, rows)\nmatches = list(filtered)\nprint(len(matches))  # 0, but I can see 1.26 in the data",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "lambda argument named numpy_row compared with a version-looking float"
+  },
+  {
+   "id": "code-039",
+   "category": "code",
+   "text": "requests = 0\nfor line in log:\n    requests += 1\nif requests>=2.0*limit:\n    alert()\nRewrite this with collections.Counter so it counts per client IP, like 172.16.0.4.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "a counter variable named requests in a comparison; IP address"
+  },
+  {
+   "id": "code-040",
+   "category": "code",
+   "text": "if tf.reduce_mean(loss)<0.05:\n    break\nThis raises 'using a tf.Tensor as a Python bool is not allowed' inside my tf.function. We are on TensorFlow 2.4.1 and cannot move.",
+   "flag": true,
+   "pins": [
+    [
+     "tensorflow",
+     "2.4.1"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "last sentence pins TensorFlow; the loss threshold is not a pin"
+  },
+  {
+   "id": "code-041",
+   "category": "code",
+   "text": "fills = [0.71, 0.76, 0.80, 0.74]\nfull = [bottle for bottle in fills if bottle>=0.75]\nprint(len(full))\nSame thing, but with a generator expression and sum().",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "loop variable named bottle compared with a fill level"
+  },
+  {
+   "id": "code-042",
+   "category": "code",
+   "text": "query = \"version >= 2.0 and status == 'active'\"\nrows = df.query(query)\nUndefinedVariableError: name 'version' is not defined. The column is called 'Version' with a capital V. What is the cleanest fix?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "a data column called version inside a query string; no library version"
+  },
+  {
+   "id": "code-043",
+   "category": "code",
+   "text": "t = np.linspace(0, 2.0, 201)\nsignal = np.sin(2*np.pi*1.5*t)\npeaks = t[signal>=0.999]\nI get 2 peaks but expected 3.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "numeric literals and a mask comparison"
+  },
+  {
+   "id": "code-044",
+   "category": "code",
+   "text": "def grade(score):\n    return 'pass' if score>=0.6 else 'fail'\nassert grade(0.6)=='pass'\nassert grade(0.59)=='fail'\nAdd hypothesis tests around the boundary.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "score threshold and assert lines; hypothesis has no version"
+  },
+  {
+   "id": "code-045",
+   "category": "code",
+   "text": "import pandas\nassert pandas.__version__ >= \"1.5\"\nrecent = df[df.ts >= cutoff]\nrecent = recent[recent.value<2.5]\nGiven that the assert passes, can I switch on copy-on-write for this script?",
+   "flag": true,
+   "pins": [
+    [
+     "pandas",
+     "1.5"
+    ]
+   ],
+   "ambiguous": true,
+   "note": "debatable: the version bound is a runtime check written in code, not a stated requirement; best guess is a pin"
+  },
+  {
+   "id": "code-046",
+   "category": "code",
+   "text": "if click==2:  # double click\n    open_item(row)\nelif click>=3:\n    select_line(row)\nThis sits in a tkinter handler; how do I get the click count from the event?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "a click counter variable compared with integers"
+  },
+  {
+   "id": "code-047",
+   "category": "code",
+   "text": "ray_hits = [ray for ray in distances if ray<2.0]\nnear = min(ray_hits) if ray_hits else None\nHow do I also get the index of the nearest one?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "loop variable named ray compared with a distance"
+  },
+  {
+   "id": "code-048",
+   "category": "code",
+   "text": "step = 0.1\nx = 0.0\nwhile x!=1.0:\n    x += step\nThis never stops. Why, and what should the condition be?",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "float inequality in a loop"
+  },
+  {
+   "id": "code-049",
+   "category": "code",
+   "text": "dash = 2.5 if style=='long' else 1.0\nline.set_dashes([dash, 1.5])\nif dash==2.5: line.set_linewidth(0.8)\nBoth styles look identical in the saved PDF.",
+   "flag": false,
+   "pins": [],
+   "ambiguous": false,
+   "note": "a dash-length variable named dash compared with a float"
+  },
+  {
+   "id": "code-050",
+   "category": "code",
+   "text": "keep = [d for d in docs if d.similarity(query)>=0.82]\nassert len(keep)>=1\nspaCy v3.6.1 warns that the model has no word vectors loaded. Which model do I need, and how do I test for vectors first?",
+   "flag": true,
+   "pins": [
+    [
+     "spacy",
+     "3.6.1"
+    ]
+   ],
+   "ambiguous": false,
+   "note": "prose pins spaCy with a v prefix; the similarity threshold is not a pin"
+  }
+ ]
+}

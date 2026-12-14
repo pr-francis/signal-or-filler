@@ -1,0 +1,33 @@
+{
+ "b": 0.4,
+ "indexes": [
+  {
+   "documents": 13648,
+   "identifier_vocab": 24409,
+   "library": "other",
+   "passages": 38380,
+   "seconds": 4.2,
+   "source": "docs",
+   "word_vocab": 27868
+  },
+  {
+   "documents": 73951,
+   "identifier_vocab": 280620,
+   "library": "other",
+   "passages": 155309,
+   "seconds": 23.6,
+   "source": "stackoverflow",
+   "word_vocab": 749542
+  },
+  {
+   "documents": 46569,
+   "identifier_vocab": 1006732,
+   "library": "other",
+   "passages": 397019,
+   "seconds": 59.9,
+   "source": "github",
+   "word_vocab": 963553
+  }
+ ],
+ "k1": 0.9
+}

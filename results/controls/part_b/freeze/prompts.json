@@ -1,0 +1,118 @@
+{
+ "arms": {
+  "0": {
+   "k": 0,
+   "source": "none"
+  },
+  "1": {
+   "k": 1,
+   "source": "docs"
+  },
+  "2": {
+   "k": 5,
+   "source": "docs"
+  },
+  "3": {
+   "k": 1,
+   "source": "stackoverflow"
+  },
+  "4": {
+   "k": 5,
+   "source": "stackoverflow"
+  },
+  "5": {
+   "k": 1,
+   "source": "github"
+  },
+  "6": {
+   "k": 5,
+   "source": "github"
+  }
+ },
+ "conditions_file_sha256": "40642d3b52e069ce99a0a2cfd78b68f3803234b27eb36daf71a613d695565558",
+ "contract": "w_b_complete_module_v1",
+ "decode": {
+  "max_tokens": 512,
+  "stop": [
+   "```\n\n",
+   "\nif __name__"
+  ],
+  "temperature": 0,
+  "top_p": 1
+ },
+ "decode_hash": "w-b-8c388ff521f08fc06494a55b",
+ "inputs": {
+  "retrieval.jsonl": "b9abd483886e3881356fa923a3b6e17a6b02c08c02c4c3fe517a6ce6063c61ba",
+  "roster.json": "3ec41f46f1d563db1c24016b89330bf9538400ad668409da6587a305860ca44a",
+  "tasks_file_sha256": "a71bec021a273cb6b476e3024666e179abb73146b5e20ae00470c81405d6f778"
+ },
+ "model_id": "qwen2.5-coder-7b-instruct-awq@selfhost-vllm-colab-t4",
+ "prompt_tokens_by_arm": {
+  "0": {
+   "max": 489,
+   "mean": 155.7,
+   "median": 127,
+   "total": 91230
+  },
+  "1": {
+   "max": 963,
+   "mean": 434.4,
+   "median": 422,
+   "total": 254548
+  },
+  "2": {
+   "max": 2548,
+   "mean": 1477.1,
+   "median": 1451,
+   "total": 865557
+  },
+  "3": {
+   "max": 934,
+   "mean": 483.2,
+   "median": 468,
+   "total": 283177
+  },
+  "4": {
+   "max": 2763,
+   "mean": 1726.2,
+   "median": 1718,
+   "total": 1011526
+  },
+  "5": {
+   "max": 975,
+   "mean": 459.7,
+   "median": 443,
+   "total": 269359
+  },
+  "6": {
+   "max": 2660,
+   "mean": 1624.0,
+   "median": 1607,
+   "total": 951652
+  }
+ },
+ "prompt_tokens_total": 3727049,
+ "prompts": {
+  "cells": 4102,
+  "rows": 4102,
+  "sha256": "b14276fca4d5bf1e4230bfaafe2792792db83d5de2acdf644d130904d0a51794"
+ },
+ "provider_version": "vllm-0.15.1/Qwen/Qwen2.5-Coder-7B-Instruct-AWQ@8e8ed243bbe6",
+ "require": {
+  "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+  "engine": "vllm==0.15.1",
+  "load": {
+   "dtype": "half",
+   "gpu_memory_utilization": 0.82,
+   "max_model_len": 8192,
+   "num_gpu_blocks_override": 5539,
+   "quantization": "awq",
+   "seed": 0
+  },
+  "model": "Qwen/Qwen2.5-Coder-7B-Instruct-AWQ",
+  "revision": "8e8ed243bbe6f9a5aff549a0924562fc719b2b8a",
+  "tokenizer": "Qwen/Qwen2.5-Coder-7B-Instruct-AWQ",
+  "tokenizer_revision": "8e8ed243bbe6f9a5aff549a0924562fc719b2b8a"
+ },
+ "system_sha256": "e912e8feba2951f792205ba80582e4a00f385f3d923637cd7b9ad838d496f384"
+}

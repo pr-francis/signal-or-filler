@@ -1,0 +1,22 @@
+{
+ "docs": {
+  "other": 38380,
+  "passages": 78819,
+  "rule": "page library (document id) none of the seven",
+  "table_sha256": "b2a88629bd2e174c76caf488c3f0e7a1efff3f1d91b591bb0c1d9415dab3288e"
+ },
+ "github": {
+  "other": 397019,
+  "passages": 915642,
+  "rule": "passage library (L1 rules on the passage) none of the seven",
+  "seconds": 52.1,
+  "table_sha256": "e01f6cd41b35040d5b67f8c80837ede7adee12d469f73bd19ff43fbff43c40d7"
+ },
+ "stackoverflow": {
+  "other": 155309,
+  "passages": 582245,
+  "rule": "passage library (L1 rules on the passage) none of the seven",
+  "seconds": 22.7,
+  "table_sha256": "62f63b63212b12d49e76bfe5b7a4f86151d0013acb044bd5c5426d5ef1976098"
+ }
+}

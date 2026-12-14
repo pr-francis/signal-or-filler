@@ -1,0 +1,184 @@
+{
+ "cpu_ceiling_seconds": 14400,
+ "cpu_seconds_total": 4881.0,
+ "datasets": {
+  "ds1000_n": {
+   "answers_with_no_feedback_under_the_live_rule": 6,
+   "completeness": {
+    "ds1000": {
+     "complete": 1000,
+     "incomplete": [],
+     "stopped": false,
+     "tasks": 1000
+    }
+   },
+   "eligible_requests": 1000
+  },
+  "ds1000_stored": {
+   "answers_with_no_feedback_under_the_live_rule": 8,
+   "completeness": {
+    "ds1000": {
+     "complete": 1000,
+     "incomplete": [],
+     "stopped": false,
+     "tasks": 1000
+    }
+   },
+   "eligible_requests": 1000
+  },
+  "stream": {
+   "answers_with_no_feedback_under_the_live_rule": 11,
+   "completeness": {
+    "control": {
+     "complete": 586,
+     "incomplete": [],
+     "stopped": false,
+     "tasks": 586
+    },
+    "ds1000": {
+     "complete": 1000,
+     "incomplete": [],
+     "stopped": false,
+     "tasks": 1000
+    }
+   },
+   "eligible_requests": 1586
+  }
+ },
+ "epochs": 10,
+ "folds": 5,
+ "jobs": [
+  {
+   "condition": "verdict",
+   "cpu_seconds": 681.3,
+   "dataset": "stream",
+   "file": "replay_stream_verdict.npz",
+   "sha256": "7a7456b1ddc392f4fd2330c4b2463d2585292def292c172e37ff720cbae60c85"
+  },
+  {
+   "condition": "ran",
+   "cpu_seconds": 789.3,
+   "dataset": "stream",
+   "file": "replay_stream_ran.npz",
+   "sha256": "686b195ab8d4e2778757d2b69648b820937df1f7d3f21453de736b170cd59356"
+  },
+  {
+   "condition": "constant",
+   "cpu_seconds": 783.0,
+   "dataset": "stream",
+   "file": "replay_stream_constant.npz",
+   "sha256": "23bc12b74b2aceb23dc482337f4a81f90917a741c4404c4cc4b558d8cb1bbfe3"
+  },
+  {
+   "condition": "ran_live",
+   "cpu_seconds": 764.7,
+   "dataset": "stream",
+   "file": "replay_stream_ran_live.npz",
+   "sha256": "5af55465033634f3650c9e0c66f7cede09d2a6c9f85122ba784db557c34b0153"
+  },
+  {
+   "condition": "verdict",
+   "cpu_seconds": 463.4,
+   "dataset": "ds1000_n",
+   "file": "replay_ds1000_n_verdict.npz",
+   "sha256": "59344902d31eb1b1c4bede17d4caef445ce83d80f3778ad0c5c0b8c36a63a6ca"
+  },
+  {
+   "condition": "ran",
+   "cpu_seconds": 463.6,
+   "dataset": "ds1000_n",
+   "file": "replay_ds1000_n_ran.npz",
+   "sha256": "ad697f6ce905a93b5450f9e9bca26e2397fb51ae66a99b9d6898d456d0bd21ed"
+  },
+  {
+   "condition": "verdict",
+   "cpu_seconds": 466.3,
+   "dataset": "ds1000_stored",
+   "file": "replay_ds1000_stored_verdict.npz",
+   "sha256": "2e4e40e60b204ecd190395c99aed75c7b1201e42b2bae331ce91a5d31b3713b2"
+  },
+  {
+   "condition": "ran",
+   "cpu_seconds": 469.3,
+   "dataset": "ds1000_stored",
+   "file": "replay_ds1000_stored_ran.npz",
+   "sha256": "c806834250dd1c515c1bf4c2e745506f960703d71c46491fed52ab46336a62cd"
+  }
+ ],
+ "key_names": [
+  "numpy|not pinned",
+  "numpy|pinned",
+  "pandas|not pinned",
+  "pandas|pinned",
+  "scipy|not pinned",
+  "scipy|pinned",
+  "sklearn|not pinned",
+  "sklearn|pinned",
+  "matplotlib|not pinned",
+  "matplotlib|pinned",
+  "tensorflow|not pinned",
+  "tensorflow|pinned",
+  "pytorch|not pinned",
+  "pytorch|pinned",
+  "other|not pinned",
+  "other|pinned"
+ ],
+ "learners": [
+  "keyed_ts",
+  "linucb",
+  "pooled_ts"
+ ],
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49
+ ],
+ "workers": 8
+}

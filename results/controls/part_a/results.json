@@ -1,0 +1,429 @@
+{
+ "matrices": {
+  "N": {
+   "against_cross_fitted_fixed": {
+    "Concatenate-All": {
+     "a_mean": 0.405,
+     "b_mean": 0.434,
+     "ci_pp": [
+      -5.257867607162235,
+      -0.5916868564506363
+     ],
+     "diff_pp": -2.9000000000000004,
+     "groups": 452,
+     "missing": 0,
+     "n": 1000,
+     "p_signflip": 0.018098190180981903
+    },
+    "No-RAG": {
+     "a_mean": 0.441,
+     "b_mean": 0.434,
+     "ci_pp": [
+      -0.9221784848688861,
+      2.314424218956523
+     ],
+     "diff_pp": 0.7000000000000001,
+     "groups": 452,
+     "missing": 0,
+     "n": 1000,
+     "p_signflip": 0.47135286471352866
+    },
+    "Static-Best (in-sample)": {
+     "a_mean": 0.445,
+     "b_mean": 0.434,
+     "ci_pp": [
+      0.0,
+      2.1654000390044117
+     ],
+     "diff_pp": 1.0999999999999999,
+     "groups": 452,
+     "missing": 0,
+     "n": 1000,
+     "p_signflip": 0.0695930406959304
+    },
+    "Zero-shot router": {
+     "a_mean": 0.384,
+     "b_mean": 0.434,
+     "ci_pp": [
+      -7.370620761790596,
+      -2.6103763096518477
+     ],
+     "diff_pp": -5.0,
+     "groups": 452,
+     "missing": 0,
+     "n": 1000,
+     "p_signflip": 9.999000099990002e-05
+    },
+    "Zero-shot router with none (labelled extra)": {
+     "a_mean": 0.41,
+     "b_mean": 0.434,
+     "ci_pp": [
+      -4.437922067841341,
+      -0.30549121211305025
+     ],
+     "diff_pp": -2.4,
+     "groups": 452,
+     "missing": 0,
+     "n": 1000,
+     "p_signflip": 0.032096790320967905
+    },
+    "Zero-shot router, k = 1 (secondary)": {
+     "a_mean": 0.396,
+     "b_mean": 0.434,
+     "ci_pp": [
+      -6.186637880425761,
+      -1.4402749665613208
+     ],
+     "diff_pp": -3.8,
+     "groups": 452,
+     "missing": 0,
+     "n": 1000,
+     "p_signflip": 0.0022997700229977
+    }
+   },
+   "against_no_rag": {
+    "Concatenate-All": {
+     "a_mean": 0.405,
+     "b_mean": 0.441,
+     "ci_pp": [
+      -6.262626262626263,
+      -0.9880692770497879
+     ],
+     "diff_pp": -3.5999999999999996,
+     "groups": 452,
+     "missing": 0,
+     "n": 1000,
+     "p_signflip": 0.007399260073992601
+    },
+    "Zero-shot router": {
+     "a_mean": 0.384,
+     "b_mean": 0.441,
+     "ci_pp": [
+      -8.222027744012186,
+      -3.2478719660288062
+     ],
+     "diff_pp": -5.7,
+     "groups": 452,
+     "missing": 0,
+     "n": 1000,
+     "p_signflip": 9.999000099990002e-05
+    },
+    "Zero-shot router with none (labelled extra)": {
+     "a_mean": 0.41,
+     "b_mean": 0.441,
+     "ci_pp": [
+      -5.196109098114703,
+      -0.9940111071406718
+     ],
+     "diff_pp": -3.1,
+     "groups": 452,
+     "missing": 0,
+     "n": 1000,
+     "p_signflip": 0.0065993400659934
+    }
+   },
+   "cross_fitted_fixed_arms": [
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "pass": {
+    "Concatenate-All": 0.405,
+    "No-RAG": 0.441,
+    "Oracle (hindsight)": 0.563,
+    "Random (expected)": 0.4218571428571428,
+    "Static-Best (cross-fitted)": 0.434,
+    "Static-Best (in-sample)": 0.445,
+    "Zero-shot router": 0.384,
+    "Zero-shot router with none (labelled extra)": 0.41,
+    "Zero-shot router, k = 1 (secondary)": 0.396
+   }
+  },
+  "stored": {
+   "against_cross_fitted_fixed": {
+    "Concatenate-All": {
+     "a_mean": 0.411,
+     "b_mean": 0.441,
+     "ci_pp": [
+      -5.5611729019211324,
+      -0.4127542724776399
+     ],
+     "diff_pp": -3.0,
+     "groups": 452,
+     "missing": 0,
+     "n": 1000,
+     "p_signflip": 0.024397560243975602
+    },
+    "No-RAG": {
+     "a_mean": 0.441,
+     "b_mean": 0.441,
+     "ci_pp": [
+      0.0,
+      0.0
+     ],
+     "diff_pp": 0.0,
+     "groups": 452,
+     "missing": 0,
+     "n": 1000,
+     "p_signflip": 1.0
+    },
+    "Static-Best (in-sample)": {
+     "a_mean": 0.441,
+     "b_mean": 0.441,
+     "ci_pp": [
+      0.0,
+      0.0
+     ],
+     "diff_pp": 0.0,
+     "groups": 452,
+     "missing": 0,
+     "n": 1000,
+     "p_signflip": 1.0
+    },
+    "Zero-shot router": {
+     "a_mean": 0.392,
+     "b_mean": 0.441,
+     "ci_pp": [
+      -7.485096309843367,
+      -2.3184900147808865
+     ],
+     "diff_pp": -4.9,
+     "groups": 452,
+     "missing": 0,
+     "n": 1000,
+     "p_signflip": 0.00019998000199980003
+    },
+    "Zero-shot router with none (labelled extra)": {
+     "a_mean": 0.415,
+     "b_mean": 0.441,
+     "ci_pp": [
+      -5.02565445026178,
+      -0.20617496075686242
+     ],
+     "diff_pp": -2.6,
+     "groups": 452,
+     "missing": 0,
+     "n": 1000,
+     "p_signflip": 0.0392960703929607
+    },
+    "Zero-shot router, k = 1 (secondary)": {
+     "a_mean": 0.388,
+     "b_mean": 0.441,
+     "ci_pp": [
+      -7.947718203233137,
+      -2.7777777777777777
+     ],
+     "diff_pp": -5.3,
+     "groups": 452,
+     "missing": 0,
+     "n": 1000,
+     "p_signflip": 9.999000099990002e-05
+    }
+   },
+   "against_no_rag": {
+    "Concatenate-All": {
+     "a_mean": 0.411,
+     "b_mean": 0.441,
+     "ci_pp": [
+      -5.5611729019211324,
+      -0.4127542724776399
+     ],
+     "diff_pp": -3.0,
+     "groups": 452,
+     "missing": 0,
+     "n": 1000,
+     "p_signflip": 0.024397560243975602
+    },
+    "Zero-shot router": {
+     "a_mean": 0.392,
+     "b_mean": 0.441,
+     "ci_pp": [
+      -7.485096309843367,
+      -2.3184900147808865
+     ],
+     "diff_pp": -4.9,
+     "groups": 452,
+     "missing": 0,
+     "n": 1000,
+     "p_signflip": 0.00019998000199980003
+    },
+    "Zero-shot router with none (labelled extra)": {
+     "a_mean": 0.415,
+     "b_mean": 0.441,
+     "ci_pp": [
+      -5.02565445026178,
+      -0.20617496075686242
+     ],
+     "diff_pp": -2.6,
+     "groups": 452,
+     "missing": 0,
+     "n": 1000,
+     "p_signflip": 0.0392960703929607
+    }
+   },
+   "cross_fitted_fixed_arms": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "pass": {
+    "Concatenate-All": 0.411,
+    "No-RAG": 0.441,
+    "Oracle (hindsight)": 0.567,
+    "Random (expected)": 0.4168571428571428,
+    "Static-Best (cross-fitted)": 0.441,
+    "Static-Best (in-sample)": 0.441,
+    "Zero-shot router": 0.392,
+    "Zero-shot router with none (labelled extra)": 0.415,
+    "Zero-shot router, k = 1 (secondary)": 0.388
+   }
+  }
+ },
+ "mean_prompt_tokens": {
+  "N": {
+   "Concatenate-All": 2374.544,
+   "Zero-shot router (routing call plus answer)": 2609.271,
+   "Zero-shot router with none (routing call plus answer)": 2381.581,
+   "arms": [
+    393.305,
+    713.832,
+    1877.042,
+    775.816,
+    2241.886,
+    743.878,
+    2075.319
+   ]
+  },
+  "stored": {
+   "Concatenate-All": 3135.982,
+   "Zero-shot router (routing call plus answer)": 3441.414,
+   "Zero-shot router with none (routing call plus answer)": 3412.951,
+   "arms": [
+    393.305,
+    927.032,
+    2988.945,
+    939.826,
+    3067.879,
+    943.326,
+    3099.001
+   ]
+  }
+ },
+ "missing_cells": {
+  "N": 0,
+  "W": 0,
+  "stored": 0
+ },
+ "primary": {
+  "N: Concatenate-All": {
+   "a_mean": 0.405,
+   "b_mean": 0.434,
+   "ci_pp": [
+    -5.257867607162235,
+    -0.5916868564506363
+   ],
+   "diff_pp": -2.9000000000000004,
+   "groups": 452,
+   "holm": 0.036196380361963806,
+   "missing": 0,
+   "n": 1000,
+   "p_signflip": 0.018098190180981903
+  },
+  "N: Zero-shot router": {
+   "a_mean": 0.384,
+   "b_mean": 0.434,
+   "ci_pp": [
+    -7.370620761790596,
+    -2.6103763096518477
+   ],
+   "diff_pp": -5.0,
+   "groups": 452,
+   "holm": 0.00039996000399960006,
+   "missing": 0,
+   "n": 1000,
+   "p_signflip": 9.999000099990002e-05
+  },
+  "stored: Concatenate-All": {
+   "a_mean": 0.411,
+   "b_mean": 0.441,
+   "ci_pp": [
+    -5.5611729019211324,
+    -0.4127542724776399
+   ],
+   "diff_pp": -3.0,
+   "groups": 452,
+   "holm": 0.036196380361963806,
+   "missing": 0,
+   "n": 1000,
+   "p_signflip": 0.024397560243975602
+  },
+  "stored: Zero-shot router": {
+   "a_mean": 0.392,
+   "b_mean": 0.441,
+   "ci_pp": [
+    -7.485096309843367,
+    -2.3184900147808865
+   ],
+   "diff_pp": -4.9,
+   "groups": 452,
+   "holm": 0.0005999400059994001,
+   "missing": 0,
+   "n": 1000,
+   "p_signflip": 0.00019998000199980003
+  }
+ },
+ "problems": 1000,
+ "routes": {
+  "ZN": {
+   "docs": 668,
+   "stackoverflow": 332
+  },
+  "ZR": {
+   "docs": 18,
+   "stackoverflow": 982
+  }
+ },
+ "stored_bandits_step3": {
+  "cts": {
+   "final_regret_mean": 43.1,
+   "mean_reward": 0.41790000000000005
+  },
+  "egreedy": {
+   "final_regret_mean": 39.2,
+   "mean_reward": 0.4218
+  },
+  "linucb": {
+   "final_regret_mean": 37.25,
+   "mean_reward": 0.42375000000000007
+  },
+  "ts": {
+   "final_regret_mean": 41.85,
+   "mean_reward": 0.41914999999999997
+  },
+  "ucb1": {
+   "final_regret_mean": 43.45,
+   "mean_reward": 0.41755000000000003
+  }
+ },
+ "supervised_router_N": {
+  "best_fixed_pass": 0.44,
+  "difference": {
+   "a_mean": 0.429,
+   "b_mean": 0.44,
+   "ci_pp": [
+    -3.2,
+    0.9345794392523363
+   ],
+   "diff_pp": -1.0999999999999999,
+   "groups": 450,
+   "missing": 0,
+   "n": 1000,
+   "p_signflip": 0.33956604339566043
+  },
+  "router_pass": 0.429
+ }
+}

@@ -1,0 +1,18 @@
+policy,regime,mean_distinct_labels_per_fold,mean_update_steps_per_fold,repeated_steps,cts_pseudo_counts
+FI best fixed,full information,5600.0,5600.0,0.0,
+FI per-library best,full information,5600.0,5600.0,0.0,
+FI supervised,full information,5600.0,5600.0,0.0,
+FI LinUCB,full information,5600.0,5600.0,0.0,
+FI LinTS,full information,5600.0,5600.0,0.0,
+FI CTS,full information,5600.0,5600.0,0.0,
+ML best fixed,matched log,800.0,800.0,0.0,
+ML per-library best,matched log,800.0,800.0,0.0,
+ML supervised,matched log,800.0,800.0,0.0,
+ML LinUCB,matched log,800.0,800.0,0.0,
+ML LinTS,matched log,800.0,800.0,0.0,
+ML CTS,matched log,800.0,800.0,0.0,
+SS CTS,single-pass simulator,800.0,800.0,0.0,
+SS LinUCB,single-pass simulator,800.0,800.0,0.0,
+SS LinTS,single-pass simulator,800.0,800.0,0.0,
+HP CTS (ten epochs),"historical procedure, new folds",3587.5,8000.0,4412.5,8000.0
+HP LinUCB (ten epochs),"historical procedure, new folds",2162.9,8000.0,5837.1,

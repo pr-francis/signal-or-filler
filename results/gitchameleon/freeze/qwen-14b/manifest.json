@@ -1,0 +1,116 @@
+{
+ "batches": 9,
+ "batches_per_piece": 8,
+ "canary": {
+  "batches": [
+   {
+    "batch": 0,
+    "keys_sha256": "66f05e7d05e60f5da6ef29ba270f69681bd26e3aa76cc2fc489813e76c42f77c",
+    "rows": 16
+   }
+  ],
+  "file": "pieces/canary.jsonl",
+  "id": "canary",
+  "rows": 16,
+  "sha256": "85b8281bf3ccdc6d35f95e55962eef4f11f18a236840c5961dc8572a9b112e40"
+ },
+ "format": "adaptcode-pieces-v1",
+ "label": "U-qwen-14b",
+ "pieces": [
+  {
+   "batches": [
+    {
+     "batch": 0,
+     "keys_sha256": "f91d91aa65e67d3c54030388d89592380eabac370d4af8afcfdfe0560fa7e56f",
+     "rows": 64
+    },
+    {
+     "batch": 1,
+     "keys_sha256": "2e86829f06c188b702b7bc11b5c46ce7d8fe46c0f275cfb47f2293889f0f2fba",
+     "rows": 64
+    },
+    {
+     "batch": 2,
+     "keys_sha256": "e94409d241df292f13faadb51415a4af562168ea24746c76534f153b83afd8fb",
+     "rows": 64
+    },
+    {
+     "batch": 3,
+     "keys_sha256": "b8049b40a2897dffd34b1651ef55639d1af4adefb5eec19ecb4c3e9273286f0e",
+     "rows": 64
+    },
+    {
+     "batch": 4,
+     "keys_sha256": "0c0004b9da4983fe364829372a1df67dc9638989c501e02a61f808483ec7536b",
+     "rows": 64
+    },
+    {
+     "batch": 5,
+     "keys_sha256": "e2341c77e6283fc3c4206bb0adc5c3a2e8469614c8760deefddea42b423607d6",
+     "rows": 64
+    },
+    {
+     "batch": 6,
+     "keys_sha256": "75dcd74cbb3b737f86a8c49d7c920f6aa8be3dc577af2634eda1686a0f233914",
+     "rows": 64
+    },
+    {
+     "batch": 7,
+     "keys_sha256": "80e0c0c912c41c69ff4616d411d7c7b0e1de300a4e3b96907ad40075e50457b8",
+     "rows": 64
+    }
+   ],
+   "file": "pieces/p001.jsonl",
+   "id": "p001",
+   "rows": 512,
+   "sha256": "7455742364593e7948b13f6cd4653910953fe246c22512cd0e3fb9f3e55cd5ef"
+  },
+  {
+   "batches": [
+    {
+     "batch": 8,
+     "keys_sha256": "1b8ee37e5189357112bd72a2c0637537b93c5c50f574000ee54b93afe171f6d7",
+     "rows": 40
+    }
+   ],
+   "file": "pieces/p002.jsonl",
+   "id": "p002",
+   "rows": 40,
+   "sha256": "c5e60da9361068acd495b920b002c79f306b49aecc6ef2f72e2889fa91fa63c4"
+  }
+ ],
+ "pin": {
+  "batch_size": 64,
+  "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+  "engine": "vllm==0.15.1",
+  "env": {
+   "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+   "CUDA_VISIBLE_DEVICES": "0",
+   "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True",
+   "VLLM_WORKER_MULTIPROC_METHOD": "spawn"
+  },
+  "gpu": "Tesla T4",
+  "load": {
+   "dtype": "half",
+   "gpu_memory_utilization": 0.9,
+   "max_model_len": 8192,
+   "max_num_batched_tokens": 2048,
+   "max_num_seqs": 16,
+   "num_gpu_blocks_override": 1131,
+   "quantization": "awq_marlin",
+   "seed": 0
+  },
+  "model": "Qwen/Qwen2.5-Coder-14B-Instruct-AWQ",
+  "provider_version": "vllm-0.15.1/Qwen/Qwen2.5-Coder-14B-Instruct-AWQ@eb3172f06a6d",
+  "revision": "eb3172f06a6d6b3a15f08947b0668d782e4d2d2c",
+  "runner_sha256": "ae7d7b07c9412bca3c5d3c8c486c92624c671e878b773efdcb01ae27f562d0f0",
+  "tokenizer": "Qwen/Qwen2.5-Coder-14B-Instruct-AWQ",
+  "tokenizer_revision": "eb3172f06a6d6b3a15f08947b0668d782e4d2d2c"
+ },
+ "pin_sha256": "5143ed75b5dc8e63bbea82820e25a97cafe8a07c82d678d6e095033532f0d231",
+ "prompt_file": {
+  "bytes": 2166674,
+  "rows": 552,
+  "sha256": "6ec93ac16370b91539bae545fc3cd357132a5bb8d06c58eefb4037138538a658"
+ }
+}

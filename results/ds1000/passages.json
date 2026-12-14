@@ -1,0 +1,99 @@
+{
+  "libraries": [
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "sklearn",
+    "scipy",
+    "pytorch",
+    "tensorflow"
+  ],
+  "max_chars": 1200,
+  "sources": {
+    "docs": {
+      "documents": 34003,
+      "kept_by_document_rule_total": 40439,
+      "kept_by_passage_rule_total": 40439,
+      "labelled_by_both_rules": 40439,
+      "passages": 78819,
+      "passages_kept_by_document_rule": {
+        "matplotlib": 10005,
+        "numpy": 3941,
+        "pandas": 3847,
+        "pytorch": 4231,
+        "scipy": 0,
+        "sklearn": 6662,
+        "tensorflow": 11753
+      },
+      "passages_kept_by_passage_rule": {
+        "matplotlib": 10005,
+        "numpy": 3941,
+        "pandas": 3847,
+        "pytorch": 4231,
+        "scipy": 0,
+        "sklearn": 6662,
+        "tensorflow": 11753
+      },
+      "reused": "R Part E passages 60d73bd97e4d",
+      "same_library_under_both_rules": 40439,
+      "seconds": 0.1,
+      "table_sha256": "61c1f8db5827b2497fb5a162a73943c6476286d3097eefc29ee135bb6d98255b"
+    },
+    "github": {
+      "documents": 70166,
+      "kept_by_document_rule_total": 915642,
+      "kept_by_passage_rule_total": 518623,
+      "labelled_by_both_rules": 518623,
+      "passages": 915642,
+      "passages_kept_by_document_rule": {
+        "matplotlib": 104548,
+        "numpy": 276916,
+        "pandas": 103362,
+        "pytorch": 19377,
+        "scipy": 120033,
+        "sklearn": 47316,
+        "tensorflow": 244090
+      },
+      "passages_kept_by_passage_rule": {
+        "matplotlib": 53129,
+        "numpy": 241967,
+        "pandas": 57276,
+        "pytorch": 10184,
+        "scipy": 29429,
+        "sklearn": 34661,
+        "tensorflow": 91977
+      },
+      "same_library_under_both_rules": 342730,
+      "seconds": 51.2,
+      "table_sha256": "00b349ef4e9f63d4a7d4698e4334877c9a07df3f7d880eb5b8863998d432fe60"
+    },
+    "stackoverflow": {
+      "documents": 200000,
+      "kept_by_document_rule_total": 582245,
+      "kept_by_passage_rule_total": 426936,
+      "labelled_by_both_rules": 426936,
+      "passages": 582245,
+      "passages_kept_by_document_rule": {
+        "matplotlib": 86305,
+        "numpy": 81149,
+        "pandas": 250388,
+        "pytorch": 34609,
+        "scipy": 18471,
+        "sklearn": 32697,
+        "tensorflow": 78626
+      },
+      "passages_kept_by_passage_rule": {
+        "matplotlib": 64206,
+        "numpy": 73132,
+        "pandas": 177243,
+        "pytorch": 23341,
+        "scipy": 11680,
+        "sklearn": 24290,
+        "tensorflow": 53044
+      },
+      "same_library_under_both_rules": 375483,
+      "seconds": 29.4,
+      "table_sha256": "3fb10c2cd78a9b1eaf24e26555de1bde2c0176ad54a016516d459bbf52da2162"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+ "errors": {},
+ "failed": [],
+ "image": "adaptcode/ds1000-env:v2",
+ "image_id": "sha256:67237916399dfcc0dbcdd1285b0bf14cdcac1cdd1bcac97903e0966327983437",
+ "pass": 1,
+ "passed": 591,
+ "seconds": 106.1,
+ "tasks": 591
+}

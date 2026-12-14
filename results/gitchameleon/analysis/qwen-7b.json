@@ -1,0 +1,538 @@
+{
+  "by_library_group": {
+    "gitchameleon2/library/175": {
+      "A0": {
+        "n": 33,
+        "passed": 15
+      },
+      "D": {
+        "n": 33,
+        "passed": 13
+      },
+      "P": {
+        "n": 33,
+        "passed": 11
+      }
+    },
+    "gitchameleon2/library/208": {
+      "A0": {
+        "n": 8,
+        "passed": 5
+      },
+      "D": {
+        "n": 8,
+        "passed": 4
+      },
+      "P": {
+        "n": 8,
+        "passed": 5
+      }
+    },
+    "gitchameleon2/library/216": {
+      "A0": {
+        "n": 10,
+        "passed": 2
+      },
+      "D": {
+        "n": 10,
+        "passed": 3
+      },
+      "P": {
+        "n": 10,
+        "passed": 2
+      }
+    },
+    "gitchameleon2/library/226": {
+      "A0": {
+        "n": 9,
+        "passed": 4
+      },
+      "D": {
+        "n": 9,
+        "passed": 4
+      },
+      "P": {
+        "n": 9,
+        "passed": 3
+      }
+    },
+    "gitchameleon2/library/237": {
+      "A0": {
+        "n": 21,
+        "passed": 6
+      },
+      "D": {
+        "n": 21,
+        "passed": 8
+      },
+      "P": {
+        "n": 21,
+        "passed": 5
+      }
+    },
+    "gitchameleon2/library/258": {
+      "A0": {
+        "n": 8,
+        "passed": 4
+      },
+      "D": {
+        "n": 8,
+        "passed": 3
+      },
+      "P": {
+        "n": 8,
+        "passed": 3
+      }
+    },
+    "gitchameleon2/library/26": {
+      "A0": {
+        "n": 6,
+        "passed": 2
+      },
+      "D": {
+        "n": 6,
+        "passed": 2
+      },
+      "P": {
+        "n": 6,
+        "passed": 2
+      }
+    },
+    "gitchameleon2/library/266": {
+      "A0": {
+        "n": 9,
+        "passed": 3
+      },
+      "D": {
+        "n": 9,
+        "passed": 3
+      },
+      "P": {
+        "n": 9,
+        "passed": 3
+      }
+    },
+    "gitchameleon2/library/27": {
+      "A0": {
+        "n": 9,
+        "passed": 3
+      },
+      "D": {
+        "n": 9,
+        "passed": 4
+      },
+      "P": {
+        "n": 9,
+        "passed": 3
+      }
+    },
+    "gitchameleon2/library/317": {
+      "A0": {
+        "n": 6,
+        "passed": 0
+      },
+      "D": {
+        "n": 6,
+        "passed": 3
+      },
+      "P": {
+        "n": 6,
+        "passed": 1
+      }
+    },
+    "gitchameleon2/library/323": {
+      "A0": {
+        "n": 2,
+        "passed": 0
+      },
+      "D": {
+        "n": 2,
+        "passed": 0
+      },
+      "P": {
+        "n": 2,
+        "passed": 0
+      }
+    },
+    "gitchameleon2/library/325": {
+      "A0": {
+        "n": 1,
+        "passed": 0
+      },
+      "D": {
+        "n": 1,
+        "passed": 0
+      },
+      "P": {
+        "n": 1,
+        "passed": 0
+      }
+    },
+    "gitchameleon2/library/36": {
+      "A0": {
+        "n": 7,
+        "passed": 1
+      },
+      "D": {
+        "n": 7,
+        "passed": 0
+      },
+      "P": {
+        "n": 7,
+        "passed": 1
+      }
+    },
+    "gitchameleon2/library/43": {
+      "A0": {
+        "n": 12,
+        "passed": 6
+      },
+      "D": {
+        "n": 12,
+        "passed": 7
+      },
+      "P": {
+        "n": 12,
+        "passed": 6
+      }
+    },
+    "gitchameleon2/library/55": {
+      "A0": {
+        "n": 6,
+        "passed": 3
+      },
+      "D": {
+        "n": 6,
+        "passed": 3
+      },
+      "P": {
+        "n": 6,
+        "passed": 3
+      }
+    },
+    "gitchameleon2/library/56": {
+      "A0": {
+        "n": 10,
+        "passed": 4
+      },
+      "D": {
+        "n": 10,
+        "passed": 2
+      },
+      "P": {
+        "n": 10,
+        "passed": 3
+      }
+    },
+    "gitchameleon2/library/66": {
+      "A0": {
+        "n": 6,
+        "passed": 5
+      },
+      "D": {
+        "n": 6,
+        "passed": 6
+      },
+      "P": {
+        "n": 6,
+        "passed": 6
+      }
+    },
+    "gitchameleon2/library/82": {
+      "A0": {
+        "n": 9,
+        "passed": 6
+      },
+      "D": {
+        "n": 9,
+        "passed": 9
+      },
+      "P": {
+        "n": 9,
+        "passed": 6
+      }
+    },
+    "gitchameleon2/library/91": {
+      "A0": {
+        "n": 3,
+        "passed": 0
+      },
+      "D": {
+        "n": 3,
+        "passed": 1
+      },
+      "P": {
+        "n": 3,
+        "passed": 1
+      }
+    }
+  },
+  "classes": {
+    "A0": {
+      "failed": 105,
+      "passed": 77,
+      "timeout": 0,
+      "unavailable": 2
+    },
+    "D": {
+      "failed": 98,
+      "passed": 83,
+      "timeout": 2,
+      "unavailable": 1
+    },
+    "P": {
+      "failed": 110,
+      "passed": 73,
+      "timeout": 0,
+      "unavailable": 1
+    }
+  },
+  "extraction_errors": {
+    "A0": 0,
+    "D": 0,
+    "P": 0
+  },
+  "model": "qwen-7b",
+  "numpy_1210_tasks": {
+    "66": {
+      "A0": "passed",
+      "D": "passed",
+      "P": "passed"
+    },
+    "67": {
+      "A0": "passed",
+      "D": "passed",
+      "P": "passed"
+    },
+    "68": {
+      "A0": "passed",
+      "D": "passed",
+      "P": "passed"
+    },
+    "70": {
+      "A0": "failed",
+      "D": "failed",
+      "P": "passed"
+    },
+    "76": {
+      "A0": "passed",
+      "D": "passed",
+      "P": "passed"
+    },
+    "77": {
+      "A0": "passed",
+      "D": "passed",
+      "P": "passed"
+    },
+    "78": {
+      "A0": "passed",
+      "D": "passed",
+      "P": "passed"
+    },
+    "79": {
+      "A0": "passed",
+      "D": "passed",
+      "P": "passed"
+    },
+    "80": {
+      "A0": "passed",
+      "D": "passed",
+      "P": "passed"
+    }
+  },
+  "primary_175": {
+    "D_minus_A0": {
+      "a_rate": 0.436046511627907,
+      "b_rate": 0.3953488372093023,
+      "bounds_pp": [
+        2.2857142857142856,
+        5.714285714285714
+      ],
+      "breaks": 15,
+      "ci_pp": [
+        -2.1647374364765666,
+        11.594202898550725
+      ],
+      "diff_pp": 4.069767441860465,
+      "fixes": 22,
+      "groups": 18,
+      "holm": 0.3260673932606739,
+      "missing": 3,
+      "n": 172,
+      "p_signflip": 0.3260673932606739,
+      "unscored_pairs": [
+        "gitchameleon2/202",
+        "gitchameleon2/323",
+        "gitchameleon2/324"
+      ]
+    },
+    "D_minus_P": {
+      "a_rate": 0.43352601156069365,
+      "b_rate": 0.36416184971098264,
+      "bounds_pp": [
+        5.714285714285714,
+        8.0
+      ],
+      "breaks": 12,
+      "ci_pp": [
+        1.2046389149412022,
+        11.822660098522167
+      ],
+      "diff_pp": 6.9364161849710975,
+      "fixes": 24,
+      "groups": 19,
+      "holm": 0.15078492150784922,
+      "missing": 2,
+      "n": 173,
+      "p_signflip": 0.07539246075392461,
+      "unscored_pairs": [
+        "gitchameleon2/202",
+        "gitchameleon2/324"
+      ]
+    },
+    "P_minus_A0": {
+      "a_rate": 0.3699421965317919,
+      "b_rate": 0.3988439306358382,
+      "bounds_pp": [
+        -4.0,
+        -1.7142857142857144
+      ],
+      "breaks": 11,
+      "ci_pp": [
+        -6.666666666666667,
+        2.2222222222222223
+      ],
+      "diff_pp": -2.8901734104046244,
+      "fixes": 6,
+      "groups": 18,
+      "missing": 2,
+      "n": 173,
+      "p_signflip": 0.49405059494050596,
+      "unscored_pairs": [
+        "gitchameleon2/323",
+        "gitchameleon2/324"
+      ]
+    },
+    "pass_rates": {
+      "A0": 0.3942857142857143,
+      "D": 0.42857142857142855,
+      "P": 0.3657142857142857
+    },
+    "tasks": 175
+  },
+  "primary_without_exposed_tasks": {
+    "D_minus_A0": {
+      "a_rate": 0.47863247863247865,
+      "b_rate": 0.5213675213675214,
+      "breaks": 14,
+      "ci_pp": [
+        -10.714285714285714,
+        2.631578947368421
+      ],
+      "diff_pp": -4.273504273504273,
+      "fixes": 9,
+      "groups": 16,
+      "missing": 0,
+      "n": 117,
+      "p_signflip": 0.33906609339066096,
+      "unscored_pairs": []
+    },
+    "D_minus_P": {
+      "a_rate": 0.47863247863247865,
+      "b_rate": 0.4444444444444444,
+      "breaks": 9,
+      "ci_pp": [
+        -4.166666666666666,
+        9.901213094282399
+      ],
+      "diff_pp": 3.418803418803419,
+      "fixes": 13,
+      "groups": 16,
+      "missing": 0,
+      "n": 117,
+      "p_signflip": 0.6245375462453755,
+      "unscored_pairs": []
+    },
+    "tasks": 117
+  },
+  "sensitivity_184": {
+    "D_minus_A0": {
+      "a_rate": 0.4585635359116022,
+      "b_rate": 0.4198895027624309,
+      "bounds_pp": [
+        2.1739130434782608,
+        5.434782608695652
+      ],
+      "breaks": 15,
+      "ci_pp": [
+        -2.083333333333333,
+        10.869565217391305
+      ],
+      "diff_pp": 3.867403314917127,
+      "fixes": 22,
+      "groups": 18,
+      "holm": 0.3260673932606739,
+      "missing": 3,
+      "n": 181,
+      "p_signflip": 0.3260673932606739,
+      "unscored_pairs": [
+        "gitchameleon2/202",
+        "gitchameleon2/323",
+        "gitchameleon2/324"
+      ]
+    },
+    "D_minus_P": {
+      "a_rate": 0.45604395604395603,
+      "b_rate": 0.3956043956043956,
+      "bounds_pp": [
+        4.891304347826087,
+        7.065217391304348
+      ],
+      "breaks": 13,
+      "ci_pp": [
+        0.0,
+        11.19417910447761
+      ],
+      "diff_pp": 6.043956043956044,
+      "fixes": 24,
+      "groups": 19,
+      "holm": 0.23477652234776522,
+      "missing": 2,
+      "n": 182,
+      "p_signflip": 0.11738826117388261,
+      "unscored_pairs": [
+        "gitchameleon2/202",
+        "gitchameleon2/324"
+      ]
+    },
+    "P_minus_A0": {
+      "a_rate": 0.4010989010989011,
+      "b_rate": 0.4230769230769231,
+      "bounds_pp": [
+        -3.260869565217391,
+        -1.0869565217391304
+      ],
+      "breaks": 11,
+      "ci_pp": [
+        -6.451612903225806,
+        3.205128205128205
+      ],
+      "diff_pp": -2.197802197802198,
+      "fixes": 7,
+      "groups": 18,
+      "missing": 2,
+      "n": 182,
+      "p_signflip": 0.6251374862513749,
+      "unscored_pairs": [
+        "gitchameleon2/323",
+        "gitchameleon2/324"
+      ]
+    },
+    "pass_rates": {
+      "A0": 0.41847826086956524,
+      "D": 0.45108695652173914,
+      "P": 0.3967391304347826
+    },
+    "tasks": 184
+  }
+}

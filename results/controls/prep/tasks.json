@@ -1,0 +1,4161 @@
+{
+ "counts": {
+  "humaneval": 164,
+  "mbpp": 427
+ },
+ "files_sha256": {
+  "data/google-research-datasets__mbpp/sanitized/prompt-00000-of-00001.parquet": "73c623309b7b5d65fd5661204b35f779f8e66301aa9832d1ad4b8fc3b21151fd",
+  "data/google-research-datasets__mbpp/sanitized/test-00000-of-00001.parquet": "e9e9efa2c0d59ef5e55537a9d126b8f875d5ac010a8d75628d76824884e15850",
+  "data/google-research-datasets__mbpp/sanitized/train-00000-of-00001.parquet": "d95f8ad6d2fff08fe4826122d6e3e31f75716825d0c5c340d297aca5e9e0de0e",
+  "data/google-research-datasets__mbpp/sanitized/validation-00000-of-00001.parquet": "27e065fcab3c863959933328a7fdbf404e1bcb5464b1be6fe0dcd9530e420204",
+  "data/openai__openai_humaneval/openai_humaneval/test-00000-of-00001.parquet": "2f2871a15fbc95b6c683043359f4ed8e144c5a1c4f24f25f66bc51f598dfcfb6"
+ },
+ "humaneval": {
+  "repo": "openai/openai_humaneval",
+  "revision": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544"
+ },
+ "mbpp_sanitized": {
+  "repo": "google-research-datasets/mbpp",
+  "revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c"
+ },
+ "tasks": [
+  {
+   "benchmark": "humaneval",
+   "entry_point": "has_close_elements",
+   "shown_sha256": "00b2e074e127a6a9d1376278bef732933760ab706057ec755a8c2642217b557a",
+   "split": null,
+   "task_id": "HumanEval/0"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "separate_paren_groups",
+   "shown_sha256": "ba4d0641a184fb3cdd632060a25d6408a7e91fe9d79b5c341407e74b80536327",
+   "split": null,
+   "task_id": "HumanEval/1"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "truncate_number",
+   "shown_sha256": "fecb9ddd4f103f1c3e9d9c7d6c3b948a4b1285b50c3498437c85a9d604d957eb",
+   "split": null,
+   "task_id": "HumanEval/2"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "below_zero",
+   "shown_sha256": "430706f794ffabb60ec5818ca7c9fdbd281b97ef9d3ac6d6ba140a7a2498f5a5",
+   "split": null,
+   "task_id": "HumanEval/3"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "mean_absolute_deviation",
+   "shown_sha256": "2717edd5d203ea22a6eebf62263effd9b792e1a2ef93e017868cedaac7b5ef10",
+   "split": null,
+   "task_id": "HumanEval/4"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "intersperse",
+   "shown_sha256": "388474ac71e5b893802f5971102df2e4ea82ddf2f916a4a55361c19370f54012",
+   "split": null,
+   "task_id": "HumanEval/5"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "parse_nested_parens",
+   "shown_sha256": "39b4ae7cbb22820ff04ffe8a3cbe4bd4332d16046130335d78f36d75a5c3cf4c",
+   "split": null,
+   "task_id": "HumanEval/6"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "filter_by_substring",
+   "shown_sha256": "5eecb2c6bb2b4fcd70989d66291a7c4c02d3afbf31591ad684e926a1e60ee969",
+   "split": null,
+   "task_id": "HumanEval/7"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "sum_product",
+   "shown_sha256": "84dc98e731928675a91c68cbff1f89d0677596f849fa0e6b34fa9b40335fce03",
+   "split": null,
+   "task_id": "HumanEval/8"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "rolling_max",
+   "shown_sha256": "583b281fbe1bf261fbade6e1a03119de96084ac87b508387f0d23c3b0cfdbbdb",
+   "split": null,
+   "task_id": "HumanEval/9"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "make_palindrome",
+   "shown_sha256": "60e80406bde04ba96808271e9ba8fd58129b6e8570d3ef23a2eb4c8a79370913",
+   "split": null,
+   "task_id": "HumanEval/10"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "string_xor",
+   "shown_sha256": "ab1ec5c88f83f3fd16def18381c88b33bd5109b84f05147a54f50f95eca66c89",
+   "split": null,
+   "task_id": "HumanEval/11"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "longest",
+   "shown_sha256": "aa62f2bdcae005c83ed5eede68f25a798ece3609af2bf7db30ef714aa7a33927",
+   "split": null,
+   "task_id": "HumanEval/12"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "greatest_common_divisor",
+   "shown_sha256": "a7946546bc3a483bb5f2249ced878d510d6765d3c987a3e56dd878fe5bb60c19",
+   "split": null,
+   "task_id": "HumanEval/13"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "all_prefixes",
+   "shown_sha256": "f4eca2c1c9ceb5ca5b0b0885dfd75fb4f768967fd2e53640176e413a499cc165",
+   "split": null,
+   "task_id": "HumanEval/14"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "string_sequence",
+   "shown_sha256": "1eb46648867a6e499ee7e4fa6500b594937f325209204606d7391c8cad9df9c4",
+   "split": null,
+   "task_id": "HumanEval/15"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "count_distinct_characters",
+   "shown_sha256": "33374da5d17599a9d2b60a77489c71576ed0c7230529febb273810fe327d80f9",
+   "split": null,
+   "task_id": "HumanEval/16"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "parse_music",
+   "shown_sha256": "713553ae9220b08678d575238a702f883cc1d37b1986a6bfa010f8d641601d36",
+   "split": null,
+   "task_id": "HumanEval/17"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "how_many_times",
+   "shown_sha256": "6fc9c00aa6b110ecf79f34e36f14b6b4c9a27128463ef6733b948e32a35c2bfc",
+   "split": null,
+   "task_id": "HumanEval/18"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "sort_numbers",
+   "shown_sha256": "61b0d963a0d3797bc5ef83253bf35a531d7e31eedbd18181ff117b0e07e5c940",
+   "split": null,
+   "task_id": "HumanEval/19"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "find_closest_elements",
+   "shown_sha256": "881d52f394307cce02e432bc6342c93bfe0f6652b203f0bf1a0fc365ed87c594",
+   "split": null,
+   "task_id": "HumanEval/20"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "rescale_to_unit",
+   "shown_sha256": "f5d1f07614da8dffb7e6ede02cdedd73f58405f47aeb516b82318416a4acf0c7",
+   "split": null,
+   "task_id": "HumanEval/21"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "filter_integers",
+   "shown_sha256": "b7bde40423debe285816bdcee858624a7ded823a414e8cf0e71d1185fc6cdb32",
+   "split": null,
+   "task_id": "HumanEval/22"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "strlen",
+   "shown_sha256": "18b94c4f616dccb558eb6824a5b9a070cb075a0f411448abc24eefc0083865a9",
+   "split": null,
+   "task_id": "HumanEval/23"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "largest_divisor",
+   "shown_sha256": "3bc8bf3f66a3b5e171a358bbd5f33fba1a5d16ea65459198757dcb662dbaaac2",
+   "split": null,
+   "task_id": "HumanEval/24"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "factorize",
+   "shown_sha256": "b619821eb84b3f0f1296d3f955acfcd54e9f78bc70d2f06929cdfc08fd6b3788",
+   "split": null,
+   "task_id": "HumanEval/25"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "remove_duplicates",
+   "shown_sha256": "7823eea9be9599563c786fa16e792f3da2482016607d75ee06ca40b2d33c7dca",
+   "split": null,
+   "task_id": "HumanEval/26"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "flip_case",
+   "shown_sha256": "497a1ae9517dff889ad676a36f0e0bdcbe5afec3d283ad12045fd34df3e1dba4",
+   "split": null,
+   "task_id": "HumanEval/27"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "concatenate",
+   "shown_sha256": "9481906207fb44fe66ec3a6b2bc82cf92b42739848b577fa9561de14375f807b",
+   "split": null,
+   "task_id": "HumanEval/28"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "filter_by_prefix",
+   "shown_sha256": "a173ce6b1e3767cabcf0ff73457d20e4eac07e0968b173b76afa0b35c0799646",
+   "split": null,
+   "task_id": "HumanEval/29"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "get_positive",
+   "shown_sha256": "278875ddc3e598e47227263e6384f3c169b8526e9ab6475e52e939d6a151f00b",
+   "split": null,
+   "task_id": "HumanEval/30"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "is_prime",
+   "shown_sha256": "453ca5e2c63fdbba8afa4208d797faeb371744b7de1e5c401d89664050bcc613",
+   "split": null,
+   "task_id": "HumanEval/31"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "find_zero",
+   "shown_sha256": "17c137edab480f3be30b47bb48eea2748f23b120a73b2bb80c7901112e1b223f",
+   "split": null,
+   "task_id": "HumanEval/32"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "sort_third",
+   "shown_sha256": "41c45573886f68a38b5dc46f74ab70ef4cb79656e72bc97a04b861810158fa8c",
+   "split": null,
+   "task_id": "HumanEval/33"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "unique",
+   "shown_sha256": "c48cad1505632ee1c7534d4b5dc430767155942186f1f0eb2c3e46074c1111a6",
+   "split": null,
+   "task_id": "HumanEval/34"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "max_element",
+   "shown_sha256": "75ceb54ce0c4ea472f0613ef75a8b6bc8d5b530e6749df89eff0779faa70a96b",
+   "split": null,
+   "task_id": "HumanEval/35"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "fizz_buzz",
+   "shown_sha256": "9ca3d814d8f4c88fc35c6286cf046f39b0903222b094a800926eead370bcf4bb",
+   "split": null,
+   "task_id": "HumanEval/36"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "sort_even",
+   "shown_sha256": "82b621b23095040636b376f49469c4fc1d951c6563fed5aae1f5460f60ba7696",
+   "split": null,
+   "task_id": "HumanEval/37"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "decode_cyclic",
+   "shown_sha256": "76b76b6f211ef2f4243678ddb1df6013ceac62da09fefe7bc38ba55e404a1ef8",
+   "split": null,
+   "task_id": "HumanEval/38"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "prime_fib",
+   "shown_sha256": "6dde5c311a83caad26ca80e7e914c596b9cb6e8467630530600e21c98d547c5a",
+   "split": null,
+   "task_id": "HumanEval/39"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "triples_sum_to_zero",
+   "shown_sha256": "9d88f259a8dff048e25628589b4c2a1b4fb22419540df1e34d2d731216ae41dc",
+   "split": null,
+   "task_id": "HumanEval/40"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "car_race_collision",
+   "shown_sha256": "d4a9a6f17e6f65f8fa63bffa89d863ca691859fab85fff3f60f378d9340cc489",
+   "split": null,
+   "task_id": "HumanEval/41"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "incr_list",
+   "shown_sha256": "8b6d8ac13f22a485fb80312ee1b077ba1cc2653fbff4c36fb7e3d36ca1b8d609",
+   "split": null,
+   "task_id": "HumanEval/42"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "pairs_sum_to_zero",
+   "shown_sha256": "f20511ba41a7533e3f9593f29edff94e9190de6b789e91155c06a6b40eb83917",
+   "split": null,
+   "task_id": "HumanEval/43"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "change_base",
+   "shown_sha256": "6c3987abb35a3e0bf61eb7bd7e709b0abecef72c47dcb61a6ba84b0d46d760a0",
+   "split": null,
+   "task_id": "HumanEval/44"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "triangle_area",
+   "shown_sha256": "2ffd4f475e7fbe32b636a57d40751aedd393c3a1096cd6a1edaef3981d7c8564",
+   "split": null,
+   "task_id": "HumanEval/45"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "fib4",
+   "shown_sha256": "96e26625e9d731f1fea4d5f87089c184ef579180d536f358509ce635fff242b7",
+   "split": null,
+   "task_id": "HumanEval/46"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "median",
+   "shown_sha256": "12794c9b475e4c41b878cf4d466feb8fa24d9d3dd6311f9845760f64b4748fd4",
+   "split": null,
+   "task_id": "HumanEval/47"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "is_palindrome",
+   "shown_sha256": "6d590205867a7577346310fe8cba6e45655e25a7ef57acb964a6d34b02363081",
+   "split": null,
+   "task_id": "HumanEval/48"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "modp",
+   "shown_sha256": "e66b53fb6c885a4c550b997add2be1d3229f04eabfca6e66e7a2d1e2845b164f",
+   "split": null,
+   "task_id": "HumanEval/49"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "decode_shift",
+   "shown_sha256": "e887c2acd0e721f727626a0eb8e1dd45c88ec9f8fdbf1e5c2c637cf5cf2d907c",
+   "split": null,
+   "task_id": "HumanEval/50"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "remove_vowels",
+   "shown_sha256": "94f4ed2b675b10bfe15e0adb2ea620b19790cfb4df26b9362df57d6daa6c9b8b",
+   "split": null,
+   "task_id": "HumanEval/51"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "below_threshold",
+   "shown_sha256": "b8e47fee4b6fffb27f872307ef74803b1e427e22802413851b9f0c61bb05306e",
+   "split": null,
+   "task_id": "HumanEval/52"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "add",
+   "shown_sha256": "37ae93665c1512f10b22de3b438a4310a63dabf773891ef3120880a8f2dc7217",
+   "split": null,
+   "task_id": "HumanEval/53"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "same_chars",
+   "shown_sha256": "a2ce51239856ceea4cc73764367af0452d8811af16b6bb1a9e2cb540ef726862",
+   "split": null,
+   "task_id": "HumanEval/54"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "fib",
+   "shown_sha256": "b99ee738edd1466c976259cf4271917d52d9a0df5220d566646b476a4400a336",
+   "split": null,
+   "task_id": "HumanEval/55"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "correct_bracketing",
+   "shown_sha256": "4d14ffd571dae1770eb5e26636b128c8520cee2173f2f4a592277c6cd094e644",
+   "split": null,
+   "task_id": "HumanEval/56"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "monotonic",
+   "shown_sha256": "5656ff21e3b01209978415c290235784e32350405706cebc0045defa6271dd99",
+   "split": null,
+   "task_id": "HumanEval/57"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "common",
+   "shown_sha256": "1ea0b2ba5f5fa366f20d0edd79ce1af5dc42629807502c5868700fcb9117b8b0",
+   "split": null,
+   "task_id": "HumanEval/58"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "largest_prime_factor",
+   "shown_sha256": "cf78f9000b4d867d85088bb0c95336fae0da8a00dee82e40074ad153f0f470bd",
+   "split": null,
+   "task_id": "HumanEval/59"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "sum_to_n",
+   "shown_sha256": "864d47767142cb4e635dfefba79f1d7ce448f7cb99dac09c2695a5c96619994e",
+   "split": null,
+   "task_id": "HumanEval/60"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "correct_bracketing",
+   "shown_sha256": "f900fc0b3f9f9e3d6380108cad345c8211f454cac5496d16402442819340e1bb",
+   "split": null,
+   "task_id": "HumanEval/61"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "derivative",
+   "shown_sha256": "2ed91ee79d7a7ff2cac9f9699c62f64df5f2e38d86c9bcac80d028bb32933331",
+   "split": null,
+   "task_id": "HumanEval/62"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "fibfib",
+   "shown_sha256": "3f6b45cdf3c576835537ba1cce2414a28f96b7a82157533ba221807ea2aa6147",
+   "split": null,
+   "task_id": "HumanEval/63"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "vowels_count",
+   "shown_sha256": "bc81b28f391ede1728b9b45d174a5a8953119ebc8f98908735202a05f839c5d8",
+   "split": null,
+   "task_id": "HumanEval/64"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "circular_shift",
+   "shown_sha256": "2751ca433b3ea9f4f348dd18f65c357482e140739e26ec98b1e056e55b491dc0",
+   "split": null,
+   "task_id": "HumanEval/65"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "digitSum",
+   "shown_sha256": "26e089859958a11b71b028884c146d360f5e2c079a59aeb4275b43b1f5f3e9ae",
+   "split": null,
+   "task_id": "HumanEval/66"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "fruit_distribution",
+   "shown_sha256": "287ace00706dbc14460387cbd37396f40de3816fb26bd13182cec8a85fd6dddb",
+   "split": null,
+   "task_id": "HumanEval/67"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "pluck",
+   "shown_sha256": "cd3be7d4325387ffeafdc0c15742e1e5f66dfe1e94b683910809f5c17a9c3a74",
+   "split": null,
+   "task_id": "HumanEval/68"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "search",
+   "shown_sha256": "62a5a2d0332d73a27da26ab1a46a7302d27bff719d9d354887d0a27a7cdc776a",
+   "split": null,
+   "task_id": "HumanEval/69"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "strange_sort_list",
+   "shown_sha256": "431d1a56bd425ed0718c9996fd486badefa4547c69e80bc5e81526cec2abae70",
+   "split": null,
+   "task_id": "HumanEval/70"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "triangle_area",
+   "shown_sha256": "08897376ea63666a837e51f16608bd0abb6d1633e025ccacde662a7844e19626",
+   "split": null,
+   "task_id": "HumanEval/71"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "will_it_fly",
+   "shown_sha256": "e205ce97af61161bdf9ddb7edca74e7b009f29a138aced873937f6d8a5d23ea6",
+   "split": null,
+   "task_id": "HumanEval/72"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "smallest_change",
+   "shown_sha256": "a91bec8bc0f85124b068553a370cb6c2b8564b2e298289f578e913cb77f619bf",
+   "split": null,
+   "task_id": "HumanEval/73"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "total_match",
+   "shown_sha256": "9662ed6743a83d0c34963151a98c5cdc9d33053cf3b26212adb7ff8abf9e3617",
+   "split": null,
+   "task_id": "HumanEval/74"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "is_multiply_prime",
+   "shown_sha256": "f471343f29b4ca3b2e1da0d10fd5459e0f13b7a9cef2897ed4ce88e88bde5db9",
+   "split": null,
+   "task_id": "HumanEval/75"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "is_simple_power",
+   "shown_sha256": "4d99f80a460939bc03631f3a652d9af5d5a09da2fd8fab20205c9682f766a361",
+   "split": null,
+   "task_id": "HumanEval/76"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "iscube",
+   "shown_sha256": "7396a97deb6df81d38aac289d2d195791695d2a8e14ab21f2e58366b8842b0de",
+   "split": null,
+   "task_id": "HumanEval/77"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "hex_key",
+   "shown_sha256": "0f302c2314267fba8ddb3d9fa69d4dbb49dee3249d64a84f1048661f1ad2ae6e",
+   "split": null,
+   "task_id": "HumanEval/78"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "decimal_to_binary",
+   "shown_sha256": "642ae5cf366d95e0595e3e2941597956baa6029b29ead988dd25754fbafa26c3",
+   "split": null,
+   "task_id": "HumanEval/79"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "is_happy",
+   "shown_sha256": "f6df53687ee0d5e99ab8d7b0e23ccaa81bf7bb578c1789277336f0016d402ac0",
+   "split": null,
+   "task_id": "HumanEval/80"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "numerical_letter_grade",
+   "shown_sha256": "489ff1f658e105a21a1e28c105082983a77af3a6b0576d9cdfb43745de1b507c",
+   "split": null,
+   "task_id": "HumanEval/81"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "prime_length",
+   "shown_sha256": "ed81b55d1d505600cf191ac150a087e2e81199bfd968e4fd6d9b3cad12bb28fa",
+   "split": null,
+   "task_id": "HumanEval/82"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "starts_one_ends",
+   "shown_sha256": "501c2ec4e9c4a6fe9dfde5df9f891588ed572edc4a5db1eb82babe0d522a8391",
+   "split": null,
+   "task_id": "HumanEval/83"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "solve",
+   "shown_sha256": "5b69b9b354c92bcb61d5e63ec962c1df7cc559708ce12f54b705344d47dc5b28",
+   "split": null,
+   "task_id": "HumanEval/84"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "add",
+   "shown_sha256": "1b531c91af204375f7c6a3e26b64368b1cbbf1bde6d61e83f47f1451c2c7a222",
+   "split": null,
+   "task_id": "HumanEval/85"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "anti_shuffle",
+   "shown_sha256": "f8a02b3472de03cd4fa7b7d9d47abd5a5d64cb8eea267c81dc575e2a281aa972",
+   "split": null,
+   "task_id": "HumanEval/86"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "get_row",
+   "shown_sha256": "8de3ecf44a0ece8d4e372c37aa51439548bd77398c179f009834d5b5d1ea34fb",
+   "split": null,
+   "task_id": "HumanEval/87"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "sort_array",
+   "shown_sha256": "a5d671eb2ad240d7b0a2b9b6f889f990b1374fa0a9ee025dd04730328ab328c1",
+   "split": null,
+   "task_id": "HumanEval/88"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "encrypt",
+   "shown_sha256": "efefc17723390b1692f2f4fdbb26dac3ecc055be739dbaaa2a020f5b18d4999a",
+   "split": null,
+   "task_id": "HumanEval/89"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "next_smallest",
+   "shown_sha256": "c411484e97c83ae8e5869ae414e5687f429deda4f5fb49e367e60c85635fed1e",
+   "split": null,
+   "task_id": "HumanEval/90"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "is_bored",
+   "shown_sha256": "9445e82177f062459a801e24909bc856435701d82f1d67a9dad1f9d6fd0f6362",
+   "split": null,
+   "task_id": "HumanEval/91"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "any_int",
+   "shown_sha256": "1d19b808783c5f57c39df1de99cec4193d4b59538aa48ed22d6ca85c727a51e2",
+   "split": null,
+   "task_id": "HumanEval/92"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "encode",
+   "shown_sha256": "856a164439599802d5210e2969c1c5673c84b83b4bdca5db34384d7b10d3d741",
+   "split": null,
+   "task_id": "HumanEval/93"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "skjkasdkd",
+   "shown_sha256": "1c6ca165f1b5548225ce755ffb9fe188813105f3eac8cfb3f515326db7f25812",
+   "split": null,
+   "task_id": "HumanEval/94"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "check_dict_case",
+   "shown_sha256": "e8a971e0e8838d69639de6628a8eff45638ce938c172670b7274c41d63207631",
+   "split": null,
+   "task_id": "HumanEval/95"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "count_up_to",
+   "shown_sha256": "87a89ca2716858e3f17b04c2b3a30af694d0daa68da3e197f801a408d3b6bfb5",
+   "split": null,
+   "task_id": "HumanEval/96"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "multiply",
+   "shown_sha256": "cadfab7a20c335c251fcd403e9c144183ae36eee01a205783c534184aa1d3004",
+   "split": null,
+   "task_id": "HumanEval/97"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "count_upper",
+   "shown_sha256": "c59b8aa1ac5937e60adc6e6d0d4e1dd3b24ae04f158915d618d3eb210b02028d",
+   "split": null,
+   "task_id": "HumanEval/98"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "closest_integer",
+   "shown_sha256": "53ad185333496f1faa011070d323b24af3e23506e32f52ced0b3c0f9867d2719",
+   "split": null,
+   "task_id": "HumanEval/99"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "make_a_pile",
+   "shown_sha256": "bec48d3dcd0c53db5bf1a185da2df8f0b1d58608c9c953c96f090d38e8fb0a98",
+   "split": null,
+   "task_id": "HumanEval/100"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "words_string",
+   "shown_sha256": "96a270267ea64b34c5d4364f00c969284296ae45017b988c20a1c1c306dfc486",
+   "split": null,
+   "task_id": "HumanEval/101"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "choose_num",
+   "shown_sha256": "3b2e226ef819e4547fbd11a4ee933844a256dcd27e6d79fc1da3d380ff755d18",
+   "split": null,
+   "task_id": "HumanEval/102"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "rounded_avg",
+   "shown_sha256": "60808c911a60e25f559e0f929c49206062eb742f0e32ab431f5ba9daf280a694",
+   "split": null,
+   "task_id": "HumanEval/103"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "unique_digits",
+   "shown_sha256": "bebe5af48f3614d96f23c19fa6134409f0b3bfe2f759662569f0987e15e0507c",
+   "split": null,
+   "task_id": "HumanEval/104"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "by_length",
+   "shown_sha256": "7610e97e9e03b58b9d2f83c6ffb2e08c7a8827a982645a091f53b347cdfa7a5b",
+   "split": null,
+   "task_id": "HumanEval/105"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "f",
+   "shown_sha256": "f9dee5694b9f6e2c5f39785ca58d27c74624ba052d3010d58eececbe949ce19d",
+   "split": null,
+   "task_id": "HumanEval/106"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "even_odd_palindrome",
+   "shown_sha256": "0635c205473d52d0dcb6681641abe4b97606c0f5dbd6b2881179bd386b9f0d64",
+   "split": null,
+   "task_id": "HumanEval/107"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "count_nums",
+   "shown_sha256": "c2e8f36f104159515ac39779538568114e45da57511596c007abc0da04875981",
+   "split": null,
+   "task_id": "HumanEval/108"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "move_one_ball",
+   "shown_sha256": "e68cbac960bfb695527850d504ec27806e0f41a7711920d0a9e3152369179146",
+   "split": null,
+   "task_id": "HumanEval/109"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "exchange",
+   "shown_sha256": "3ae7e8bd32a483624eaf7543bf375fec87e33e448f4c417e879a21a04dd0dba6",
+   "split": null,
+   "task_id": "HumanEval/110"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "histogram",
+   "shown_sha256": "c30d14cdaa12a3c8fd5b0cf5ce64622c84276ea5f9709d0494b836617938da59",
+   "split": null,
+   "task_id": "HumanEval/111"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "reverse_delete",
+   "shown_sha256": "1a0e5435912522547470d17b91604c47dbff24e81d145a7f2b79c281eef6b033",
+   "split": null,
+   "task_id": "HumanEval/112"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "odd_count",
+   "shown_sha256": "2e684f86c7166a064ce81c06ad2a26b4d974f41c507e6e65e4dccd32f2345bcd",
+   "split": null,
+   "task_id": "HumanEval/113"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "minSubArraySum",
+   "shown_sha256": "4bdb0afd53bc0e28529bafba0538d6b3a566ad5f476fb7f1016cfabe823f1c3f",
+   "split": null,
+   "task_id": "HumanEval/114"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "max_fill",
+   "shown_sha256": "c3a3940108ef0c6a7e15e737fd5d29759d8a27f7cfe7a44411ff3f4b3ff3771b",
+   "split": null,
+   "task_id": "HumanEval/115"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "sort_array",
+   "shown_sha256": "dc8d425f9133ada84c2a380d6cab8321aba622d443cee4d54bcc98c4859a2289",
+   "split": null,
+   "task_id": "HumanEval/116"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "select_words",
+   "shown_sha256": "1a7d8c1c35aef0f456b7424057c00201cd9137ac6ce17dbd5c24f317721ba742",
+   "split": null,
+   "task_id": "HumanEval/117"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "get_closest_vowel",
+   "shown_sha256": "0eec1170b109fb6d89c6ef7ccf3407439aa820f170e9377d84d5fef4a8da296d",
+   "split": null,
+   "task_id": "HumanEval/118"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "match_parens",
+   "shown_sha256": "7d057f437949f329d47d033084ee94a506621185f9063e13a91bbb741dca6216",
+   "split": null,
+   "task_id": "HumanEval/119"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "maximum",
+   "shown_sha256": "360323c0b48ab9ab91ecd91655e881eb66140b4822d73cc5e6e40c9e2ae6ab82",
+   "split": null,
+   "task_id": "HumanEval/120"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "solution",
+   "shown_sha256": "f5c091f79c729b97c5ed96f86e84d4d3ebee2ccae5b5ab192e98f6e265df18d5",
+   "split": null,
+   "task_id": "HumanEval/121"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "add_elements",
+   "shown_sha256": "0e13fa71b137d4f1598346bec0d43a7a97585397568c34e2040e71c198b2acf0",
+   "split": null,
+   "task_id": "HumanEval/122"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "get_odd_collatz",
+   "shown_sha256": "517b9458e64b1285c8fed0636622367f2fbdd313e8f23027250740cd7588f9e3",
+   "split": null,
+   "task_id": "HumanEval/123"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "valid_date",
+   "shown_sha256": "71bb688daf8e872a52f7dfb4d4a09c07db640afd5fc1f8845baa1470a2930b78",
+   "split": null,
+   "task_id": "HumanEval/124"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "split_words",
+   "shown_sha256": "c9ac5a400f5388b93fcc2acc0fa2adf0237e9f1802cebec7f375644658bd9aa0",
+   "split": null,
+   "task_id": "HumanEval/125"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "is_sorted",
+   "shown_sha256": "050a2b9defc209aa64d0777939ff3387ee7db918434d818789eab7b36578b7ca",
+   "split": null,
+   "task_id": "HumanEval/126"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "intersection",
+   "shown_sha256": "aaebd5df799992f92d5d1e023101fa08b8a199d71be54536511e5ed071d5db1c",
+   "split": null,
+   "task_id": "HumanEval/127"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "prod_signs",
+   "shown_sha256": "b909f8648bf510db69a2cc51213caacee9ed30f34d591f2f5efd3eea8636aca7",
+   "split": null,
+   "task_id": "HumanEval/128"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "minPath",
+   "shown_sha256": "417c9ed701884d14aff5ce42047f77711731af279eeeba3d3b685b92a8f29adb",
+   "split": null,
+   "task_id": "HumanEval/129"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "tri",
+   "shown_sha256": "68f3722378473214d80f09420cfa3335984eccd0d4c15a0117985261d22fd01c",
+   "split": null,
+   "task_id": "HumanEval/130"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "digits",
+   "shown_sha256": "4a1c555a3cd7fb8a1b3a2786b00cb13d927f9a5509630d781ee1e2e0fdd8767c",
+   "split": null,
+   "task_id": "HumanEval/131"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "is_nested",
+   "shown_sha256": "ceeef7227e3911edf98ea8a7c714116780f3468053e4cccc66bbb2dfa185c334",
+   "split": null,
+   "task_id": "HumanEval/132"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "sum_squares",
+   "shown_sha256": "c3e8935467740bb6def5ca00e35116e04dc22c240cc22df0f0efee1e5a493d57",
+   "split": null,
+   "task_id": "HumanEval/133"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "check_if_last_char_is_a_letter",
+   "shown_sha256": "4a14cb9f380c3fda4feb1325fdc1d1562888d52852c3cdd327f1eaeaff4d22df",
+   "split": null,
+   "task_id": "HumanEval/134"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "can_arrange",
+   "shown_sha256": "c69d29724082028ac075ad280590d3c1081894ff2e8db4e3cfb88476bb44ec3c",
+   "split": null,
+   "task_id": "HumanEval/135"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "largest_smallest_integers",
+   "shown_sha256": "9dd2a92d4b141565a666931ff044c4c6109db09520ed710c3651e9ae51d80ec8",
+   "split": null,
+   "task_id": "HumanEval/136"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "compare_one",
+   "shown_sha256": "0c94cb2d22bf30cfd86a065309a310cb675ef7a5da3dfb3370f5b9e256ed8620",
+   "split": null,
+   "task_id": "HumanEval/137"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "is_equal_to_sum_even",
+   "shown_sha256": "e49218abe89b2b138512731659d96115b045637b8cebe43d2407656209332e58",
+   "split": null,
+   "task_id": "HumanEval/138"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "special_factorial",
+   "shown_sha256": "be0a59f5cf0d2c13ca98ace59ca3a5bf4b8c4a153d42450c7cf6abb87d22d0c8",
+   "split": null,
+   "task_id": "HumanEval/139"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "fix_spaces",
+   "shown_sha256": "f757e5d21a3d47b21dcd96c7c9f869adfbfe70276370fddb0f4ded8fb1c311f9",
+   "split": null,
+   "task_id": "HumanEval/140"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "file_name_check",
+   "shown_sha256": "1346cfd15de72531685d9c4a09fb6a7b459df3852a0d84cd6a0632a0a1c32e5b",
+   "split": null,
+   "task_id": "HumanEval/141"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "sum_squares",
+   "shown_sha256": "3705edce076dd10a274c837a15bf688a69bd9c342a0576cabb0cb02ab7c53446",
+   "split": null,
+   "task_id": "HumanEval/142"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "words_in_sentence",
+   "shown_sha256": "85e7c088d3b44a74767bc7408853a709f18dd89c1ef964694103be8ee8dca8e1",
+   "split": null,
+   "task_id": "HumanEval/143"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "simplify",
+   "shown_sha256": "2a0addf544cd38216f359d1e48649ae659b89cd25c4f7fa72060ee8cbb404735",
+   "split": null,
+   "task_id": "HumanEval/144"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "order_by_points",
+   "shown_sha256": "7a5c9e6cb4cbac4500da147421870d0aaac0c5e8f98d646aca7a6349fa239c3e",
+   "split": null,
+   "task_id": "HumanEval/145"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "specialFilter",
+   "shown_sha256": "310a71d2feca4b63bf4ab0279cac60820a61a57157a413efd62823e6c69eb917",
+   "split": null,
+   "task_id": "HumanEval/146"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "get_max_triples",
+   "shown_sha256": "d1dd4daedba3670f782bbac1a37a9c1e97e18079d4fb18cf53a18977426075b7",
+   "split": null,
+   "task_id": "HumanEval/147"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "bf",
+   "shown_sha256": "6cc1444376f53913622a070cd5c475b9cc33b4e199573da8e2b9051d689a314d",
+   "split": null,
+   "task_id": "HumanEval/148"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "sorted_list_sum",
+   "shown_sha256": "387c54540db444ab39a66ed7c465db9a9145f9437273960b116cd1c7c974727a",
+   "split": null,
+   "task_id": "HumanEval/149"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "x_or_y",
+   "shown_sha256": "d3c5a3ef8fbe608f4c6ddb2b0209fe20ac537b827fb3252e805681c6c92c3a14",
+   "split": null,
+   "task_id": "HumanEval/150"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "double_the_difference",
+   "shown_sha256": "76075722f14f440573576993f00d079bbb312818c40a47974f99bf0d9374d905",
+   "split": null,
+   "task_id": "HumanEval/151"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "compare",
+   "shown_sha256": "b9449a0c09f62a6c759895e7539a750fab0bbf8c41f40c6ce7b077d4786e989f",
+   "split": null,
+   "task_id": "HumanEval/152"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "Strongest_Extension",
+   "shown_sha256": "c0ecd987e3c84c2b50926b5a4061c8386ec1e6b0704e3ce8630d46ca5a3144ca",
+   "split": null,
+   "task_id": "HumanEval/153"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "cycpattern_check",
+   "shown_sha256": "66607b421ed8b5eb91de52ca96f1b071ecc536edf716451650816ae4e7701f64",
+   "split": null,
+   "task_id": "HumanEval/154"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "even_odd_count",
+   "shown_sha256": "8e85f42e3477e802ebd61afb54ef97ef1dd36e242780e51d22074ec019a3657f",
+   "split": null,
+   "task_id": "HumanEval/155"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "int_to_mini_roman",
+   "shown_sha256": "8959ac1c6c2fd7f47f748d3f39d4698b9ef610a28fbd428fad7dc4e856e9d737",
+   "split": null,
+   "task_id": "HumanEval/156"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "right_angle_triangle",
+   "shown_sha256": "badc999ecbcb5e6dd1dbb3d1c1b89f9b624e434dd4afebf241d035353b2b0a79",
+   "split": null,
+   "task_id": "HumanEval/157"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "find_max",
+   "shown_sha256": "c40e718aa330b51ea3bb37b1532061de990739b868af73c34faa3af0512626c3",
+   "split": null,
+   "task_id": "HumanEval/158"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "eat",
+   "shown_sha256": "4987cbdc1f933a0ea2354c67044dcc9cc479c47c6c0375f63498f5c11b7daa85",
+   "split": null,
+   "task_id": "HumanEval/159"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "do_algebra",
+   "shown_sha256": "edeaa3bb46a2a49ef15270a996f764af73cfe463c3480bc5bcae8f04332c3620",
+   "split": null,
+   "task_id": "HumanEval/160"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "solve",
+   "shown_sha256": "fa29d7f413a74f20646e32cd02cb87cdd6766bf4f81745a92db8bcd19d9734d2",
+   "split": null,
+   "task_id": "HumanEval/161"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "string_to_md5",
+   "shown_sha256": "58845cc488ac0df5ed6876e026532380238c02e3035897db32428fa719bd4e38",
+   "split": null,
+   "task_id": "HumanEval/162"
+  },
+  {
+   "benchmark": "humaneval",
+   "entry_point": "generate_integers",
+   "shown_sha256": "746b974c17bfa8fea903c131acce2f7af0d087460803f42cb265a26d69e5089a",
+   "split": null,
+   "task_id": "HumanEval/163"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "similar_elements",
+   "shown_sha256": "99c8fe1f2beb0e4b6f5d545ca74b6ba8000fb14efce0d7fcdbb023446acd086a",
+   "split": "prompt",
+   "task_id": "MBPP/2"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "is_not_prime",
+   "shown_sha256": "cd112e06363750b1927e101abe8d407579435a9bdf83d7580369b1c820161931",
+   "split": "prompt",
+   "task_id": "MBPP/3"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "heap_queue_largest",
+   "shown_sha256": "24e26cbeba4e9bd0dac8b7211b28a87c61b6a7c95cc41eaeff6fbba24188ccb5",
+   "split": "prompt",
+   "task_id": "MBPP/4"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "differ_At_One_Bit_Pos",
+   "shown_sha256": "964ade7be459f4bedcb680307757c32622616b8f7be0adc2e87979344ce35f57",
+   "split": "prompt",
+   "task_id": "MBPP/6"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_char_long",
+   "shown_sha256": "b186f382bce2b9d7b6a646ed6bc72e59ff48120b793670aae7c804160aa1eece",
+   "split": "prompt",
+   "task_id": "MBPP/7"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "square_nums",
+   "shown_sha256": "9067022da760f4cff1df86aff4b13d83b09dc3d74d51dd9adabb3236eb744b22",
+   "split": "prompt",
+   "task_id": "MBPP/8"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_Rotations",
+   "shown_sha256": "6f753c437dc4e5a35ff6acbb2ad870c1b14add95105c0fb9db53346ed4bcb91c",
+   "split": "prompt",
+   "task_id": "MBPP/9"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "remove_Occ",
+   "shown_sha256": "07b7e4292d66d3de1a8f4c5b56a5b85afa67c984a43596a6de61468149f91718",
+   "split": "test",
+   "task_id": "MBPP/11"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "sort_matrix",
+   "shown_sha256": "275dedb6000400eadecdaa2fb70c2bff8b1b88733811c51da28604a55bed5287",
+   "split": "test",
+   "task_id": "MBPP/12"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_Volume",
+   "shown_sha256": "ca746afc5a1ec25be3d00f47b8a3e9fe7e19a930719a07a57ad209789c87d1ea",
+   "split": "test",
+   "task_id": "MBPP/14"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "text_lowercase_underscore",
+   "shown_sha256": "546fe435a2b08e4a7107ecb205c410c85399e272b337f1b8cac30df9aa004faf",
+   "split": "test",
+   "task_id": "MBPP/16"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "square_perimeter",
+   "shown_sha256": "bca00b14c45586e91aca4c3cfe9d55a98ef6c5931edd5004842c049cfc1606c5",
+   "split": "test",
+   "task_id": "MBPP/17"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "remove_dirty_chars",
+   "shown_sha256": "1eea3669014b9acbe1bed7d88719521b0597a15b524e05e038a26fcb3fb8766c",
+   "split": "test",
+   "task_id": "MBPP/18"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "test_duplicate",
+   "shown_sha256": "7fc606ad3b94166cccfe181910c75efb2c110312c5d80c503b2932f447b164fe",
+   "split": "test",
+   "task_id": "MBPP/19"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "is_woodall",
+   "shown_sha256": "d329a14bdad53029d27f46f882aa007fe321a63c5c48ced05db07909b6963979",
+   "split": "test",
+   "task_id": "MBPP/20"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "check",
+   "shown_sha256": "91beffd103b4e413a5b5c59c98145f5e75a26b9f3d7e886f68da12f1ca631430",
+   "split": "test",
+   "task_id": "MBPP/56"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_Max_Num",
+   "shown_sha256": "9cc099b16294b8d25bad0266d7fd97ffd25534f972e554034682dc0cbbb84e88",
+   "split": "test",
+   "task_id": "MBPP/57"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "opposite_Signs",
+   "shown_sha256": "e405dac677bb94fd864525b340575c1c268b84a1f51339402ad1c86c921de844",
+   "split": "test",
+   "task_id": "MBPP/58"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "is_octagonal",
+   "shown_sha256": "469cb53c2a80971c8f3c022e16b401be4a973b48e12ebfebf604fb913ca08a3d",
+   "split": "test",
+   "task_id": "MBPP/59"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "count_Substrings",
+   "shown_sha256": "4cc481d959ce481a46756b8f55832bfbd1a5fd5a1dfbf62c96bef54a028f317d",
+   "split": "test",
+   "task_id": "MBPP/61"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "smallest_num",
+   "shown_sha256": "a3436ff1ad8820c10bb7e15d077aaf451deddad0c9141b422a792a5c1fb007d6",
+   "split": "test",
+   "task_id": "MBPP/62"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "max_difference",
+   "shown_sha256": "580519f235e0492ed8bbc05b69bdb3e7ab77e732d10704f6c2ce8e3456cd70c2",
+   "split": "test",
+   "task_id": "MBPP/63"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "subject_marks",
+   "shown_sha256": "6dac200c9d7fbf436d31dd6f771761e71d128ccf53b61554638c2c14d1f6aa4f",
+   "split": "test",
+   "task_id": "MBPP/64"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "recursive_list_sum",
+   "shown_sha256": "30d3864927f50dbe8140ba285504cf70d4917d1d81576a7b178b10184c409cd0",
+   "split": "test",
+   "task_id": "MBPP/65"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "pos_count",
+   "shown_sha256": "f7c5bc5b9bee2d617743e9e90944715823757d461ed803736088d6819e0a3546",
+   "split": "test",
+   "task_id": "MBPP/66"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "bell_number",
+   "shown_sha256": "b7a6a7e4b3c617baf99152112767c3f7cd950fa6e8da3384a611ba465f6432ed",
+   "split": "test",
+   "task_id": "MBPP/67"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "is_Monotonic",
+   "shown_sha256": "7330d00feca15d4c16f39f8464fcd303a43a3bfefa3e3ab0d9de1bf5a6d62568",
+   "split": "test",
+   "task_id": "MBPP/68"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "is_sublist",
+   "shown_sha256": "b478fdebd6f1dff10fec32f0831344b0d074c8731924d6ce3284b62efb725f53",
+   "split": "test",
+   "task_id": "MBPP/69"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "get_equal",
+   "shown_sha256": "ba5c827afa171cbae727ea11b222ea443adfe5b6d5e45f846c7c8e90b6bbc26c",
+   "split": "test",
+   "task_id": "MBPP/70"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "comb_sort",
+   "shown_sha256": "41911b621c3355147b385f15907a168272cbadc64a3327b478a3788e97bc1113",
+   "split": "test",
+   "task_id": "MBPP/71"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "dif_Square",
+   "shown_sha256": "5d0848aff7e12dc2b54624e2f54eb3edebd1fd6243d9ddd27128da61274309d4",
+   "split": "test",
+   "task_id": "MBPP/72"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "is_samepatterns",
+   "shown_sha256": "6d5660b9fdc0b99a503c2909345b2b740e1ab4de34eb29cd7bd474cd335fc302",
+   "split": "test",
+   "task_id": "MBPP/74"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_tuples",
+   "shown_sha256": "5c2484bb4b6dff48a58ba585c1a80c43842db06b752719d4f40b5f4a19dcf526",
+   "split": "test",
+   "task_id": "MBPP/75"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "is_Diff",
+   "shown_sha256": "59a70d9131bfc19494e07ce7833cc26edd12cd975550ec915dd36930d4a19e63",
+   "split": "test",
+   "task_id": "MBPP/77"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "word_len",
+   "shown_sha256": "3202dedca5d157ede8b15be14f34d2605dd8e3266ccb1d99b68df8faaac4e703",
+   "split": "test",
+   "task_id": "MBPP/79"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "tetrahedral_number",
+   "shown_sha256": "dd276c535c128b7aa691a69eca62906947d14428aef84d9a08d06117079d2726",
+   "split": "test",
+   "task_id": "MBPP/80"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "volume_sphere",
+   "shown_sha256": "a287e177e6006e6a5156d19af7886a5719c43b79fc04238d614434376c5ce546",
+   "split": "test",
+   "task_id": "MBPP/82"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "get_Char",
+   "shown_sha256": "61b14fa6b2fc098e7c109543fd629019eddb85b0742b8c8556f268847f1a7ecc",
+   "split": "test",
+   "task_id": "MBPP/83"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "sequence",
+   "shown_sha256": "db41eeadc8306a62b37a3409271719dc9279cbd49dcbc576d9f12f782c1a0987",
+   "split": "test",
+   "task_id": "MBPP/84"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "surfacearea_sphere",
+   "shown_sha256": "dab929230a801ea3d57f2bc78f7d1cbb1c5337d378957445837e2f305a40e999",
+   "split": "test",
+   "task_id": "MBPP/85"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "centered_hexagonal_number",
+   "shown_sha256": "2dda9b51443ed33d023644145f334f1dbe4c06e2cd7fcfd7ba867b0727475e48",
+   "split": "test",
+   "task_id": "MBPP/86"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "merge_dictionaries_three",
+   "shown_sha256": "e037645ddcf3a197071f3d270737738488522643d2411c6da59cee0e1815cd0f",
+   "split": "test",
+   "task_id": "MBPP/87"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "freq_count",
+   "shown_sha256": "57686a4db018c95433dc7a2f0a9154f93fd35de289dccddff4b503d679121230",
+   "split": "test",
+   "task_id": "MBPP/88"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "closest_num",
+   "shown_sha256": "7f835ad9e0af6f4c802ec10a49a4bc17c4541c0710aa8842897429e89e772599",
+   "split": "test",
+   "task_id": "MBPP/89"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "len_log",
+   "shown_sha256": "e7ba7fba98385107345f4f688cb27b9225f2a40c70adb1aa71e98612b4d4f978",
+   "split": "test",
+   "task_id": "MBPP/90"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_substring",
+   "shown_sha256": "5cf2500771c086aeef2a4ed54e40c41034c78857d18da0288b16da2ce2bb789e",
+   "split": "test",
+   "task_id": "MBPP/91"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "is_undulating",
+   "shown_sha256": "afb78c539dc5278d4ad70bafffe3f15e712b3b6a475003ba13afd75038cd3f39",
+   "split": "test",
+   "task_id": "MBPP/92"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "power",
+   "shown_sha256": "34509bcdfa5d20fb9c778de3d6196d9cdc8f3444063c1148e0c6c36420237c82",
+   "split": "test",
+   "task_id": "MBPP/93"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "index_minimum",
+   "shown_sha256": "bfe4fcbf46b6d3707e5a5618364fac8f3968ef05e180006872eea0560d73cac6",
+   "split": "test",
+   "task_id": "MBPP/94"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "Find_Min_Length",
+   "shown_sha256": "3b3e0578a84a1ebe1ffeaf6d3e7a8e4b3fd9b59b38f2ec4fb58b9bf562e1ed07",
+   "split": "test",
+   "task_id": "MBPP/95"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "divisor",
+   "shown_sha256": "5a86f8fd49232d5e52041b3cf9493718b730a94d403292724fa1eae5332db28f",
+   "split": "test",
+   "task_id": "MBPP/96"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "frequency_lists",
+   "shown_sha256": "ec5271a45f0d425c3de598f6aa9a0c2e2d2da5cae12afff08c3e986b2ce45324",
+   "split": "test",
+   "task_id": "MBPP/97"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "multiply_num",
+   "shown_sha256": "1dff62fe985ec34dd4f3a33c3105a91afb1ed81dfc15edd7b27f8ca6185a9a27",
+   "split": "test",
+   "task_id": "MBPP/98"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "decimal_to_binary",
+   "shown_sha256": "8dc036740ad35cdf594fa5a33f0f1506f311308a8a36761f1107db1656aaec1d",
+   "split": "test",
+   "task_id": "MBPP/99"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "next_smallest_palindrome",
+   "shown_sha256": "6aa98f01260eed076a1722558c8dd176bea8ec55d4adfe4fd3d585fd072f640a",
+   "split": "test",
+   "task_id": "MBPP/100"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "kth_element",
+   "shown_sha256": "783461cef88e06b24a1a860094af5b5e186f14eb2e03a56d1ac9627db550b43b",
+   "split": "test",
+   "task_id": "MBPP/101"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "snake_to_camel",
+   "shown_sha256": "8c124ca211f6ee425df16e2d7be62ec241115744eefef5e90af1cf26c4b9affa",
+   "split": "test",
+   "task_id": "MBPP/102"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "eulerian_num",
+   "shown_sha256": "63a861d9061e704a2c609fd64956b39ee66b88292c422586a072bd3f45631ea3",
+   "split": "test",
+   "task_id": "MBPP/103"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "sort_sublists",
+   "shown_sha256": "d333cd2a4461f6fcb9ca513680c09f3e392eb8e21c32bf11ba53a49d036ee945",
+   "split": "test",
+   "task_id": "MBPP/104"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "count",
+   "shown_sha256": "9bae7b644ba113b09192f87f86600e1fc973be0d23a2268e1dea257cb8dcfc38",
+   "split": "test",
+   "task_id": "MBPP/105"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "add_lists",
+   "shown_sha256": "1421688744334806f396a958c9957e345364a766a04fa91a9c9c59038bec1c80",
+   "split": "test",
+   "task_id": "MBPP/106"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "merge_sorted_list",
+   "shown_sha256": "946b1cbfcf3cddc39e06dafc8e6dac7d96c77e38eace2f1b6a0deaf8a39539c5",
+   "split": "test",
+   "task_id": "MBPP/108"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "odd_Equivalent",
+   "shown_sha256": "8f9b339ebccbd87a2f10c8f0d7458010fbd870e671d299e2a1a8464c26c191de",
+   "split": "test",
+   "task_id": "MBPP/109"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "common_in_nested_lists",
+   "shown_sha256": "74f88d24324e66cb5f73fb898e224360315050a4fad4922a96ed45a42362cf32",
+   "split": "test",
+   "task_id": "MBPP/111"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "check_integer",
+   "shown_sha256": "5f27d988dad2ec961e6e7fc0199d4220ad6b8c37b3e292d4daaafe88cfea3069",
+   "split": "test",
+   "task_id": "MBPP/113"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "empty_dit",
+   "shown_sha256": "91b859db4a48e69805e87ba0eca34971b82e65c988bdbc4e075681c5e7ad1db9",
+   "split": "test",
+   "task_id": "MBPP/115"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "tuple_to_int",
+   "shown_sha256": "bd8b0f09d37e4d4fc43965fe8d50efc3697fb6b65e46dece6dc3b1e6ae737a54",
+   "split": "test",
+   "task_id": "MBPP/116"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "list_to_float",
+   "shown_sha256": "b9f3fe702e80c6373a4a0e3714d71f087c6709bf0a861ea6632ffca75fc48c32",
+   "split": "test",
+   "task_id": "MBPP/117"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "string_to_list",
+   "shown_sha256": "6d8fba7fc87c0b72632e451379a44724e3d3b37d88dbbc58f091b677fca5a463",
+   "split": "test",
+   "task_id": "MBPP/118"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "search",
+   "shown_sha256": "48845ea49ebcf3376305e7977ae874442a769b082909db48c1e4ca18b97ff4b8",
+   "split": "test",
+   "task_id": "MBPP/119"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "max_product_tuple",
+   "shown_sha256": "f56f46312465799f7c3d97ca3b30cbbde7e588f4e83316cb9d3ef36ef98821f2",
+   "split": "test",
+   "task_id": "MBPP/120"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "amicable_numbers_sum",
+   "shown_sha256": "d46e0d138d2e5e5f94b5d644a80029dfd2854eb93f28a713f4e8bee8a15b06dc",
+   "split": "test",
+   "task_id": "MBPP/123"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "angle_complex",
+   "shown_sha256": "205806790f620cc12bfce3f07afdfd4be1f522edc401a33999bfa34faa85b36e",
+   "split": "test",
+   "task_id": "MBPP/124"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_length",
+   "shown_sha256": "b239cc76b2b921689ccdb3f5d399418c3d315120636cd831df5565a020bc9320",
+   "split": "test",
+   "task_id": "MBPP/125"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "sum",
+   "shown_sha256": "8da76af663ebb3df32ec06dba387ed8deabc704f5521141f1d3ebf3eeb036139",
+   "split": "test",
+   "task_id": "MBPP/126"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "multiply_int",
+   "shown_sha256": "0ee01c0ad3455d7988ba79aac5d335ec1cb58f4759d540d1e33d92fec4aeea98",
+   "split": "test",
+   "task_id": "MBPP/127"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "long_words",
+   "shown_sha256": "7a4945cad20a8a0143411e2853d47b3155807fafd678737d51647beb86f82c73",
+   "split": "test",
+   "task_id": "MBPP/128"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "magic_square_test",
+   "shown_sha256": "1f16bf4d2e1733c0436492edf996087b34971e6a61983b912e36ebfe40765c6b",
+   "split": "test",
+   "task_id": "MBPP/129"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "max_occurrences",
+   "shown_sha256": "fefc1334fce1dd20d9ce0e4dc031e366b62671c9eeb23e0bcd106e7eaaee14a6",
+   "split": "test",
+   "task_id": "MBPP/130"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "reverse_vowels",
+   "shown_sha256": "ee53cc4668977f9d110d773adca111c70fb782841bad4378fee13fe1fd083dfe",
+   "split": "test",
+   "task_id": "MBPP/131"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "tup_string",
+   "shown_sha256": "734bdfb910bfeadb86e9f3d7fe7c004686c3eb4b73a15aa2d33af0ac7e960f65",
+   "split": "test",
+   "task_id": "MBPP/132"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "sum_negativenum",
+   "shown_sha256": "13a965a79a46846d9ee74d6db7c36d7c807077787fb67e8f9994132dea2df944",
+   "split": "test",
+   "task_id": "MBPP/133"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "hexagonal_num",
+   "shown_sha256": "a2376ae93d52e463fd45c867132d0bc51e1bea4d71108c1445b5602c299d6e0d",
+   "split": "test",
+   "task_id": "MBPP/135"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "zero_count",
+   "shown_sha256": "15223c276d174b9763b0a349d44adc4962ba179580d645f9244fa09f95c8a319",
+   "split": "test",
+   "task_id": "MBPP/137"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "is_Sum_Of_Powers_Of_Two",
+   "shown_sha256": "b21d0fe2cb9c7b14844f82221f291c183dd630b4cc70966f3a6d21e85b789396",
+   "split": "test",
+   "task_id": "MBPP/138"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "circle_circumference",
+   "shown_sha256": "f9bed364c1e267b776386654a8cc5f3db92fdafced08acc8ca1f3f2c81ff4295",
+   "split": "test",
+   "task_id": "MBPP/139"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "extract_singly",
+   "shown_sha256": "0c6fdec71b64322c6422955dcd72bdbd5e78d200bacca0315721b0f7bbf29541",
+   "split": "test",
+   "task_id": "MBPP/140"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "pancake_sort",
+   "shown_sha256": "d7154a6e01e0b170c071f3a3da61318835ff5b35dcbee80a6966e0a1a54c21de",
+   "split": "test",
+   "task_id": "MBPP/141"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "count_samepair",
+   "shown_sha256": "19591970a95a7896ab6ad32330506e6db81bfe3f4794d0f834cdfc82491805ff",
+   "split": "test",
+   "task_id": "MBPP/142"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_lists",
+   "shown_sha256": "98f0db2df12acd36cc0ebc57844e9fb74aebb1c1c9cab97db4cbb44da23d26ef",
+   "split": "test",
+   "task_id": "MBPP/143"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "max_Abs_Diff",
+   "shown_sha256": "068e2f49f8f7a3558e3e580b5738e17630add2868d2c4c1505535fd4808b9c03",
+   "split": "test",
+   "task_id": "MBPP/145"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_solution",
+   "shown_sha256": "0912b7f328207358f1981d9b776fa99ddfee48e1d1c15b8e2d43e5460a04018d",
+   "split": "test",
+   "task_id": "MBPP/160"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "remove_elements",
+   "shown_sha256": "06016315f605131674d71f4db11c1e505ff64c801899af254899f0bddf40cb94",
+   "split": "test",
+   "task_id": "MBPP/161"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "sum_series",
+   "shown_sha256": "916a3d270c68b25599400972f8b565c7c4e1c64887d6d3f29f3e72399dfcd680",
+   "split": "test",
+   "task_id": "MBPP/162"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "area_polygon",
+   "shown_sha256": "2842d98d46d3d678c0ec5f0f38157a65e9336e11f187d0a94b5baea54390064a",
+   "split": "test",
+   "task_id": "MBPP/163"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "are_equivalent",
+   "shown_sha256": "45068fa01440003f191182b756afb89aaa523015d2fe34c482aa5afbdd8f3787",
+   "split": "test",
+   "task_id": "MBPP/164"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "count_char_position",
+   "shown_sha256": "7289ec99758cf4af0f583d0131fd8dc5ca538e407e4ef2decc9017ffe84f8da9",
+   "split": "test",
+   "task_id": "MBPP/165"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_even_pair",
+   "shown_sha256": "9c577e0984fdf87cbc57a7060266f5e65e7857a0645c69e703c07df1116ea4cf",
+   "split": "test",
+   "task_id": "MBPP/166"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "next_power_of_2",
+   "shown_sha256": "eaa345382fb4281a61eae210c2191c9dc8f9e4950421cb9c486b14c06c5d9092",
+   "split": "test",
+   "task_id": "MBPP/167"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "frequency",
+   "shown_sha256": "1cf0e08352d19460ca9336bf8d820c87a528d91d25137d47896aa979ee617cc9",
+   "split": "test",
+   "task_id": "MBPP/168"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "sum_range_list",
+   "shown_sha256": "ca30446bc43a00e77c5cc3e71b988d5fda2b70a170dae7d1dd1c88406e64cd15",
+   "split": "test",
+   "task_id": "MBPP/170"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "perimeter_pentagon",
+   "shown_sha256": "5bdee13baafb2bd124d82a9c732406af88253f632cf0e158b3b0b3be36ececbe",
+   "split": "test",
+   "task_id": "MBPP/171"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "count_occurance",
+   "shown_sha256": "de8617edb704bf31769033ce17d4fc47d9ca32919dcebd099125b4396e371de1",
+   "split": "test",
+   "task_id": "MBPP/172"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "check_type",
+   "shown_sha256": "305292e520763d55c067c96360bed064f611e7f3a81ef9d7a07b4897d2ad4518",
+   "split": "test",
+   "task_id": "MBPP/222"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "is_majority",
+   "shown_sha256": "f381770261b6c20a0b6809f800afc5e8db09ad5097b7262a3e708609b0d233d4",
+   "split": "test",
+   "task_id": "MBPP/223"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "count_Set_Bits",
+   "shown_sha256": "62f1fe68ad5d115044025a8637f15914d1eb6017e3265320b83b9533ba2df225",
+   "split": "test",
+   "task_id": "MBPP/224"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "odd_values_string",
+   "shown_sha256": "4a58432a4f0ef58913e092bf084af8cd742fcbdf8301b2ff7f39436495f4add0",
+   "split": "test",
+   "task_id": "MBPP/226"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "min_of_three",
+   "shown_sha256": "8022cade6fed8a96dc444f9a3698f676d2bd7d029f6ca605c48d239ef967453c",
+   "split": "test",
+   "task_id": "MBPP/227"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "all_Bits_Set_In_The_Given_Range",
+   "shown_sha256": "388cb3ae11028593fcdc1bba7f75b20cd3bede33701d8a241ad5285371b03aa6",
+   "split": "test",
+   "task_id": "MBPP/228"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "re_arrange_array",
+   "shown_sha256": "c7b44d948f015b728e08b859b403e474749fb916fb34b4c4bbf5cc2edada8d32",
+   "split": "test",
+   "task_id": "MBPP/229"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "replace_blank",
+   "shown_sha256": "363b09d97240a081311d933b93f9827a07f1d4216cac80571eb350bf86a2347d",
+   "split": "test",
+   "task_id": "MBPP/230"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "larg_nnum",
+   "shown_sha256": "81b7d531307a1441b3472db78c88475de6931cbf2585e3054e435d5b68fba130",
+   "split": "test",
+   "task_id": "MBPP/232"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "lateralsuface_cylinder",
+   "shown_sha256": "e1fac857022102fb721c3a4f7bb9200afe7a328c01b3bceacc0537e437d56664",
+   "split": "test",
+   "task_id": "MBPP/233"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "volume_cube",
+   "shown_sha256": "4772b231bd66409457aa7df4aef5e250eea901d16f6f0ca118419064c51f7e75",
+   "split": "test",
+   "task_id": "MBPP/234"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "even_bit_set_number",
+   "shown_sha256": "3dbaff9076a229e9cc8401c1b58baa8cb0c79d7d02db614b1e3a1da9ad1a6e1f",
+   "split": "test",
+   "task_id": "MBPP/235"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "check_occurences",
+   "shown_sha256": "1970fcdda5aca9c910971c9cc33dfbc51c8adec78ec41d67c9cdfd75580f059e",
+   "split": "test",
+   "task_id": "MBPP/237"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "number_of_substrings",
+   "shown_sha256": "cf255c276bec59bca752f018daae9d1fb73334c600b16fc8e508de39cb4d3b94",
+   "split": "test",
+   "task_id": "MBPP/238"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "get_total_number_of_sequences",
+   "shown_sha256": "b1a8960112156213996ccc09d26b31f6161d6992f072344fc5851a7c18f975b9",
+   "split": "test",
+   "task_id": "MBPP/239"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "replace_list",
+   "shown_sha256": "02cfa210e11cefdc4e156677315fabef1b8286c49c7fea46988c8085b6b7d7e2",
+   "split": "test",
+   "task_id": "MBPP/240"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "count_charac",
+   "shown_sha256": "510b40fce44b7dd0d245b76c904c548374a433ebb6149f14319e4ac002a7df08",
+   "split": "test",
+   "task_id": "MBPP/242"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "next_Perfect_Square",
+   "shown_sha256": "6c4e118de49dcf65bc8fc8674770fd8860771138559bd1c1252b2947744a238b",
+   "split": "test",
+   "task_id": "MBPP/244"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "max_sum",
+   "shown_sha256": "9d9ed8a25682ea85db6e2eb0bfbc11f3823e3350495b0a291323b75e422b4555",
+   "split": "test",
+   "task_id": "MBPP/245"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "babylonian_squareroot",
+   "shown_sha256": "4519c566532a6c71eb4ebaa3b9f55688fa81ceefffa12fe28e2957d1381bd395",
+   "split": "test",
+   "task_id": "MBPP/246"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "lps",
+   "shown_sha256": "b2b3e338ef1a26b5d49c9fa36106f915296b2f4d11128aa091b5dceda2933758",
+   "split": "test",
+   "task_id": "MBPP/247"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "harmonic_sum",
+   "shown_sha256": "40504976d82cf1aa9a4ee509f1d54f3c8fc6002a745754ad1fb45ffa6e3cb54a",
+   "split": "test",
+   "task_id": "MBPP/248"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "intersection_array",
+   "shown_sha256": "b5604cf8c7f83b3a1d9e076d1c0412dc3c335b0e345a8061f920d793daf1709e",
+   "split": "test",
+   "task_id": "MBPP/249"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "count_X",
+   "shown_sha256": "c5ed135b6f3871d31c605cf501508fe0d0b5246bd1bd6b3ac56f3d0f9485c9d1",
+   "split": "test",
+   "task_id": "MBPP/250"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "insert_element",
+   "shown_sha256": "23c1e719c87abac1cf042d50f14652043a3df2fbf366c683f4fad3a0bd0c4dbb",
+   "split": "test",
+   "task_id": "MBPP/251"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "convert",
+   "shown_sha256": "d67a41f2f431697656dd545638a4c157c7928a119824c97aa51275600c3ff3ae",
+   "split": "test",
+   "task_id": "MBPP/252"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "count_integer",
+   "shown_sha256": "ceb53a4bb7b0f168ca0f5942c04c1cabd70e22db6374e44271440e676b2216d7",
+   "split": "test",
+   "task_id": "MBPP/253"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "combinations_colors",
+   "shown_sha256": "d16b403d50f47a43c19d8f588d069f3a05b49ea084571dd71fc748e0e0d0dde4",
+   "split": "test",
+   "task_id": "MBPP/255"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "count_Primes_nums",
+   "shown_sha256": "e14f710d72696fc498acfc9087aa286fc74b05aa39e62dc7b5ea241ba723e194",
+   "split": "test",
+   "task_id": "MBPP/256"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "swap_numbers",
+   "shown_sha256": "b3775bcae867355f34d9a448ec56ca239a4d65739cd74aba6f77feba245d4861",
+   "split": "test",
+   "task_id": "MBPP/257"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "maximize_elements",
+   "shown_sha256": "d4cfb49406e89354ca6918fe31fffbee539183aba25f2f6c3cf2d42180ac50ae",
+   "split": "test",
+   "task_id": "MBPP/259"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "newman_prime",
+   "shown_sha256": "616ed59f20c24ccd1059f1333fa2b31034b11f5795bae4594b55345f3dc1ae12",
+   "split": "test",
+   "task_id": "MBPP/260"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "division_elements",
+   "shown_sha256": "6945ee844c0993f4697a13ab6b9260d22a4a33f5cf2e04c36f4e9ca4791c8d0e",
+   "split": "test",
+   "task_id": "MBPP/261"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "split_two_parts",
+   "shown_sha256": "a89f0db65859df625d682775173d1ec4fff55c93c6d1b88f4619a28947a05c4a",
+   "split": "test",
+   "task_id": "MBPP/262"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "dog_age",
+   "shown_sha256": "36f3ae9da41db50babcd9888d4550ec04a9055bdede923a104a5bbf13eb9b387",
+   "split": "test",
+   "task_id": "MBPP/264"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "list_split",
+   "shown_sha256": "12e7f54f8d817e79c0979e91fa90cb6d0684d42e02873f20bdaf40f2bc388373",
+   "split": "test",
+   "task_id": "MBPP/265"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "lateralsurface_cube",
+   "shown_sha256": "574a8498d5fdf1fee447ab4a499b0cdca0c5462cc1f7e40e09dbc6a40f9eeb8f",
+   "split": "test",
+   "task_id": "MBPP/266"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "square_Sum",
+   "shown_sha256": "b31c904e393c74b86f3673b737f8598049595d2539ec48ca85b40f64cdecf132",
+   "split": "test",
+   "task_id": "MBPP/267"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_star_num",
+   "shown_sha256": "de54549f9903e4c7d18c51188b74c30dc339c77749fd5aa0e1b5347079bfcad0",
+   "split": "test",
+   "task_id": "MBPP/268"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "ascii_value",
+   "shown_sha256": "a77aa70bd05f3cb6e938d752e302d69f5c7960f1e2ce4298bc9d335402d3e002",
+   "split": "test",
+   "task_id": "MBPP/269"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "sum_even_and_even_index",
+   "shown_sha256": "0c53e01b4686ff7c2fd197cdca40d613113ce4f9c13ad6b06b9e1a98d4c9ef35",
+   "split": "test",
+   "task_id": "MBPP/270"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "even_Power_Sum",
+   "shown_sha256": "5567f414ce9958b390161a76bf02c99878ccc34d9aba4f60696578d4b5feff7e",
+   "split": "test",
+   "task_id": "MBPP/271"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "rear_extract",
+   "shown_sha256": "d1100d55a3862ce36e82947fdb4d0c14825df55731c6104eb8db6d8d02c9b1c1",
+   "split": "test",
+   "task_id": "MBPP/272"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "substract_elements",
+   "shown_sha256": "1ee48b1d91c931fc5770f80777d0119c62b3af33dd44ca77d091e51b7fae477f",
+   "split": "test",
+   "task_id": "MBPP/273"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "even_binomial_Coeff_Sum",
+   "shown_sha256": "ed31bf5691f5cf728726280625fe52fdd477bc302ba362810d21040a87ce4ad3",
+   "split": "test",
+   "task_id": "MBPP/274"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "volume_cylinder",
+   "shown_sha256": "eccd9ee864dcabaeb128e80f6269a1bab64cec80328b0c326f896e30ee04c54e",
+   "split": "test",
+   "task_id": "MBPP/276"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "dict_filter",
+   "shown_sha256": "65b5928d760b620b7820d02afaa19342a32e680d9c42e4af1c1159f4039625c7",
+   "split": "test",
+   "task_id": "MBPP/277"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "count_first_elements",
+   "shown_sha256": "5c9b4ab94e55f8599569eb4f32292d6ba3fb39a1ab2e8a76b75769f1ed115792",
+   "split": "test",
+   "task_id": "MBPP/278"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "is_num_decagonal",
+   "shown_sha256": "6a8c6ac44d10ce8c7ee3a64982131cd91b79c2d5e1030b52f5b88b09d8e0c108",
+   "split": "test",
+   "task_id": "MBPP/279"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "sequential_search",
+   "shown_sha256": "01906c98e1b7b2863f4174f70b25116012bd92164b3bfc64088fb5eabb004d52",
+   "split": "test",
+   "task_id": "MBPP/280"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "all_unique",
+   "shown_sha256": "ef6f2e362a8395419b9659a546895ba11773fba660bf5c340b4d01b5b27bc8b0",
+   "split": "test",
+   "task_id": "MBPP/281"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "sub_list",
+   "shown_sha256": "660b28e4502e3e14a979c9e742c4cec92a4200dbabf69e604f90a0a5b36fd8b3",
+   "split": "test",
+   "task_id": "MBPP/282"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "validate",
+   "shown_sha256": "ef5386311e46146ceee8d94cb6848125c84d79d220725cba54936d37bf236f84",
+   "split": "test",
+   "task_id": "MBPP/283"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "check_element",
+   "shown_sha256": "db615be87814935a81436c8ae6ac26ed00fa6c1b42702cd8c3113ac98c144f8f",
+   "split": "test",
+   "task_id": "MBPP/284"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "text_match_two_three",
+   "shown_sha256": "819e9dfd96875c7cfc64ba136650214b619971bfcd40f459c459c21ddbb55029",
+   "split": "test",
+   "task_id": "MBPP/285"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "max_sub_array_sum_repeated",
+   "shown_sha256": "25f279f2f97569b57d116266aa8e57066577df3b1171de6af37ac096c0724481",
+   "split": "test",
+   "task_id": "MBPP/286"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "square_Sum",
+   "shown_sha256": "7e35897d5614deffa3215e8d2afdc74d1429fc90fb4fe83ce55162b75a2b3f59",
+   "split": "test",
+   "task_id": "MBPP/287"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "max_length",
+   "shown_sha256": "30f6154d88d2d0d2f060cc27a634c0421df95be542b915199d347d8d7354946b",
+   "split": "test",
+   "task_id": "MBPP/290"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "count_no_of_ways",
+   "shown_sha256": "3e50c0e2ab47490fd9c38f3c88bc9ac5ac73ef9f6893a2e6978a50ad5079ed79",
+   "split": "test",
+   "task_id": "MBPP/291"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find",
+   "shown_sha256": "31c48cff65e84fae99f16a791e05457abbb63ba3705e1ca9952c1a26013a7111",
+   "split": "test",
+   "task_id": "MBPP/292"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "otherside_rightangle",
+   "shown_sha256": "544c286cc8dcee850c6b26ac751234349ad60e03e0d69be75faa064f8750beb3",
+   "split": "test",
+   "task_id": "MBPP/293"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "max_val",
+   "shown_sha256": "57f6d8c6bfa0aa84794394cacddcb8ed274d6cb0425ebe95a182583f4387639e",
+   "split": "test",
+   "task_id": "MBPP/294"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "sum_div",
+   "shown_sha256": "b8d1fc0f845d5c9ec57b3470f94509b9084c947e7d112fdc29063f4b95974bea",
+   "split": "test",
+   "task_id": "MBPP/295"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "get_Inv_Count",
+   "shown_sha256": "976bd614f25b1a1f038106b8c6f5332917104712cd96a759219154b6a7de0e7b",
+   "split": "test",
+   "task_id": "MBPP/296"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "flatten_list",
+   "shown_sha256": "a96e4a0ca10e1959d34f16c6683903579aad03f5956b6ec3c5b57459f4be6630",
+   "split": "test",
+   "task_id": "MBPP/297"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "max_aggregate",
+   "shown_sha256": "6812a76afd9aafe94697ec384033d1fbea79cd223262bb6758ae8f442f7ade1c",
+   "split": "test",
+   "task_id": "MBPP/299"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "count_binary_seq",
+   "shown_sha256": "9c8c474785deedb40439c79f4d25e158d0b985983b88556c6cc51a64ec1814e1",
+   "split": "test",
+   "task_id": "MBPP/300"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "dict_depth",
+   "shown_sha256": "f9ff182a3d5deacbde41f4cc10ba97f9d7cac14e113db0f0e8a9fd223bacb616",
+   "split": "test",
+   "task_id": "MBPP/301"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_Element",
+   "shown_sha256": "ca27db2c80f7d16bea349c905188301247f4d65f044c26776515741ae21416c3",
+   "split": "test",
+   "task_id": "MBPP/304"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "start_withp",
+   "shown_sha256": "1ae0102b5f7c0fd911ae8011a793635430e0ac610d00b9cb8832e9a62fec9b97",
+   "split": "test",
+   "task_id": "MBPP/305"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "max_sum_increasing_subseq",
+   "shown_sha256": "9e80ca67a525f83a4b478e7c7b707ce264f68e04cdb2a83a167d17623fbfe16f",
+   "split": "test",
+   "task_id": "MBPP/306"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "colon_tuplex",
+   "shown_sha256": "612e38edd09435f8893f5f606ea6e9c7c689e667008ec9b97264d0aa23c1079e",
+   "split": "test",
+   "task_id": "MBPP/307"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "large_product",
+   "shown_sha256": "19b5f0005b7494cca1d11fd10e2b81be52c88a6ff004577a3b6571301b645b82",
+   "split": "test",
+   "task_id": "MBPP/308"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "maximum",
+   "shown_sha256": "119f7da61e56ab5752b25978de704ab13bb5d74c1ee92b132df4cc36e9f55dad",
+   "split": "test",
+   "task_id": "MBPP/309"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "string_to_tuple",
+   "shown_sha256": "7eb81754da66294f17e0a4f843b3a257ee277d7883fa2d4d4ce6130b8f7fedde",
+   "split": "test",
+   "task_id": "MBPP/310"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "set_left_most_unset_bit",
+   "shown_sha256": "5efaef4f7658e21e2f0c4a92ac7e05efd5846d5f02d6f86385f265bac2812c4c",
+   "split": "test",
+   "task_id": "MBPP/311"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "volume_cone",
+   "shown_sha256": "5da0bca82155955778446d125f8c18c0fee7002d0252dcbac37101cce539b027",
+   "split": "test",
+   "task_id": "MBPP/312"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "highest_Power_of_2",
+   "shown_sha256": "28d8b3c149ef5bc6cbbb29155769bb21d251d4bc7ca829b76a9a3767378efc01",
+   "split": "test",
+   "task_id": "MBPP/388"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_lucas",
+   "shown_sha256": "7c5f8266ebebc3b053a6711b7403aef647589c5161c32b7c04fa78c342e35a05",
+   "split": "test",
+   "task_id": "MBPP/389"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "add_string",
+   "shown_sha256": "dbb5784683fac6048811f569b0b85efd3d5cc6ce7fbdb26a4f465df919659abf",
+   "split": "test",
+   "task_id": "MBPP/390"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "convert_list_dictionary",
+   "shown_sha256": "327c00803b52b713a55088e1f125b522735556b093eeb3e12602945d483bfa7d",
+   "split": "test",
+   "task_id": "MBPP/391"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "get_max_sum",
+   "shown_sha256": "4b1357c82f8b687b71237f2ae16edd76f76b6deff026203f3f185e117be18f08",
+   "split": "test",
+   "task_id": "MBPP/392"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "max_length_list",
+   "shown_sha256": "7fcfe2b5e05a36ada0477d9b3011148d12d24380a4d76bdb0f92fca6339a5268",
+   "split": "test",
+   "task_id": "MBPP/393"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "check_distinct",
+   "shown_sha256": "3b6d09218311c27dd7d6e258e5f40bc32c679e2a6e938a81487e61377949c67e",
+   "split": "test",
+   "task_id": "MBPP/394"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "first_non_repeating_character",
+   "shown_sha256": "e16705e1889d5b5e747a775256e88d0b720b85c189626890e88936238c34468e",
+   "split": "test",
+   "task_id": "MBPP/395"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "check_char",
+   "shown_sha256": "0d35142b2bf0dd63136466d0a71fb8ffaab3a8453da7bf66822c4aaf077709e7",
+   "split": "test",
+   "task_id": "MBPP/396"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "median_numbers",
+   "shown_sha256": "5b373e48b335d4709da1d508efd8c03dd57674aefda81bf602729729fd52fcc2",
+   "split": "test",
+   "task_id": "MBPP/397"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "sum_of_digits",
+   "shown_sha256": "6943daf60adf210bb4e76195daaffcbe36156fc58cfea8c551dafc9e6930b0e1",
+   "split": "test",
+   "task_id": "MBPP/398"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "bitwise_xor",
+   "shown_sha256": "2602f805735774417106b7d2aa5b72a6a4507574f954d5d6d69df1085476f3cc",
+   "split": "test",
+   "task_id": "MBPP/399"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "extract_freq",
+   "shown_sha256": "8ecc7f3a47fa13dfec62764b1d3b76671cf044b66bfb4817aa07f20ef791126d",
+   "split": "test",
+   "task_id": "MBPP/400"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "add_nested_tuples",
+   "shown_sha256": "7b2a3ecd270805ad5d62aeb791d99ff4dfc87b5848318219284fcd3341be112b",
+   "split": "test",
+   "task_id": "MBPP/401"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "minimum",
+   "shown_sha256": "76fd0d0fbe266834338f77f269d9a78d225f2e82266239d06b125616b93935e2",
+   "split": "test",
+   "task_id": "MBPP/404"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "check_tuplex",
+   "shown_sha256": "94a38438bd5f31afec24c1b52ed9a990ec09e742c5a28f8f4e26f008b4cf595a",
+   "split": "test",
+   "task_id": "MBPP/405"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_Parity",
+   "shown_sha256": "a6b8c653075551b3008fd913c1957fa543db6e3053f8084e1cc11708ad343a60",
+   "split": "test",
+   "task_id": "MBPP/406"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "rearrange_bigger",
+   "shown_sha256": "5bce06e3d9265d076969823c75ac48fd2a49464484ad8cebeb2f739ebd7914d5",
+   "split": "test",
+   "task_id": "MBPP/407"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "k_smallest_pairs",
+   "shown_sha256": "7fa6b54d4158d2a526070ef856bb53c15404380a2849454bb963df8fd4f4b904",
+   "split": "test",
+   "task_id": "MBPP/408"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "min_product_tuple",
+   "shown_sha256": "42e21962d11584a427e38bf401213961dbadf3f31215a9a0ceebf91fea5bd51f",
+   "split": "test",
+   "task_id": "MBPP/409"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "min_val",
+   "shown_sha256": "da143e4b6ef507031cc2e7491161559fce4c10fc3a0324b7e4c61fd49a3f945d",
+   "split": "test",
+   "task_id": "MBPP/410"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "snake_to_camel",
+   "shown_sha256": "56627f561db7befc440d16cbf0fcf42df168e5ad803915503c00646f247117be",
+   "split": "test",
+   "task_id": "MBPP/411"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "remove_odd",
+   "shown_sha256": "63b0fea1bc66e073dc828796f8a1db3cf0c5b4c91ac6a7c7e6fe474405fe944b",
+   "split": "test",
+   "task_id": "MBPP/412"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "extract_nth_element",
+   "shown_sha256": "efb96e1c2d2af6a28d1791e0a2d8111c95228ecb3096d1ad6c5af2696855b87e",
+   "split": "test",
+   "task_id": "MBPP/413"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "overlapping",
+   "shown_sha256": "7474d40c7b3775d564916f1c48bdc108a5e77cf1202112303470e79e0bd41435",
+   "split": "test",
+   "task_id": "MBPP/414"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "max_Product",
+   "shown_sha256": "efa4b7e5858c9f829a501959596075b4b1adb69ee23993ef50a07316816de47a",
+   "split": "test",
+   "task_id": "MBPP/415"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "group_tuples",
+   "shown_sha256": "95b7fcfd4056086193a62364dce48f5ac9deaf6205bc8836691d11e4be77930a",
+   "split": "test",
+   "task_id": "MBPP/417"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "Find_Max",
+   "shown_sha256": "f8fc1702afcf42be6d1f355ee560e76407c314ad03e9af16db0aad9f5c29ff95",
+   "split": "test",
+   "task_id": "MBPP/418"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "round_and_sum",
+   "shown_sha256": "2c529b3d648a2096bfa7d5d2d26980aab92b8ccf3244e779e9346fb4e30a89fb",
+   "split": "test",
+   "task_id": "MBPP/419"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "cube_Sum",
+   "shown_sha256": "1f6859c78ad6e14dc3e7a960361faa2f88ff404e58dbea7f88ba8c03101a38d9",
+   "split": "test",
+   "task_id": "MBPP/420"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "concatenate_tuple",
+   "shown_sha256": "1addaedd86d1d94cc252560fdfce1933cd6a5bffb5edbe2f249adcb438dad102",
+   "split": "test",
+   "task_id": "MBPP/421"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_Average_Of_Cube",
+   "shown_sha256": "f0d2552b94f0b1c0b898a951eaa01bd5ec4b01a919617225e9b89852dfab9290",
+   "split": "test",
+   "task_id": "MBPP/422"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "extract_rear",
+   "shown_sha256": "e0c5e471ec6122cc59062dade0a4cb4e758365f2c7daf71df6a2ee69ec78b576",
+   "split": "test",
+   "task_id": "MBPP/424"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "count_element_in_list",
+   "shown_sha256": "7f7ab64598da2c9601e819ddbb0e1cf5eb47fb9f77849e24d666a6193dddd8bd",
+   "split": "test",
+   "task_id": "MBPP/425"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "filter_oddnumbers",
+   "shown_sha256": "d978a3a101b60ffb38c2464033e1197f6bac8e9f20cd1c0249f1415606dd2085",
+   "split": "test",
+   "task_id": "MBPP/426"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "change_date_format",
+   "shown_sha256": "6417729c19e7613565ff190fc6b4fbe6ab88aabb7dbc040626534474fe056c09",
+   "split": "test",
+   "task_id": "MBPP/427"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "shell_sort",
+   "shown_sha256": "bbfa0fe1065bb9e99bc3ea7002f1745b3af9c29d0d99c6e59f56231bb08e5b08",
+   "split": "test",
+   "task_id": "MBPP/428"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "and_tuples",
+   "shown_sha256": "739f321a35bba4d54f29f775fe9678722a91de2818ecebae75322f6f12695037",
+   "split": "test",
+   "task_id": "MBPP/429"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "parabola_directrix",
+   "shown_sha256": "0a220f8e2787b7e503380cfa97e5149eb288a2e731a0e4d629efb2fe8f98f664",
+   "split": "test",
+   "task_id": "MBPP/430"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "common_element",
+   "shown_sha256": "8a1270633c8e00b0697439c03b85749570f1210d644cd50c90d159176848886c",
+   "split": "test",
+   "task_id": "MBPP/431"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "median_trapezium",
+   "shown_sha256": "ffe3e6f84477ccdb5b2332bf850e413d5db79b5b0a1c0da8cea5c5c5801db696",
+   "split": "test",
+   "task_id": "MBPP/432"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "check_greater",
+   "shown_sha256": "4fc3d668361fdb0469862631cb4dc9cd30bc22f6833af5e0e06d41cd39426ebc",
+   "split": "test",
+   "task_id": "MBPP/433"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "text_match_one",
+   "shown_sha256": "b78699ddfbd70d746bafacb599fce4e9db3dac3c3829642fdf674d8bcdd5ad64",
+   "split": "test",
+   "task_id": "MBPP/434"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "last_Digit",
+   "shown_sha256": "0e72f6d869b96012c972809ba60cb816322502f63c068657bb50c185c80f43b1",
+   "split": "test",
+   "task_id": "MBPP/435"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "neg_nos",
+   "shown_sha256": "1c0d4d97f73fd80027b5b1bc85c413d82e12c1825cf72c4b1e281654ce3958ca",
+   "split": "test",
+   "task_id": "MBPP/436"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "remove_odd",
+   "shown_sha256": "45835a3741c36e86af7adc9740e4c466374d50da79d8a33a547f800ef5031af7",
+   "split": "test",
+   "task_id": "MBPP/437"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "count_bidirectional",
+   "shown_sha256": "a1369e7c7567d45b8cdb8a10179b8495f529545392a22c1418a7acd7f85a8a5a",
+   "split": "test",
+   "task_id": "MBPP/438"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "multiple_to_single",
+   "shown_sha256": "7130719a484825a3aa9cc8d3665dd4e270b87e44d81137b1df88469a73101f5a",
+   "split": "test",
+   "task_id": "MBPP/439"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_adverb_position",
+   "shown_sha256": "90ee196572d137c55b677114594fdd89ea4a71cd8983ad5945a499ebe3a07b6e",
+   "split": "test",
+   "task_id": "MBPP/440"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "surfacearea_cube",
+   "shown_sha256": "07b781ab229f51cd146a8c73ec7f8c29e1d0ea90979e53915a43632a16f72afd",
+   "split": "test",
+   "task_id": "MBPP/441"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "positive_count",
+   "shown_sha256": "ec8bc8e7c4cebfa4ab2ae5523d1e19877ce14ac98521dbb11e7812fcae17bb44",
+   "split": "test",
+   "task_id": "MBPP/442"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "largest_neg",
+   "shown_sha256": "00b0090a27a30462f44be2967ce20d7b39cb75411692c8dfe77d9281a53909c2",
+   "split": "test",
+   "task_id": "MBPP/443"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "trim_tuple",
+   "shown_sha256": "59a6e031342513466ba00e2304f9e559e200880c92c14bbe60569d53c4d8fb64",
+   "split": "test",
+   "task_id": "MBPP/444"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "index_multiplication",
+   "shown_sha256": "2f426677290ef85a092fdb028328428754d8a8b8c77006fcdccfdbef30cbccea",
+   "split": "test",
+   "task_id": "MBPP/445"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "count_Occurrence",
+   "shown_sha256": "8b0f340ce16faba4cda127219572a6106d7dfd5a0b926a270092e9d56b3ee861",
+   "split": "test",
+   "task_id": "MBPP/446"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "cube_nums",
+   "shown_sha256": "c903443930aeec2bd71dc8f84250a8fe79c4cd5a0a2c5090d753b6b464a3464e",
+   "split": "test",
+   "task_id": "MBPP/447"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "cal_sum",
+   "shown_sha256": "e9dd8ee37d2c1ef6bed1073a03f336c51b0e050a79b208b36771297aa102103f",
+   "split": "test",
+   "task_id": "MBPP/448"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "extract_string",
+   "shown_sha256": "787702d40b41d23af15b9b53c8eb11b942d663953460f4b7ead8a2f26ea52a4a",
+   "split": "test",
+   "task_id": "MBPP/450"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "remove_whitespaces",
+   "shown_sha256": "87115115649a1ec9605c4d2cf3b01f438884116efab8a6922bdf48629b303a95",
+   "split": "test",
+   "task_id": "MBPP/451"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "loss_amount",
+   "shown_sha256": "9e547b4fb03859e554582679c79371487f1e6714cefbeb306109f70d502f164e",
+   "split": "test",
+   "task_id": "MBPP/452"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "sumofFactors",
+   "shown_sha256": "2d06df72d589d36da7105fddf2fb8ee40bf49d27bd0d1661999093a8e5a2778a",
+   "split": "test",
+   "task_id": "MBPP/453"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "text_match_wordz",
+   "shown_sha256": "59300f4ed0502c681021b39577755efb457ff5dea9b224c6ecd56ee8de19cc2d",
+   "split": "test",
+   "task_id": "MBPP/454"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "check_monthnumb_number",
+   "shown_sha256": "972f59e1f0d7a0d4c204fe0c5684117e43c0e5d99957bd5d0f24271ea21d1341",
+   "split": "test",
+   "task_id": "MBPP/455"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "reverse_string_list",
+   "shown_sha256": "9705acd6d818cdeb60820b86601e1109f7280b2412d3295be0217d101604334a",
+   "split": "test",
+   "task_id": "MBPP/456"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "Find_Min",
+   "shown_sha256": "06abf271470cb05b22b95ede8a3086f7d485aa1a17337d1b6d3e33bf1b4ed36e",
+   "split": "test",
+   "task_id": "MBPP/457"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "rectangle_area",
+   "shown_sha256": "2dafc9abf09d6e8d7a0b04ac97cf634a15d633b28cd39d71d4c28dc6648685df",
+   "split": "test",
+   "task_id": "MBPP/458"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "remove_uppercase",
+   "shown_sha256": "0b92f850babb63d811d5deda3ec4e45f2908c641d612e0d770c9ce12b6615905",
+   "split": "test",
+   "task_id": "MBPP/459"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "Extract",
+   "shown_sha256": "d204b6e980ed41f0ada515412a8bcc23b47ceb094162dc9801dfac03988d4d87",
+   "split": "test",
+   "task_id": "MBPP/460"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "upper_ctr",
+   "shown_sha256": "55e8b63f2b72532bc9df7246dd27b46671a101cef771909d424605f1df19d261",
+   "split": "test",
+   "task_id": "MBPP/461"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "combinations_list",
+   "shown_sha256": "a4a7162e98da291cd603abf53ea6923583f1e395b6fbe6607755a535c76be2b0",
+   "split": "test",
+   "task_id": "MBPP/462"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "max_subarray_product",
+   "shown_sha256": "201b1bd58265818334cc2c92ff25aa2d39e11c73f983fb402d442432ce5dff9e",
+   "split": "test",
+   "task_id": "MBPP/463"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "check_value",
+   "shown_sha256": "69aad85b8f8f138bd3b68797b94fa361f4c683b3ae78a0bda17ad0e815d18c94",
+   "split": "test",
+   "task_id": "MBPP/464"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "drop_empty",
+   "shown_sha256": "dbed22f70e6e8adbc8c7b4f165e51d7e3aab28adef6f51411649df59b1c1269a",
+   "split": "test",
+   "task_id": "MBPP/465"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "max_product",
+   "shown_sha256": "ed17c6256f22b8f9d68b511cd054b9bab1283e36dd1abe12605aefbecd21a703",
+   "split": "test",
+   "task_id": "MBPP/468"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "add_pairwise",
+   "shown_sha256": "899c2d019b01174e23a01ee57fc40bc008d1a4f631fefcae49bfc344270397eb",
+   "split": "test",
+   "task_id": "MBPP/470"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_remainder",
+   "shown_sha256": "f67f95707241d063727df4a35e35286cfe7725b67fe727d7b4c393ea912d6340",
+   "split": "test",
+   "task_id": "MBPP/471"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "check_Consecutive",
+   "shown_sha256": "1d577aa2aadf0e4e06a8d05cac027bfc18b4ebb11f9df6a015781e19777237eb",
+   "split": "test",
+   "task_id": "MBPP/472"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "tuple_intersection",
+   "shown_sha256": "774c40e798bc69f40d8d3bf188db545f2ac994b7eb4e6e1e2b35acdd2e050557",
+   "split": "test",
+   "task_id": "MBPP/473"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "replace_char",
+   "shown_sha256": "b05d72648e7d62282761dfdcd54447fb750cbd48df98acd342d24c991819fe7d",
+   "split": "test",
+   "task_id": "MBPP/474"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "sort_counter",
+   "shown_sha256": "76526c7b4571d92d5cf72bce5d0779dbe4f92d0a91cce28dfbe3c74adea4cdb6",
+   "split": "test",
+   "task_id": "MBPP/475"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "big_sum",
+   "shown_sha256": "f9e71b8fbe2b875a47e7e377cc4a58a32c42f7f57e10a83e37d8a22c1fd5a966",
+   "split": "test",
+   "task_id": "MBPP/476"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "is_lower",
+   "shown_sha256": "e31ff1742f019ed01044b0868d3ec96b8f90157d6a8e439117e539c0ebf7b0f1",
+   "split": "test",
+   "task_id": "MBPP/477"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "remove_lowercase",
+   "shown_sha256": "642f3ee60e510736a3665ffef2355dc953290d7c2ba60e81ad5037d34a880704",
+   "split": "test",
+   "task_id": "MBPP/478"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "first_Digit",
+   "shown_sha256": "f3a14ecf031febabcb845d91488b552777505b359cd78976a3add760f89ac722",
+   "split": "test",
+   "task_id": "MBPP/479"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "Split",
+   "shown_sha256": "0ddd8e8dca7676ad76012b948973b19a3a10df82d5c1734059b3d810bc74ab87",
+   "split": "validation",
+   "task_id": "MBPP/554"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "difference",
+   "shown_sha256": "bd02e09a02165d3c97f790fc0c58fe66c29b2d600197cf0a69a30c8bc492ed06",
+   "split": "validation",
+   "task_id": "MBPP/555"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_Odd_Pair",
+   "shown_sha256": "b244d060b520072411dd18503b23f62b44086deeb3a2073191133c87cff8fafc",
+   "split": "validation",
+   "task_id": "MBPP/556"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "toggle_string",
+   "shown_sha256": "e6eeabd2976bc493d185358cec30d054ebef05b6ed5b74b314a2e4f765920f62",
+   "split": "validation",
+   "task_id": "MBPP/557"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "digit_distance_nums",
+   "shown_sha256": "d6621a293a225f12c47e65af1da526809d62755bc39433ee9735bfd3c73bb6de",
+   "split": "validation",
+   "task_id": "MBPP/558"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "max_sub_array_sum",
+   "shown_sha256": "981d031c442720d6d2c5e5e5a68c5f47b40eb498c557f89eb122cdab99b57e62",
+   "split": "validation",
+   "task_id": "MBPP/559"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "union_elements",
+   "shown_sha256": "a3e12dcdf13e14e84f7e0b3c7166f8a6601915c8ba6ecd17ba2e74bb60ae4552",
+   "split": "validation",
+   "task_id": "MBPP/560"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "Find_Max_Length",
+   "shown_sha256": "e72d5082224caacb6b9cbe07397375bd37cf484a6fbaf204550b072d21fa5b1b",
+   "split": "validation",
+   "task_id": "MBPP/562"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "extract_values",
+   "shown_sha256": "1cd34969592055766b2b2d766544347150787e95c0b568172a3085a6e5eff4a0",
+   "split": "validation",
+   "task_id": "MBPP/563"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "count_Pairs",
+   "shown_sha256": "869c434b7cd5ba2ffa741743338488eed4f4cf8cbcaa8698653b629f9a070fc1",
+   "split": "validation",
+   "task_id": "MBPP/564"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "split",
+   "shown_sha256": "6cd507b621958ac38bbaab7df6c89019393e2db831490b45e6e9e02ce1073c55",
+   "split": "validation",
+   "task_id": "MBPP/565"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "sum_digits",
+   "shown_sha256": "e36ec5829dfb4ac74917d6d6a3f2ccbd0f6e5cf80127d1c9d93dc377d3696201",
+   "split": "validation",
+   "task_id": "MBPP/566"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "issort_list",
+   "shown_sha256": "cabcd9cb51c0a2e73ec76eb8bfc5623a18fe979646af3519f4ae0c3308bb6eb7",
+   "split": "validation",
+   "task_id": "MBPP/567"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "empty_list",
+   "shown_sha256": "8f6357a4d163a33089dc6eea2afdc7080a045707baa9b5840a608a60fd5bdd7d",
+   "split": "validation",
+   "task_id": "MBPP/568"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "sort_sublists",
+   "shown_sha256": "56dd5bc437605539a77ee8bacecbaf4e89d6c253c2fc4209d764990954f29ac2",
+   "split": "validation",
+   "task_id": "MBPP/569"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "two_unique_nums",
+   "shown_sha256": "3495078aef2dd663de5464024bcfb3d7f634f13d4eb5b1e039277b95a3dd435d",
+   "split": "validation",
+   "task_id": "MBPP/572"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "unique_product",
+   "shown_sha256": "5e90030eaf14433d9bf3ecf63fb17acc2c6ae19771e8f5c3ff291681c56389a3",
+   "split": "validation",
+   "task_id": "MBPP/573"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "surfacearea_cylinder",
+   "shown_sha256": "e85a62bb14cafb3d9abf572df323ae6e583ebb988b506fed5f91c07608737cbe",
+   "split": "validation",
+   "task_id": "MBPP/574"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "is_Sub_Array",
+   "shown_sha256": "f25f93994507669a929cd1cd479993dc12cb00f93e7f8cdfb9ea8fc86db0b927",
+   "split": "validation",
+   "task_id": "MBPP/576"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "last_Digit_Factorial",
+   "shown_sha256": "e3d606dfb8fe2db867a1356535684d2eb867f87f27ae59a95a6b1407e399f46e",
+   "split": "validation",
+   "task_id": "MBPP/577"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "interleave_lists",
+   "shown_sha256": "4cb5c0bd706a829706f593cd5d961516b56e40cb59e638a37808489635f77c3a",
+   "split": "validation",
+   "task_id": "MBPP/578"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_dissimilar",
+   "shown_sha256": "4267773e7b8f9df5e26c6d9ac4f20317e5ac541410f20910b8f1f58b1e0b03d2",
+   "split": "validation",
+   "task_id": "MBPP/579"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "extract_even",
+   "shown_sha256": "9dc40b32efb65dc37a2bb939ec8359dec9086127477dd031afd9ac8d6f500aa7",
+   "split": "validation",
+   "task_id": "MBPP/580"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "surface_Area",
+   "shown_sha256": "787c7208e57d91a498c516941ce197155bfd9471cceb9992a15e52cfc72fd03e",
+   "split": "validation",
+   "task_id": "MBPP/581"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "my_dict",
+   "shown_sha256": "66c6d43616873b2de7a5c2c17cb05a99ef953ba4afac7288e6a0ae7c338fa8d9",
+   "split": "validation",
+   "task_id": "MBPP/582"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "catalan_number",
+   "shown_sha256": "bfad2f13e42fb2af33e53b9b2ddfa9a2e00ce8a0a30862b249259190aa23b168",
+   "split": "validation",
+   "task_id": "MBPP/583"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_adverbs",
+   "shown_sha256": "8772f1ce4afb82aa2e342b1dfa5faee60555b2dea5550fd32a5ff4c5fe2117c0",
+   "split": "validation",
+   "task_id": "MBPP/584"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "expensive_items",
+   "shown_sha256": "7ef941deef94891aab0ac9f79285c32193ae386976b767eec8e8a650da6c82bc",
+   "split": "validation",
+   "task_id": "MBPP/585"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "split_Arr",
+   "shown_sha256": "f3279c00c389f28d4cb5d037bf6c59ecc58c94d11fbe4527718bf4d07344fa6b",
+   "split": "validation",
+   "task_id": "MBPP/586"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "list_tuple",
+   "shown_sha256": "f7dddde9a6f5a3542161125fe34718d19256dd832d70304c043d0447cbbad4da",
+   "split": "validation",
+   "task_id": "MBPP/587"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "big_diff",
+   "shown_sha256": "457e60162adda4bbbd1e12f17304a7247b66cd39615af08ace37030e91fa6147",
+   "split": "validation",
+   "task_id": "MBPP/588"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "perfect_squares",
+   "shown_sha256": "f0a0b622b71e18f16f662e22946366ed37b6d78d2417bd9fff8fcf601798dbed",
+   "split": "validation",
+   "task_id": "MBPP/589"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "polar_rect",
+   "shown_sha256": "24750220ef90faeb8ba7750d3069bae15e2bb7276da3a5df21ca125c50ec973b",
+   "split": "validation",
+   "task_id": "MBPP/590"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "swap_List",
+   "shown_sha256": "7b2f3e60303ad2d76e59e3dcc5fb9af7d137e9d8f06a0d75cadd2b0f2a87de51",
+   "split": "validation",
+   "task_id": "MBPP/591"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "sum_Of_product",
+   "shown_sha256": "874973d4116c1920cc490183ff168f791eba71bc5f5452ae92449a42ae59cad7",
+   "split": "validation",
+   "task_id": "MBPP/592"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "removezero_ip",
+   "shown_sha256": "31de02bacae6e8fd9bc0744f2979dd72b7f713262439319b1a637977d8306a8a",
+   "split": "validation",
+   "task_id": "MBPP/593"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "diff_even_odd",
+   "shown_sha256": "946f6464e600053f61de736d0595f410b238cda266d58c24c8afa1556aa66092",
+   "split": "validation",
+   "task_id": "MBPP/594"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "min_Swaps",
+   "shown_sha256": "dca97a1f60168ccef82be106604c1b4f8b78b0c57c8406b8ae342a3f70283eb5",
+   "split": "validation",
+   "task_id": "MBPP/595"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "tuple_size",
+   "shown_sha256": "c344d850378b9a941c23e636b3b2b338a04cb9c4ad72e102f286097cfd855dd3",
+   "split": "validation",
+   "task_id": "MBPP/596"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_kth",
+   "shown_sha256": "1f9cf2a2a90e736d5b6f3083b5deed003735a588da1aee2a6eca25ef8855380b",
+   "split": "validation",
+   "task_id": "MBPP/597"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "armstrong_number",
+   "shown_sha256": "d9d02e851346bfb0af503ece8013ac976656c6a7fc9aea5db954fcfb1f96c992",
+   "split": "validation",
+   "task_id": "MBPP/598"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "sum_average",
+   "shown_sha256": "dc460ea035568ed49c23efbfbced6b3792633fdc8016eb30ba4506183fcde3b7",
+   "split": "validation",
+   "task_id": "MBPP/599"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "is_Even",
+   "shown_sha256": "d34d5caf492edf75ee6d64cef3e582914ff15630e6ab680e7bd3aa7f6574c738",
+   "split": "validation",
+   "task_id": "MBPP/600"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "first_repeated_char",
+   "shown_sha256": "ffa04418e96711d2a5d4d195f222bf583395c9828952668a283965f6ef91c661",
+   "split": "train",
+   "task_id": "MBPP/602"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "get_ludic",
+   "shown_sha256": "76d1c38aecbf8ab9f3dc1f9904a3ef9ddc35243f7015d3d60da9be87d7be063b",
+   "split": "train",
+   "task_id": "MBPP/603"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "reverse_words",
+   "shown_sha256": "78687fd71a81c220a230a1d122d44a7c3206915ee3dd3d7621e80c5f757f19c0",
+   "split": "train",
+   "task_id": "MBPP/604"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "prime_num",
+   "shown_sha256": "06d8eb47633ea528487eaad7b7d17e83b5c0ac541e8bbb536c2138a5a90952f4",
+   "split": "train",
+   "task_id": "MBPP/605"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "radian_degree",
+   "shown_sha256": "1bb98a9b3017bf1fc41c7e6e84c2405cdb127cd6288b55e60a21edefacb1c8e8",
+   "split": "train",
+   "task_id": "MBPP/606"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_literals",
+   "shown_sha256": "0591cd4d2e0dcd7df6ce8d57d2e67c0fa873c28bacfb6e9b94e456e77fedff48",
+   "split": "train",
+   "task_id": "MBPP/607"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "bell_Number",
+   "shown_sha256": "fcdc567b812ff657ab234be83e5c8dfef8b4c6e246345f500cc1cd4f13bc01a9",
+   "split": "train",
+   "task_id": "MBPP/608"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "remove_kth_element",
+   "shown_sha256": "813b2f7cf904f3abbcf42a422fce5dd72edd3760035a6feb0c2efbceb5a0cb8d",
+   "split": "train",
+   "task_id": "MBPP/610"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "max_of_nth",
+   "shown_sha256": "c83f597a5ac8ab9e21e3c0506fe9fce2e636d64f42b4234231febc56de86d1b9",
+   "split": "train",
+   "task_id": "MBPP/611"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "merge",
+   "shown_sha256": "c6a5f582359f4b70184444da29e166bb5847e25598b4e471ffe5518ba69be40f",
+   "split": "train",
+   "task_id": "MBPP/612"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "cummulative_sum",
+   "shown_sha256": "73977ab72c1e71e78dfe870ef241ddbcd5f70df58de4a81fda9ebffdf1c7232e",
+   "split": "train",
+   "task_id": "MBPP/614"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "average_tuple",
+   "shown_sha256": "b657788cd645e2f0dd8fe8957f9cf7840805bacb511bcb3d4399f8376ef371d9",
+   "split": "train",
+   "task_id": "MBPP/615"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "tuple_modulo",
+   "shown_sha256": "377a8a9e9f780d868f8890343dbe2ac68d5f87dd6f31cb5d84ec02ba3ed8bca7",
+   "split": "train",
+   "task_id": "MBPP/616"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "min_Jumps",
+   "shown_sha256": "cc876730458820b9e94bebbf8aae05ae817d75dc8ced566974cf258e57a389f7",
+   "split": "train",
+   "task_id": "MBPP/617"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "div_list",
+   "shown_sha256": "40202c2bb4d620aa0dea1753f3db9dd242ab05b003639ac8368d9867eafccabf",
+   "split": "train",
+   "task_id": "MBPP/618"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "move_num",
+   "shown_sha256": "ed7afd189bfe3de194ee4ad2132449b66a39c6c89a4d7c301d131d11b101164e",
+   "split": "train",
+   "task_id": "MBPP/619"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "largest_subset",
+   "shown_sha256": "ce97b67d985fdfe920853c459f61bb895c7723812d06a2fd934c0a359989d7e2",
+   "split": "train",
+   "task_id": "MBPP/620"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "get_median",
+   "shown_sha256": "e2e12b3e6308afd3e0d6396a6cf40ad784ee1be11cc8f49c9325f453c5963b7e",
+   "split": "train",
+   "task_id": "MBPP/622"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "nth_nums",
+   "shown_sha256": "2ecb464df14ca15d552a8136e0458d2eeb903eb0105425ab27316d27899ed8e3",
+   "split": "train",
+   "task_id": "MBPP/623"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "is_upper",
+   "shown_sha256": "912f6b5a2b81b574428c408fd507aadd7709521ef62ed4fe548f8ac154a154f8",
+   "split": "train",
+   "task_id": "MBPP/624"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "swap_List",
+   "shown_sha256": "9b685f614d9981d484b7edd6566e59035692125abbefdaa0733d4924ea67b980",
+   "split": "train",
+   "task_id": "MBPP/625"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "triangle_area",
+   "shown_sha256": "4998dbb116ec5d30a99bcf61524f03f7abbb942d6cdda1d4f074b53871b5b440",
+   "split": "train",
+   "task_id": "MBPP/626"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_First_Missing",
+   "shown_sha256": "ba021b0d7153543f8e001629d4b6f1ff92048a9dfd9c41c3a6a184ebfc588c24",
+   "split": "train",
+   "task_id": "MBPP/627"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "replace_spaces",
+   "shown_sha256": "d2bd8a4d4a0db861b5f82790b2f3a879bbd5798eab49686b9c9f765ed0c32a4f",
+   "split": "train",
+   "task_id": "MBPP/628"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "Split",
+   "shown_sha256": "ad52aa330bab82e9647edabde14aeb0279e046710045c6af9da5578d1a5838b5",
+   "split": "train",
+   "task_id": "MBPP/629"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "get_coordinates",
+   "shown_sha256": "786db5d2e1d5606855a9d326b483c05fcfb42ba213a9d01c52a9969e5c7e8589",
+   "split": "train",
+   "task_id": "MBPP/630"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "replace_spaces",
+   "shown_sha256": "8dbba0dddb5189e112be475e8ee02d244d8cc6f514144f29dbbfde7ab03cfe5e",
+   "split": "train",
+   "task_id": "MBPP/631"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "move_zero",
+   "shown_sha256": "1523db52ccaa25920f7d2ec23c25ade0c3a4c4b3edf2747ed0da8484a833889a",
+   "split": "train",
+   "task_id": "MBPP/632"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "pair_xor_Sum",
+   "shown_sha256": "a14ba4bc161f3c7d05da54c5a1bfbdbd2ffa1b77b8e9a0371c1dbc91d67e1659",
+   "split": "train",
+   "task_id": "MBPP/633"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "heap_sort",
+   "shown_sha256": "beb30d1a0221ee802a53a8a537077f2d2f725bd15c7a6f3422134bf5cd44b2fa",
+   "split": "train",
+   "task_id": "MBPP/635"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "noprofit_noloss",
+   "shown_sha256": "b5b4ecbfb5552a820cd891b89e544f62f1479dc9bf6af2127b1cfe142e5d909f",
+   "split": "train",
+   "task_id": "MBPP/637"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "wind_chill",
+   "shown_sha256": "20a55ea87feca57630e9c0619f40a828ed2882ea11bbe0c6bfcbb1a0b9eef53f",
+   "split": "train",
+   "task_id": "MBPP/638"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "sample_nam",
+   "shown_sha256": "effbe52e428461891f9f81f7ad3d73dc010fbe3408fcf0723a929a7f3b2050fd",
+   "split": "train",
+   "task_id": "MBPP/639"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "remove_parenthesis",
+   "shown_sha256": "f06f96148737eef6d7f733f925ed20107115c6711effc381c9297746c644c988",
+   "split": "train",
+   "task_id": "MBPP/640"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "is_nonagonal",
+   "shown_sha256": "424a6958a0132e20f7bc17ab97909137bf48e788176aa5fcd642c03f68378fd1",
+   "split": "train",
+   "task_id": "MBPP/641"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "text_match_wordz_middle",
+   "shown_sha256": "f758acde82d016e80c0d6a2d1ca55cbfa40b1824aaf274879b166c049eef713a",
+   "split": "train",
+   "task_id": "MBPP/643"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "reverse_Array_Upto_K",
+   "shown_sha256": "33f0461530d13e7ef72afa895e9ad09461a70cb9d9f0b6b298c7a4d90414051d",
+   "split": "train",
+   "task_id": "MBPP/644"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "add_dict_to_tuple",
+   "shown_sha256": "bade34a6ff7469330d5649babdc1444246a11afe6eb58b9899b6199343d6a5cf",
+   "split": "train",
+   "task_id": "MBPP/720"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "maxAverageOfPath",
+   "shown_sha256": "6df2e7c26c2c79acd3e44746ab7227f67e437075e022b405ccc6fb7958bc19da",
+   "split": "train",
+   "task_id": "MBPP/721"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "filter_data",
+   "shown_sha256": "1a6f3f002658d287187d59744d49ba548c2beca2fa1c314122546f83dc938954",
+   "split": "train",
+   "task_id": "MBPP/722"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "count_same_pair",
+   "shown_sha256": "b227494e7004e35e44ee3d150f8e5eb09b652388bdf61b01814d428fd72976c5",
+   "split": "train",
+   "task_id": "MBPP/723"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "power_base_sum",
+   "shown_sha256": "7874e5f02e4b93026a5d2d554df72bcf80b586e86db6b0d35ae26641709b2000",
+   "split": "train",
+   "task_id": "MBPP/724"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "extract_quotation",
+   "shown_sha256": "7731cb390bc3468caa0e1bfe5e4882d164457c3cfac85a100204653b5f6d46c5",
+   "split": "train",
+   "task_id": "MBPP/725"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "multiply_elements",
+   "shown_sha256": "04669deef91b4ff8c8b85fd92176b09430d1d6a7d370f8345a52b283d9a53752",
+   "split": "train",
+   "task_id": "MBPP/726"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "sum_list",
+   "shown_sha256": "b196174f68d091e9ca634a474da0cf3b8e396ca9b6377f1580fda35ce5a2f377",
+   "split": "train",
+   "task_id": "MBPP/728"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "consecutive_duplicates",
+   "shown_sha256": "c8e57335a3c9fd5c79844553127ef16b588b57bf3714c736169cf7bc9ee77670",
+   "split": "train",
+   "task_id": "MBPP/730"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "lateralsurface_cone",
+   "shown_sha256": "044f6783c18463c4c4507ef3fb67765cfb242fb7317165853f0843795d5ef31c",
+   "split": "train",
+   "task_id": "MBPP/731"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "replace_specialchar",
+   "shown_sha256": "953281449e161f0e3789aa9cf629bae9b492ce736e0969447016c293e908ba6c",
+   "split": "train",
+   "task_id": "MBPP/732"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_first_occurrence",
+   "shown_sha256": "9d88b9f61ee76e395d8e3749947639dfbb858bc8fda0ec43e1e614c63149178a",
+   "split": "train",
+   "task_id": "MBPP/733"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "sum_Of_Subarray_Prod",
+   "shown_sha256": "0937c37e4a4dc7d79ecc8512d7416f43504b9be6584a1cac84f16b2457fe6b4a",
+   "split": "train",
+   "task_id": "MBPP/734"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "toggle_middle_bits",
+   "shown_sha256": "2a960bb9b1ff84f257eba23ef5dde7c5268e44158c7f60b510e0d715cc5cacd3",
+   "split": "train",
+   "task_id": "MBPP/735"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "left_insertion",
+   "shown_sha256": "a0ee4d2509916c67c4532e68e5e32ff89255abec0aa961422bd70e7a08c05bbd",
+   "split": "train",
+   "task_id": "MBPP/736"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "check_str",
+   "shown_sha256": "e0015970826654d06891e454438ebb738248d9b007345992d727b1e0c40fa033",
+   "split": "train",
+   "task_id": "MBPP/737"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "geometric_sum",
+   "shown_sha256": "0bc9a0eb0f299539c7a108080814fcf172718d3394395d7e314d586675b8d30a",
+   "split": "train",
+   "task_id": "MBPP/738"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_Index",
+   "shown_sha256": "ff72fea45d604d3a375287cf4e83ecf1297bf6e58845c69e721d355103b89218",
+   "split": "train",
+   "task_id": "MBPP/739"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "tuple_to_dict",
+   "shown_sha256": "4b62edf8f9267346113c22968d8db64b18be10f12c275c69e46b6ae5522d18d0",
+   "split": "train",
+   "task_id": "MBPP/740"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "all_Characters_Same",
+   "shown_sha256": "94c314aee7b4a22b8576bbb9fcbe13510b5bf6c3fff30df1c1bff460dfdab2a8",
+   "split": "train",
+   "task_id": "MBPP/741"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "area_tetrahedron",
+   "shown_sha256": "c8024f16c01baea5ff21be886e1c30b7c69c75908aa81a276d9dde8c2da5b7a9",
+   "split": "train",
+   "task_id": "MBPP/742"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "rotate_right",
+   "shown_sha256": "b907487ff6f3f506f83262a18b7b5e4b580badcfaeed4af63cc301e412edd6e5",
+   "split": "train",
+   "task_id": "MBPP/743"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "check_none",
+   "shown_sha256": "7f3cd47ddb41c04f32456cf24245dc8402354de3be39edd4eaff1df97e9770aa",
+   "split": "train",
+   "task_id": "MBPP/744"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "divisible_by_digits",
+   "shown_sha256": "5d026bf2a738484de6e01bd91a6346215e5460a40b0529646b6efe0950998288",
+   "split": "train",
+   "task_id": "MBPP/745"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "sector_area",
+   "shown_sha256": "37a5111155f73ca45274901f0c67265124b1a9f1fe57d290746b0554f85b3e78",
+   "split": "train",
+   "task_id": "MBPP/746"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "lcs_of_three",
+   "shown_sha256": "04881ce8e0c72d2e4164ce5e7018c0de8d3c7c839ba5094d89b1cb12e599dc2a",
+   "split": "train",
+   "task_id": "MBPP/747"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "capital_words_spaces",
+   "shown_sha256": "269c785546adc8fc96453cc82ef1c7e9b6a57eecf2d2f3d7e71e01a63e04c0f0",
+   "split": "train",
+   "task_id": "MBPP/748"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "sort_numeric_strings",
+   "shown_sha256": "ca346798fe341d3857077d47f6dc2e4fd234c406bcd1ce0aee80835a073ae194",
+   "split": "train",
+   "task_id": "MBPP/749"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "add_tuple",
+   "shown_sha256": "cdbbad7cf070ef4dae47a5888f0e415799f1bd97c8f7912af695122975eb911b",
+   "split": "train",
+   "task_id": "MBPP/750"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "check_min_heap",
+   "shown_sha256": "06f44eef62c91bd43f6d7e94ae407506dd991d9310880fb09c410bd25bbe546f",
+   "split": "train",
+   "task_id": "MBPP/751"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "jacobsthal_num",
+   "shown_sha256": "4418504a84a5cdde7649314404a7ec2cf6f46d248ba5c69fb543ee756a6da13a",
+   "split": "train",
+   "task_id": "MBPP/752"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "min_k",
+   "shown_sha256": "8af8cfd4c4810cc453e19050eaddfe56f4c8ac5857acd0c2455686724ffe5f53",
+   "split": "train",
+   "task_id": "MBPP/753"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "extract_index_list",
+   "shown_sha256": "0574f4affe3cee53020339ecc0bd809fa8c3be414ea670382f5422a6bf9f5920",
+   "split": "train",
+   "task_id": "MBPP/754"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "second_smallest",
+   "shown_sha256": "4838572c7c854b4913d42fdc1dd689f98479d416cd4db6c7f273a067a43b3173",
+   "split": "train",
+   "task_id": "MBPP/755"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "text_match_zero_one",
+   "shown_sha256": "5892baab84d744e6c6cfe6e9e956c3497f56a4aae25846cff204b8195e501bd1",
+   "split": "train",
+   "task_id": "MBPP/756"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "count_reverse_pairs",
+   "shown_sha256": "6a28216e9a040b4a77761fc4bbaaaab228a999224671a1e1fc215bca759869cc",
+   "split": "train",
+   "task_id": "MBPP/757"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "unique_sublists",
+   "shown_sha256": "d682d76674f3bcd505dcca27e39a7db60218bd9396257dfe4f8422894d183e68",
+   "split": "train",
+   "task_id": "MBPP/758"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "is_decimal",
+   "shown_sha256": "0305065243bd3621ba9a0f28d177699af63986b9ea7049d5a06f4cd72cbe3a81",
+   "split": "train",
+   "task_id": "MBPP/759"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "unique_Element",
+   "shown_sha256": "70d11088594645e0f3bfdfc671d4b40c1be617da2e77b5d246350b2d9b1d37e3",
+   "split": "train",
+   "task_id": "MBPP/760"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "check_monthnumber_number",
+   "shown_sha256": "36b96eb58142864c261c2f9b0674b7fd7a60636ab439f443fd7be8665c0311ef",
+   "split": "train",
+   "task_id": "MBPP/762"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_min_diff",
+   "shown_sha256": "bce37c6d62eb59d09f72fb6943057d727b42478b76f57ace3744f8d3efc24c11",
+   "split": "train",
+   "task_id": "MBPP/763"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "number_ctr",
+   "shown_sha256": "f947d6c2861e6e3b47317b3bb73286131c27f175b0f3cf754ec6925fb5da5459",
+   "split": "train",
+   "task_id": "MBPP/764"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "is_polite",
+   "shown_sha256": "85e0e773713b2454088ff54b1100886a236b2ba3e6d9dc0fce1257be405501ee",
+   "split": "train",
+   "task_id": "MBPP/765"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "pair_wise",
+   "shown_sha256": "e15becd14494ed8656b3277d6127724325175fd833878992bd21e3ad897b1734",
+   "split": "train",
+   "task_id": "MBPP/766"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "get_pairs_count",
+   "shown_sha256": "a5e9a818987c5489c070674b6f4f16e2ef2e633a870052af5c46d0ac44c4bd70",
+   "split": "train",
+   "task_id": "MBPP/767"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "Diff",
+   "shown_sha256": "06aca4f5911099da2714604398b35774db2c408d89b5e7b6c4e9399dde8ebf3b",
+   "split": "train",
+   "task_id": "MBPP/769"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "odd_num_sum",
+   "shown_sha256": "4c15a055ba47cb88c825f42ab212f231872ca71714d25149f6de98cd0852f588",
+   "split": "train",
+   "task_id": "MBPP/770"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "check_expression",
+   "shown_sha256": "f5f318a962cabafa5c04a05b11e6f8e53a20520b2d97a95217a22ff4ed1d112d",
+   "split": "train",
+   "task_id": "MBPP/771"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "remove_length",
+   "shown_sha256": "199824b86cf56bb870e85496e66a5868981683606389e9ebbb8b45482a5b70bf",
+   "split": "train",
+   "task_id": "MBPP/772"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "occurance_substring",
+   "shown_sha256": "bb993c56bbd3289c86a7ea8d9efe9eaed8a004c0dc7d570ead64770adbe7167f",
+   "split": "train",
+   "task_id": "MBPP/773"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "odd_position",
+   "shown_sha256": "6bb6b8c71783999121aac27c1ac642773711ef8c74a6497ab686e616cf4b045c",
+   "split": "train",
+   "task_id": "MBPP/775"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "count_vowels",
+   "shown_sha256": "56ec4d474f935dabe359fca5083f36d0f831b080baae1b393c94844160614363",
+   "split": "train",
+   "task_id": "MBPP/776"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_sum",
+   "shown_sha256": "edded0a9d8c95e645298ea2ca58c864ce1d6cfc993ebd931a3a95cd2ce709b74",
+   "split": "train",
+   "task_id": "MBPP/777"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "pack_consecutive_duplicates",
+   "shown_sha256": "4df60caf8347da8f949173a999fbfe9147cd175eb9b125b3727739ae1ffc5445",
+   "split": "train",
+   "task_id": "MBPP/778"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "unique_sublists",
+   "shown_sha256": "8d9bb07f7701dd5a7165379c3ca4a114afcb8f7b56aadf2e250067fbc4742324",
+   "split": "train",
+   "task_id": "MBPP/779"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "find_combinations",
+   "shown_sha256": "30185725b3d13d1c0f216767fd7d758fc4d8c6726b0b33100ab32db056463332",
+   "split": "train",
+   "task_id": "MBPP/780"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "count_divisors",
+   "shown_sha256": "02f125eb7271aa4c8e58b66733bfe0d7232932cde37c23b41617c053f40c11c3",
+   "split": "train",
+   "task_id": "MBPP/781"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "odd_length_sum",
+   "shown_sha256": "100f9496b8e833a1ec02c1754a273305a04847a739309098821b49279b1839d8",
+   "split": "train",
+   "task_id": "MBPP/782"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "rgb_to_hsv",
+   "shown_sha256": "495879ec298a5163d5d00010b25c63baa437f43c9fc96fec77f2a3a15ada13a8",
+   "split": "train",
+   "task_id": "MBPP/783"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "mul_even_odd",
+   "shown_sha256": "e9f470d910ae5d744afb960634f5bdcca77d2d08a9b463c925e31e6e61c9f5b0",
+   "split": "train",
+   "task_id": "MBPP/784"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "tuple_str_int",
+   "shown_sha256": "ca5e7c88bc31f05a78439d1d191e9f8681bd2b2e7949427595da55b2c6b20368",
+   "split": "train",
+   "task_id": "MBPP/785"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "right_insertion",
+   "shown_sha256": "a7e41368c600341b4a5814ae0ab88053affd058275575653916b470d6c33a469",
+   "split": "train",
+   "task_id": "MBPP/786"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "text_match_three",
+   "shown_sha256": "936f93448e11438ec0fd8c1117b7c0035525fd4cce79b248c4215df99fbeaf1d",
+   "split": "train",
+   "task_id": "MBPP/787"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "new_tuple",
+   "shown_sha256": "0f6705f681c09240136cfff74280fc834c294ae4855c073d01dd356c4c820f02",
+   "split": "train",
+   "task_id": "MBPP/788"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "even_position",
+   "shown_sha256": "d45c616e5f23476b330967ad369450ec38b802ad6a4a3de151c8253b3f0abed7",
+   "split": "train",
+   "task_id": "MBPP/790"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "remove_nested",
+   "shown_sha256": "f1c688b44c158832b6142e22b16c25d0ecf1ce29775ca20b3d22b4fe5a1ea935",
+   "split": "train",
+   "task_id": "MBPP/791"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "count_list",
+   "shown_sha256": "ecfb1558c4270c16e3a9508ce467b708871d2ad8e1afcc5c44c18376820d0398",
+   "split": "train",
+   "task_id": "MBPP/792"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "last",
+   "shown_sha256": "9fad2dd69fa692d0c6998f776edc5a7077a80e3feadc86f79b28a2236be0f22f",
+   "split": "train",
+   "task_id": "MBPP/793"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "text_starta_endb",
+   "shown_sha256": "b563b31abd6147b6dde05d82a0e4cdfb950b631fe9cf11d583b437d08c8abaec",
+   "split": "train",
+   "task_id": "MBPP/794"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "return_sum",
+   "shown_sha256": "2638a14475ef84a5860d61882d0f9031db983fabaaacedb9bbca4d24b10f86e9",
+   "split": "train",
+   "task_id": "MBPP/796"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "sum_in_range",
+   "shown_sha256": "d932e298e8858d3619de5856d75fff02e91babebfdf0a3bd6b1e886dbed0a91e",
+   "split": "train",
+   "task_id": "MBPP/797"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "_sum",
+   "shown_sha256": "238e261e2d41f229cb918d9e690744c0cae0b79e183f1b0917b7f7e6a602c444",
+   "split": "train",
+   "task_id": "MBPP/798"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "left_rotate",
+   "shown_sha256": "e31525299bac9134e4d7cffae218485abca6fad7c0cafaf272c8aa9065151d28",
+   "split": "train",
+   "task_id": "MBPP/799"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "remove_all_spaces",
+   "shown_sha256": "9f8645b327648d9ccfde4a692f50c61965d83e6f3c512bc7c7f60dac70cffa34",
+   "split": "train",
+   "task_id": "MBPP/800"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "test_three_equal",
+   "shown_sha256": "5da62641c96bf3207a46194810792c0170b10b8f18fe7fedd63af03313304f41",
+   "split": "train",
+   "task_id": "MBPP/801"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "count_rotation",
+   "shown_sha256": "d71b86046066cf8073d463b3de5109e073940f82192d431a4988e24ba0ef7d34",
+   "split": "train",
+   "task_id": "MBPP/802"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "is_perfect_square",
+   "shown_sha256": "b434315cc6184f2ba8d590c4466c3daa59b0e1cb779de3052d58a9ab0121b404",
+   "split": "train",
+   "task_id": "MBPP/803"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "is_product_even",
+   "shown_sha256": "09dac585732c21f21327f6bdfd02c7a3026bee230d497b30b79cfd0f3e60951e",
+   "split": "train",
+   "task_id": "MBPP/804"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "max_sum_list",
+   "shown_sha256": "b1b795b670792292664cbe640028de277eb60d2979855e15868545cffb6a2826",
+   "split": "train",
+   "task_id": "MBPP/805"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "max_run_uppercase",
+   "shown_sha256": "ef5d5f662eca9201f799562a7fb4b48b84378d365d5beec0ed777b14b304e567",
+   "split": "train",
+   "task_id": "MBPP/806"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "first_odd",
+   "shown_sha256": "54e2422c4e23d5dae13575d295348673814a18ce671c655606dcb9878d71e9e5",
+   "split": "train",
+   "task_id": "MBPP/807"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "check_K",
+   "shown_sha256": "70c65755e3d490d3b86ef9a563a2ae9468fb07a5e26901abd68f721636d69285",
+   "split": "train",
+   "task_id": "MBPP/808"
+  },
+  {
+   "benchmark": "mbpp",
+   "entry_point": "check_smaller",
+   "shown_sha256": "4616ed558d28efc7d76c76657780419cd126addd01c5f869e5118103ea9a68e0",
+   "split": "train",
+   "task_id": "MBPP/809"
+  }
+ ],
+ "tasks_file_sha256": "a71bec021a273cb6b476e3024666e179abb73146b5e20ae00470c81405d6f778"
+}

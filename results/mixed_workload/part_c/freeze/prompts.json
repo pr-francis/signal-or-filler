@@ -1,0 +1,105 @@
+{
+  "arms": {
+    "1": {
+      "k": 1,
+      "source": "docs"
+    },
+    "2": {
+      "k": 5,
+      "source": "docs"
+    },
+    "3": {
+      "k": 1,
+      "source": "stackoverflow"
+    },
+    "4": {
+      "k": 5,
+      "source": "stackoverflow"
+    },
+    "5": {
+      "k": 1,
+      "source": "github"
+    },
+    "6": {
+      "k": 5,
+      "source": "github"
+    }
+  },
+  "conditions_file_sha256": "578e5d93401b9002e35a8ccac0c220001fc5f2062c8993b859a23bf09811d3cc",
+  "decode_hash": "w-c-9390cebf613c46d2d2229767",
+  "inputs": {
+    "retrieval_d.jsonl": "0cd83f312d394286d449fdc2ffc469585019c3a6384297fa7162da7077781f7e",
+    "u_conditions_qwen-7b": "95793d548a457903c7f753a4357cb177ab465df744969fa60a680632077d7c7b",
+    "u_units_github.jsonl.gz": "4832257d7c4742bacda01cb4ae7c2c25161ec436008c6ed30eb91ab1af6d6dc4",
+    "u_units_stackoverflow.jsonl.gz": "f9edd68cdb4008ec570e613b90969073b49a8282842e144f463e0f3f0cd599ed",
+    "units_d.jsonl": "621669084f795bebbb4a3f0336fd9e938365badcb6d91989616059b38909b9d1"
+  },
+  "model": "qwen-7b",
+  "model_id": "qwen2.5-coder-7b-instruct-awq@hf-8e8ed243bbe6+vllm-0.15.1-colab-t4",
+  "params": {
+    "max_tokens": 512,
+    "stop": [],
+    "temperature": 0,
+    "top_p": 1
+  },
+  "prompt_tokens_by_arm": {
+    "1": {
+      "max": 694,
+      "mean": 436.7,
+      "median": 453,
+      "total": 80353
+    },
+    "2": {
+      "max": 2387,
+      "mean": 1419.5,
+      "median": 1462,
+      "total": 261181
+    },
+    "3": {
+      "max": 829,
+      "mean": 495.8,
+      "median": 488,
+      "total": 91231
+    },
+    "4": {
+      "max": 2168,
+      "mean": 1714.5,
+      "median": 1712,
+      "total": 315464
+    },
+    "5": {
+      "max": 776,
+      "mean": 497.1,
+      "median": 489,
+      "total": 91465
+    },
+    "6": {
+      "max": 2191,
+      "mean": 1720.7,
+      "median": 1735,
+      "total": 316606
+    }
+  },
+  "prompt_tokens_total": 1156300,
+  "prompts": {
+    "rows": 1104,
+    "sha256": "40c65377ae3eaab2ab005c01b4ff51a50cbbb7ab4d3abe9f0930652ea6c21c0d"
+  },
+  "require": {
+    "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+    "engine": "vllm==0.15.1",
+    "load": {
+      "dtype": "half",
+      "gpu_memory_utilization": 0.82,
+      "max_model_len": 8192,
+      "num_gpu_blocks_override": 5539,
+      "quantization": "awq",
+      "seed": 0
+    },
+    "model": "Qwen/Qwen2.5-Coder-7B-Instruct-AWQ",
+    "revision": "8e8ed243bbe6f9a5aff549a0924562fc719b2b8a",
+    "tokenizer": "Qwen/Qwen2.5-Coder-7B-Instruct-AWQ",
+    "tokenizer_revision": "8e8ed243bbe6f9a5aff549a0924562fc719b2b8a"
+  },
+  "wrapper": "u-context-v1: header and block of DS-1000 template v1 in front of E's user message"
+}

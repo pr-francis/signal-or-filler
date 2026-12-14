@@ -1,0 +1,102 @@
+{
+ "status": "candidate fields for G's single extension; G chooses by its own dated amendment before fitting",
+ "decision_time": "after the three sources' top-5 retrievals for the question, before the routing choice",
+ "fields_per_source": {
+  "libmatch_top1": "1 if the top document's library (experiments.snippet_library) equals the question's detected library (L1 rule), else 0",
+  "libmatch_share5": "share of the top 5 documents whose library equals the question's detected library",
+  "api_overlap_top1": "share of the question's API words (attribute names of dotted names and names of code-style calls) that also appear in the kept text of the top document; 0 when the question has none (see q_has_api_words)",
+  "log_score_top1": "log(1 + BM25 score of the top document); scaled inside each learner's training folds",
+  "retained_share_top1": "characters of the top document kept in the prompt (512 Qwen tokens) over its length",
+  "over_prefix_top1": "1 if the top document is longer than the 6,000 indexed characters",
+  "absent_share5": "among library-qualified names in the kept text of the top 5 whose state is known in the pinned image (present, absent from a module, absent from a class), the share absent from a module; 0 when none is known (see no_probed_names5)",
+  "no_probed_names5": "1 when the kept top-5 text has no library-qualified name with a known state",
+  "empty": "1 when the source returned nothing (no query term in its index)"
+ },
+ "sources": [
+  "docs",
+  "stackoverflow",
+  "github"
+ ],
+ "shared_fields": {
+  "q_has_api_words": "1 when the question has at least one API word"
+ },
+ "unavailable_values": {
+  "source index missing at deployment": "empty = 1 and every other field of that source 0 (a typed no-result state; the service must not route to that source)",
+  "no probed name": "absent_share5 = 0 with no_probed_names5 = 1 (unknown is not incompatible)"
+ },
+ "excluded": [
+  "any answer or draft",
+  "pass or fail of any action",
+  "hidden tests and references",
+  "annotations",
+  "post-generation diagnostics",
+  "document versions (the corpora have none)"
+ ],
+ "version_compatibility": "only narrow symbol facts: a name in the kept text that the installed module does not have. Not behaviour, not intent. A change note can name an old API on purpose.",
+ "known_limits": [
+  "absent_share5 counts names, so one quoted legacy example can dominate a short text",
+  "names absent from a class may be instance attributes and are not counted as absent",
+  "API words come from regular expressions over prose and code and include some plain words"
+ ],
+ "costs": {
+  "stored_retrieval_ms_mean_per_source": {
+   "docs": 1.164,
+   "stackoverflow": 6.424,
+   "github": 2.087
+  },
+  "all_three_retrievals_ms_mean": 9.675,
+  "feature_computation_ms_per_task_median": 51.497,
+  "feature_computation_ms_per_task_p95": 170.58,
+  "name_probe_in_image": {
+   "names": 3117,
+   "first_pass_s": 3.759287191001931,
+   "warm_pass_s": 0.03190213099878747,
+   "container_wall_s": 4.697652496004594
+  },
+  "note": "routing on these fields means running all three retrievals and the truncation for every request before choosing; a query-only router runs at most one"
+ },
+ "identities": {
+  "cells.csv.gz": "b6e5875024e141fe7d5e9d302ac0d887d60b0890e6a705840f0a79dc7d5e4245",
+  "probe_results.json": "6d3851929af02ac041c22a33efa4735bfcc6a24e5fb978504214b75777ee4a57",
+  "corpora_and_indexes": "inventory_summary.json identities",
+  "image": {
+   "id": "sha256:67237916399dfcc0dbcdd1285b0bf14cdcac1cdd1bcac97903e0966327983437",
+   "tag": "adaptcode/ds1000-env:v2"
+  },
+  "tokenizer": [
+   "Qwen/Qwen2.5-Coder-7B-Instruct",
+   "c03e6d358207e414f1eca0bb1891e29f1db0e242"
+  ]
+ },
+ "features_by_task_csv_sha256": "72aa57d555e4b0aad997dce8ea004fc9f9ba7f3c5df1555d3a1ca52bf19a275b",
+ "population_means": {
+  "q_has_api_words": 0.986,
+  "docs_empty": 0.0,
+  "docs_libmatch_top1": 0.632,
+  "docs_libmatch_share5": 0.5976,
+  "docs_api_overlap_top1": 0.2447,
+  "docs_log_score_top1": 4.3012,
+  "docs_retained_share_top1": 0.5438,
+  "docs_over_prefix_top1": 0.305,
+  "docs_absent_share5": 0.0194,
+  "docs_no_probed_names5": 0.002,
+  "stackoverflow_empty": 0.0,
+  "stackoverflow_libmatch_top1": 0.779,
+  "stackoverflow_libmatch_share5": 0.7782,
+  "stackoverflow_api_overlap_top1": 0.3697,
+  "stackoverflow_log_score_top1": 4.3672,
+  "stackoverflow_retained_share_top1": 0.4738,
+  "stackoverflow_over_prefix_top1": 0.215,
+  "stackoverflow_absent_share5": 0.0175,
+  "stackoverflow_no_probed_names5": 0.005,
+  "github_empty": 0.0,
+  "github_libmatch_top1": 0.581,
+  "github_libmatch_share5": 0.5834,
+  "github_api_overlap_top1": 0.1967,
+  "github_log_score_top1": 4.2363,
+  "github_retained_share_top1": 0.2402,
+  "github_over_prefix_top1": 0.763,
+  "github_absent_share5": 0.0484,
+  "github_no_probed_names5": 0.003
+ }
+}

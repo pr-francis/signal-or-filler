@@ -1,0 +1,49 @@
+{
+ "index_used": {
+  "matplotlib": 20,
+  "numpy": 32,
+  "other": 106,
+  "pandas": 10,
+  "pytorch": 1,
+  "scipy": 1,
+  "sklearn": 14
+ },
+ "libraries": {
+  "falcon": 21,
+  "gradio": 7,
+  "kymatio": 1,
+  "lightgbm": 9,
+  "matplotlib": 6,
+  "mitmproxy": 10,
+  "networkx": 9,
+  "nltk": 6,
+  "numpy": 19,
+  "pandas": 6,
+  "pillow": 6,
+  "plotly": 9,
+  "pytest": 9,
+  "scikit-learn": 12,
+  "seaborn": 8,
+  "spacy": 3,
+  "sympy": 33,
+  "tornado": 8,
+  "tqdm": 2
+ },
+ "sources": {
+  "github": {
+   "any_of_five_names_it": 143,
+   "top1_names_the_task_library": 125,
+   "units_per_task": {
+    "5": 184
+   }
+  },
+  "stackoverflow": {
+   "any_of_five_names_it": 148,
+   "top1_names_the_task_library": 129,
+   "units_per_task": {
+    "5": 184
+   }
+  }
+ },
+ "tasks": 184
+}

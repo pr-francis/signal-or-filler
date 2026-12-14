@@ -1,0 +1,1186 @@
+{
+  "b": 0.4,
+  "header_max": 200,
+  "k1": 0.9,
+  "max_chars": 1200,
+  "rows": [
+    {
+      "environment_key": "084612c23431c0a0278e21737000f51e7844fd520070968f48f9d4304f3924bd",
+      "identifier_vocab": 21362,
+      "library": "plotly",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 383.02,
+        "median": 204.0,
+        "min": 33.0,
+        "n": 21283,
+        "p90": 1156.0
+      },
+      "passages": 21283,
+      "passages_sha256": "1535ec81d65a264496e9b0dae5793d392423e4dcf4f974de28fc9e41cc1b16e5",
+      "units": 18482,
+      "version": "4.8.0",
+      "word_vocab": 4151
+    },
+    {
+      "environment_key": "0a79a8b92abe1a6e28dcb8a58dc78967ab512c6f1dce9257b219f6b3567fea2f",
+      "identifier_vocab": 4141,
+      "library": "networkx",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 692.17,
+        "median": 755.5,
+        "min": 41.0,
+        "n": 2214,
+        "p90": 1157.0
+      },
+      "passages": 2214,
+      "passages_sha256": "4d8db541a6022e8d35f6092b29e5443b2a76e60dcf149829907ca65357e65970",
+      "units": 1471,
+      "version": "2.6",
+      "word_vocab": 6432
+    },
+    {
+      "environment_key": "11a98e07db16f7ff058c05572be69374f1c16ea905481948ee138d2911b4873a",
+      "identifier_vocab": 293,
+      "library": "lightgbm",
+      "longest_passage": 1199,
+      "passage_chars": {
+        "max": 1199.0,
+        "mean": 532.48,
+        "median": 296.5,
+        "min": 54.0,
+        "n": 170,
+        "p90": 1157.7
+      },
+      "passages": 170,
+      "passages_sha256": "e9ce323c653af72063307551fd63f3b87353d0a4a508076a18f6377ef847db8a",
+      "units": 126,
+      "version": "3.0.0",
+      "word_vocab": 795
+    },
+    {
+      "environment_key": "1380377624ba0b94614c3c1b2db6162c677a0fb6d80a2f91b9b5ea4dec66234b",
+      "identifier_vocab": 1214,
+      "library": "gradio",
+      "longest_passage": 1197,
+      "passage_chars": {
+        "max": 1197.0,
+        "mean": 278.71,
+        "median": 179.0,
+        "min": 23.0,
+        "n": 696,
+        "p90": 674.5
+      },
+      "passages": 696,
+      "passages_sha256": "162f6d6a87b58e2d75de035075944ea2092a36583b673fcd87ff5d861b0634f4",
+      "units": 656,
+      "version": "3.17.0",
+      "word_vocab": 1713
+    },
+    {
+      "environment_key": "17d5eb55c0042919e54d650d6aee969971e0db50a1d9b061095ab46b4234de55",
+      "identifier_vocab": 21309,
+      "library": "sympy",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 423.19,
+        "median": 280.0,
+        "min": 15.0,
+        "n": 11999,
+        "p90": 1089.0
+      },
+      "passages": 11999,
+      "passages_sha256": "96be08a7a66bb8de9f1b01150efbe14cda1455b0632dd31f03ed05c624627eef",
+      "units": 10307,
+      "version": "1.12",
+      "word_vocab": 15839
+    },
+    {
+      "environment_key": "1eee693eabf3ce57d3850dfdec46745245c4841201ca1702a532c879ae2163d6",
+      "identifier_vocab": 22973,
+      "library": "sympy",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 428.11,
+        "median": 286.0,
+        "min": 15.0,
+        "n": 13102,
+        "p90": 1094.0
+      },
+      "passages": 13102,
+      "passages_sha256": "4d4a3e5e9e579702670a361a806acb8920d63a347390e9d66c88bef6f76782ed",
+      "units": 11201,
+      "version": "1.13.0",
+      "word_vocab": 16659
+    },
+    {
+      "environment_key": "2365494418aa7ec5d4c05b426cbe0269b847a8641f5a851cabf39082e7acdb48",
+      "identifier_vocab": 8705,
+      "library": "pandas",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 575.54,
+        "median": 493.0,
+        "min": 26.0,
+        "n": 5443,
+        "p90": 1154.0
+      },
+      "passages": 5443,
+      "passages_sha256": "71e9f5ab4e4d5cb68242dc51c975315c315803f57277400b4545d3661d6f6002",
+      "units": 3820,
+      "version": "2.0.0",
+      "word_vocab": 7137
+    },
+    {
+      "environment_key": "3145deb76269ece22567cf5c32189fa711c380714587e17303269e54abb3cbac",
+      "identifier_vocab": 7547,
+      "library": "matplotlib",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 435.45,
+        "median": 248.0,
+        "min": 22.0,
+        "n": 4665,
+        "p90": 1133.6000000000004
+      },
+      "passages": 4665,
+      "passages_sha256": "1905dd042d7d014deeeea6437568e6f96be936546becffb59f875b12b36e153d",
+      "units": 3813,
+      "version": "3.5.0",
+      "word_vocab": 6662
+    },
+    {
+      "environment_key": "378c1a98c80c5a03dd867d9623e3736e2ae75ae6a413f7a41c45df7652e8f172",
+      "identifier_vocab": 19321,
+      "library": "plotly",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 378.84,
+        "median": 200.0,
+        "min": 33.0,
+        "n": 19173,
+        "p90": 1155.0
+      },
+      "passages": 19173,
+      "passages_sha256": "f5b66217f21db086dd34a49c93dfda562423d8b0e07a569c58b8b3dd6882315f",
+      "units": 16750,
+      "version": "4.0.0",
+      "word_vocab": 3866
+    },
+    {
+      "environment_key": "37a0e19eebb6a919ea9a9dce4f4d401f29e6dc278c4d6cf0563439174033e142",
+      "identifier_vocab": 6353,
+      "library": "numpy",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 606.43,
+        "median": 602.5,
+        "min": 20.0,
+        "n": 3616,
+        "p90": 1156.0
+      },
+      "passages": 3616,
+      "passages_sha256": "cb07b8e28561f958f87f36dccc812ecbc6ebe953a72a4a8fa911a4b7068be6b5",
+      "units": 2400,
+      "version": "1.25.0",
+      "word_vocab": 7310
+    },
+    {
+      "environment_key": "3fd2426b38e501f91fa47460115504d82432dc153a450ab6fe137347dedb1a8b",
+      "identifier_vocab": 635,
+      "library": "gradio",
+      "longest_passage": 1158,
+      "passage_chars": {
+        "max": 1158.0,
+        "mean": 194.25,
+        "median": 136.0,
+        "min": 12.0,
+        "n": 409,
+        "p90": 422.4
+      },
+      "passages": 409,
+      "passages_sha256": "1044ac86af51d7cffd2f971d7752737b75c940d6b5dd8daa3c36ab0ef07b9d36",
+      "units": 404,
+      "version": "2.9.2",
+      "word_vocab": 847
+    },
+    {
+      "environment_key": "4288a7b1e16875f93342e4fb6999798ba8736608438c83c35ecadac500b76c83",
+      "identifier_vocab": 731,
+      "library": "seaborn",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 669.09,
+        "median": 734.0,
+        "min": 26.0,
+        "n": 370,
+        "p90": 1182.1
+      },
+      "passages": 370,
+      "passages_sha256": "cb22dc5c923e9691157e0b2dfebc969b27dd8be35c944e3155529ef29954291f",
+      "units": 230,
+      "version": "0.12.0",
+      "word_vocab": 1834
+    },
+    {
+      "environment_key": "42b0a3b44357cbd0eb2cfebb4f3f60227e9e3b548740631319fc5072c0d948d8",
+      "identifier_vocab": 882,
+      "library": "falcon",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 542.15,
+        "median": 529.0,
+        "min": 19.0,
+        "n": 480,
+        "p90": 1110.3000000000002
+      },
+      "passages": 480,
+      "passages_sha256": "db77ac3117662826391aad537891958d39a3192981ac2d29fd6ca38ecee7791f",
+      "units": 355,
+      "version": "2.0.0",
+      "word_vocab": 1998
+    },
+    {
+      "environment_key": "442c3a740431f527a3810ee9934afc00971739bb0eabf855f36996c8616fdc6b",
+      "identifier_vocab": 7236,
+      "library": "nltk",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 311.25,
+        "median": 178.0,
+        "min": 11.0,
+        "n": 3942,
+        "p90": 871.9000000000001
+      },
+      "passages": 3942,
+      "passages_sha256": "e08fbb3e3f5af72667750b0832ea0f192bb41ef77d3b1922f2d3050860ec02ff",
+      "units": 3626,
+      "version": "3.5",
+      "word_vocab": 8142
+    },
+    {
+      "environment_key": "45423dafa2449383cbf0bc88beef78fd99ac5bfae064a70e6f4a07a71215991d",
+      "identifier_vocab": 7315,
+      "library": "nltk",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 315.94,
+        "median": 182.0,
+        "min": 14.0,
+        "n": 3935,
+        "p90": 879.5999999999999
+      },
+      "passages": 3935,
+      "passages_sha256": "277072a300eab609a0fe9d5750c21d815a6a0960fa9e5738f7429c45083380c8",
+      "units": 3611,
+      "version": "3.6.3",
+      "word_vocab": 8218
+    },
+    {
+      "environment_key": "46498cb58e5bea66ed948ff5f571f7c6a7c0bb81a409cd21ccb995622fdb0ea9",
+      "identifier_vocab": 8641,
+      "library": "pandas",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 562.01,
+        "median": 452.0,
+        "min": 25.0,
+        "n": 5353,
+        "p90": 1157.0
+      },
+      "passages": 5353,
+      "passages_sha256": "5afe04ae276d7cc498b8f0a9e78e4943147d76bfcf57fea474c441b7a270a01e",
+      "units": 3835,
+      "version": "1.4.0",
+      "word_vocab": 7221
+    },
+    {
+      "environment_key": "46d5f577cbefef2b2cd6935b494b76d8910f317b8817597c03a21a48499ccaaa",
+      "identifier_vocab": 1106,
+      "library": "tornado",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 390.81,
+        "median": 276.0,
+        "min": 22.0,
+        "n": 447,
+        "p90": 1001.4000000000001
+      },
+      "passages": 447,
+      "passages_sha256": "4be7828551e85cea059af761948b9188de9afe56bc8ed7f982186b1d7468af41",
+      "units": 410,
+      "version": "5.0",
+      "word_vocab": 1635
+    },
+    {
+      "environment_key": "54bf1e89cb5778d861ec9da5fc509370b8b53d463ad7cae288f3d5d78b84449e",
+      "identifier_vocab": 293,
+      "library": "lightgbm",
+      "longest_passage": 1199,
+      "passage_chars": {
+        "max": 1199.0,
+        "mean": 532.48,
+        "median": 296.5,
+        "min": 54.0,
+        "n": 170,
+        "p90": 1157.7
+      },
+      "passages": 170,
+      "passages_sha256": "e9ce323c653af72063307551fd63f3b87353d0a4a508076a18f6377ef847db8a",
+      "units": 126,
+      "version": "3.0.0",
+      "word_vocab": 795
+    },
+    {
+      "environment_key": "59711f9705c3756dfd016ef3a27d9561591c5ff6cc16048f896577b39fafde4d",
+      "identifier_vocab": 3742,
+      "library": "scikit-learn",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 819.11,
+        "median": 944.0,
+        "min": 33.0,
+        "n": 3111,
+        "p90": 1167.0
+      },
+      "passages": 3111,
+      "passages_sha256": "d8a29471326683c88fcbec8ca5f43370e22425d4418b4e48a59ef8d79aea6a96",
+      "units": 1456,
+      "version": "1.1.0",
+      "word_vocab": 6990
+    },
+    {
+      "environment_key": "6d5f715d3ff6b6cfc7113e18af7c68964271d134c2c5df8ca2f61a9440582202",
+      "identifier_vocab": 1834,
+      "library": "mitmproxy",
+      "longest_passage": 1184,
+      "passage_chars": {
+        "max": 1184.0,
+        "mean": 168.38,
+        "median": 117.0,
+        "min": 22.0,
+        "n": 901,
+        "p90": 349.0
+      },
+      "passages": 901,
+      "passages_sha256": "957694c50be20e69e4ad9bcbe1ee2df225e77c37e0147172ceb4b474b0df73d4",
+      "units": 889,
+      "version": "7.0.0",
+      "word_vocab": 2089
+    },
+    {
+      "environment_key": "7024d47b8ec4fe25dd4abd1570b1b350f31ff29fb3b1352c1bf37177ba6758b6",
+      "identifier_vocab": 4281,
+      "library": "networkx",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 707.63,
+        "median": 793.0,
+        "min": 22.0,
+        "n": 2271,
+        "p90": 1157.0
+      },
+      "passages": 2271,
+      "passages_sha256": "b860bf401402ab833a6b844af6a67a49d560ff369f05fbb3767d70ea61d78e55",
+      "units": 1487,
+      "version": "2.7",
+      "word_vocab": 6649
+    },
+    {
+      "environment_key": "72d2d82bdc6c3760601dfc29296c9bb71240acaa7a826d48255a60f605274de8",
+      "identifier_vocab": 3920,
+      "library": "networkx",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 673.25,
+        "median": 727.5,
+        "min": 39.0,
+        "n": 2036,
+        "p90": 1152.0
+      },
+      "passages": 2036,
+      "passages_sha256": "deee6b292d8d8c86c58b1ecac0a90afcda6877f22a56bdee85f8d34a859911fc",
+      "units": 1403,
+      "version": "2.4",
+      "word_vocab": 5922
+    },
+    {
+      "environment_key": "758c260ae8edfbb4352986bb64ee6404ea022dedcafc7d9d07c5255f8b46b199",
+      "identifier_vocab": 942,
+      "library": "pytest",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 271.66,
+        "median": 161.0,
+        "min": 16.0,
+        "n": 380,
+        "p90": 634.9000000000007
+      },
+      "passages": 380,
+      "passages_sha256": "34f86a7b0f980f4b2dcdb38d72d964a18a7ce954929f59939046f0711b87c962",
+      "units": 361,
+      "version": "7.2.0",
+      "word_vocab": 1305
+    },
+    {
+      "environment_key": "762299bfc06a29d7bae8673af3caca9b4044cee837b464e1e727d3b8021f2245",
+      "identifier_vocab": 348,
+      "library": "kymatio",
+      "longest_passage": 1196,
+      "passage_chars": {
+        "max": 1196.0,
+        "mean": 429.92,
+        "median": 214.0,
+        "min": 37.0,
+        "n": 242,
+        "p90": 1157.0
+      },
+      "passages": 242,
+      "passages_sha256": "3e815599941de1f4c5d5fee7440597ace48fc609e87318214689a62efb01b604",
+      "units": 193,
+      "version": "0.3.0",
+      "word_vocab": 858
+    },
+    {
+      "environment_key": "7964e749f65542b850ff32504a70d2a96eb7d2846c37036a28929eaecc35e23c",
+      "identifier_vocab": 718,
+      "library": "seaborn",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 664.47,
+        "median": 738.0,
+        "min": 26.0,
+        "n": 395,
+        "p90": 1177.0
+      },
+      "passages": 395,
+      "passages_sha256": "b669003b663a7b393c1dc8a2ff2f3add781bc2f82ce4bee79a1b80164a536b83",
+      "units": 238,
+      "version": "0.13.0",
+      "word_vocab": 1793
+    },
+    {
+      "environment_key": "7be31c41a72458085cc62298e4e2baaac50d633eb1f3f144ab9c516243620413",
+      "identifier_vocab": 3965,
+      "library": "scikit-learn",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 826.38,
+        "median": 955.0,
+        "min": 33.0,
+        "n": 3293,
+        "p90": 1168.0
+      },
+      "passages": 3293,
+      "passages_sha256": "1472eade42d75196ccdcac793d475fcd1096bf405efc89f1049e40dc944523b6",
+      "units": 1514,
+      "version": "1.3.0",
+      "word_vocab": 7240
+    },
+    {
+      "environment_key": "80c6fee568833f706bb578b8c77e6ac9f2ce6e2b93ad781989e92e13d5a930cd",
+      "identifier_vocab": 357,
+      "library": "lightgbm",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 678.3,
+        "median": 713.5,
+        "min": 38.0,
+        "n": 210,
+        "p90": 1179.2
+      },
+      "passages": 210,
+      "passages_sha256": "dee95765d40a83cfa0904c468a86c160762595b42bddb075e4a909367b448f5b",
+      "units": 128,
+      "version": "4.3.0",
+      "word_vocab": 874
+    },
+    {
+      "environment_key": "84400d080dadf9f6e6910482bf2cd949efc01635de4c7e116e531691617108e2",
+      "identifier_vocab": 36269,
+      "library": "sympy",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 285.3,
+        "median": 89.0,
+        "min": 15.0,
+        "n": 19542,
+        "p90": 924.0
+      },
+      "passages": 19542,
+      "passages_sha256": "044c04c3a8e2cbe79aeb9d646fb947215589e1a105f4abde46f9af1d316715cb",
+      "units": 17873,
+      "version": "1.10",
+      "word_vocab": 23231
+    },
+    {
+      "environment_key": "8d1310aa677918901d3fc31b16841db78a136543c4931e49380d79c69c0ecc69",
+      "identifier_vocab": 3530,
+      "library": "spacy",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 236.86,
+        "median": 171.0,
+        "min": 14.0,
+        "n": 1971,
+        "p90": 515.0
+      },
+      "passages": 1971,
+      "passages_sha256": "1d50736741589c51e4de9ae85e90a2aae5d86046db1999dfd47a21c917ad86de",
+      "units": 1934,
+      "version": "3.5.0",
+      "word_vocab": 3700
+    },
+    {
+      "environment_key": "90669a1929451c5b04ebfed8c1efe773fea5ddf380af9e7b9bc061bfe9f780c3",
+      "identifier_vocab": 7510,
+      "library": "matplotlib",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 399.41,
+        "median": 193.5,
+        "min": 22.0,
+        "n": 4538,
+        "p90": 1127.0
+      },
+      "passages": 4538,
+      "passages_sha256": "5452f310925f1ee0fedd22290babb0c48a3989e1ccc167be5daa2935b0c78b84",
+      "units": 3736,
+      "version": "3.4.0",
+      "word_vocab": 6699
+    },
+    {
+      "environment_key": "93495ee1ad01eb6a5ae5e0d5cea0e15e2ebe73547ec2d49b0beb80288a23fc0e",
+      "identifier_vocab": 7244,
+      "library": "matplotlib",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 401.41,
+        "median": 212.0,
+        "min": 22.0,
+        "n": 4569,
+        "p90": 1116.0
+      },
+      "passages": 4569,
+      "passages_sha256": "49f48bfd201dc1699afb0277e61ef880c46b370ab1c635ca49cd36f7f6e6bf36",
+      "units": 3805,
+      "version": "3.2.0",
+      "word_vocab": 6778
+    },
+    {
+      "environment_key": "93fa01c2b2a7321ad2cb112b7b19d82cafac08454b501597601c0dc26bd3a658",
+      "identifier_vocab": 5975,
+      "library": "numpy",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 614.61,
+        "median": 626.0,
+        "min": 20.0,
+        "n": 3345,
+        "p90": 1161.0
+      },
+      "passages": 3345,
+      "passages_sha256": "c8cb213cd060ad599ed47b6de1ac230c2713e05a8c82d0040ad83f3aba3be154",
+      "units": 2212,
+      "version": "1.21.0",
+      "word_vocab": 7092
+    },
+    {
+      "environment_key": "9d859d9752def38237a0aaaa731d5ff5dedb388c273eef9a510c6ae36f6646a7",
+      "identifier_vocab": 4311,
+      "library": "networkx",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 709.66,
+        "median": 799.0,
+        "min": 22.0,
+        "n": 2285,
+        "p90": 1157.0
+      },
+      "passages": 2285,
+      "passages_sha256": "45a5e3ea4ee4a48091deb292c168b355e60b09742358805d83972603379623be",
+      "units": 1489,
+      "version": "2.8",
+      "word_vocab": 6696
+    },
+    {
+      "environment_key": "a0f82bf3c3b361bc92641f8511d4c69063e16f756a395637642cd1026301ed67",
+      "identifier_vocab": 293,
+      "library": "lightgbm",
+      "longest_passage": 1199,
+      "passage_chars": {
+        "max": 1199.0,
+        "mean": 532.48,
+        "median": 296.5,
+        "min": 54.0,
+        "n": 170,
+        "p90": 1157.7
+      },
+      "passages": 170,
+      "passages_sha256": "e9ce323c653af72063307551fd63f3b87353d0a4a508076a18f6377ef847db8a",
+      "units": 126,
+      "version": "3.0.0",
+      "word_vocab": 795
+    },
+    {
+      "environment_key": "a3360abac3ea41a76c74dbe0d672a959c9e092133b267e6c910f8ebf021a97d5",
+      "identifier_vocab": 4002,
+      "library": "networkx",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 675.15,
+        "median": 726.5,
+        "min": 39.0,
+        "n": 2092,
+        "p90": 1152.9
+      },
+      "passages": 2092,
+      "passages_sha256": "c5cba93b55fbd093f11a0601814dd1f3aeb08efb8e89cade71fd0cd43b12e6e8",
+      "units": 1441,
+      "version": "2.5",
+      "word_vocab": 6128
+    },
+    {
+      "environment_key": "a599cac0ac992c98d1e68df23da39abfe46f6f4a0f90ded011f868d97fb42c78",
+      "identifier_vocab": 125,
+      "library": "tqdm",
+      "longest_passage": 1192,
+      "passage_chars": {
+        "max": 1192.0,
+        "mean": 233.04,
+        "median": 126.5,
+        "min": 20.0,
+        "n": 48,
+        "p90": 529.2
+      },
+      "passages": 48,
+      "passages_sha256": "f5a1447c0bf6905f6a1edbf2a670ef3d8ee5d6263d807fba468ad731d9053918",
+      "units": 46,
+      "version": "4.29.0",
+      "word_vocab": 384
+    },
+    {
+      "environment_key": "a6e10bbb863d5bb6fd36d874b070daf44994a3ba362563d3478b493bbc01b374",
+      "identifier_vocab": 1698,
+      "library": "pillow",
+      "longest_passage": 1197,
+      "passage_chars": {
+        "max": 1197.0,
+        "mean": 244.23,
+        "median": 104.0,
+        "min": 16.0,
+        "n": 843,
+        "p90": 669.0000000000003
+      },
+      "passages": 843,
+      "passages_sha256": "2f8c3b90f7eb36d87894236e3bd5003e52719471ae66052ff3336b515e8015e4",
+      "units": 806,
+      "version": "7.1.0",
+      "word_vocab": 2497
+    },
+    {
+      "environment_key": "a8250291967880f7046ad945e11fc2a93bd4a616ea93aab3b4496fad01eab570",
+      "identifier_vocab": 24424,
+      "library": "plotly",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 389.99,
+        "median": 204.0,
+        "min": 33.0,
+        "n": 24664,
+        "p90": 1157.7000000000007
+      },
+      "passages": 24664,
+      "passages_sha256": "b112c5b592e955b3e00446bcfb253324cd1a55e43b2dcbb2bf09b94b8c1dc78b",
+      "units": 21310,
+      "version": "5.10.0",
+      "word_vocab": 4496
+    },
+    {
+      "environment_key": "b862952af0d4195412388ec1ea18fdddc2e7f1db86dc5c9e71613dc8980932c4",
+      "identifier_vocab": 357,
+      "library": "lightgbm",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 678.3,
+        "median": 713.5,
+        "min": 38.0,
+        "n": 210,
+        "p90": 1179.2
+      },
+      "passages": 210,
+      "passages_sha256": "dee95765d40a83cfa0904c468a86c160762595b42bddb075e4a909367b448f5b",
+      "units": 128,
+      "version": "4.3.0",
+      "word_vocab": 874
+    },
+    {
+      "environment_key": "bce345f7e8754d69c2ee79d9913dae5edd99f972dd430e2aea244022f2c04f4a",
+      "identifier_vocab": 35968,
+      "library": "sympy",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 282.83,
+        "median": 89.0,
+        "min": 15.0,
+        "n": 19345,
+        "p90": 913.0
+      },
+      "passages": 19345,
+      "passages_sha256": "02e0e13e8d45fc6f70a5932eaca9716a7ae08ddfab339e9f660cac485b0635b3",
+      "units": 17725,
+      "version": "1.9",
+      "word_vocab": 23108
+    },
+    {
+      "environment_key": "c137f2b7358695b41ca49801775c81e853832d38f215eeb6e7796369671d2d2c",
+      "identifier_vocab": 36478,
+      "library": "sympy",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 286.48,
+        "median": 89.0,
+        "min": 15.0,
+        "n": 19638,
+        "p90": 930.0
+      },
+      "passages": 19638,
+      "passages_sha256": "9b82d94787d281ecff9393eb7334b1aaa55432b0773b51fc9f931d12f70cebc0",
+      "units": 17956,
+      "version": "1.11",
+      "word_vocab": 23333
+    },
+    {
+      "environment_key": "c45f2b81811ff376b3a57cdb570933a012ea14abe7f99e6814050f4607310d3a",
+      "identifier_vocab": 3977,
+      "library": "mitmproxy",
+      "longest_passage": 1184,
+      "passage_chars": {
+        "max": 1184.0,
+        "mean": 146.13,
+        "median": 97.0,
+        "min": 22.0,
+        "n": 2157,
+        "p90": 273.4000000000001
+      },
+      "passages": 2157,
+      "passages_sha256": "5fa4e413723ccdf9996b19fd596fa8c9d2705611578c52f6b0bcfffe509f1e35",
+      "units": 2141,
+      "version": "9.0.1",
+      "word_vocab": 3427
+    },
+    {
+      "environment_key": "c60967ed48a7a14113bba76b6b3ca0b32f59fe49f51645a471e57d9f7887edaa",
+      "identifier_vocab": 7369,
+      "library": "nltk",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 319.37,
+        "median": 184.0,
+        "min": 14.0,
+        "n": 3984,
+        "p90": 885.7000000000003
+      },
+      "passages": 3984,
+      "passages_sha256": "07510a5bf6301127bce983d38aef702e2ba9814742bab0edf9ea94461bd1f1ea",
+      "units": 3644,
+      "version": "3.7",
+      "word_vocab": 8263
+    },
+    {
+      "environment_key": "c6b6613c66db51dd0c0b0ad446c89a8e54c2b3e43a957a26e1598bc8e8836a8f",
+      "identifier_vocab": 8959,
+      "library": "pandas",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 569.76,
+        "median": 467.0,
+        "min": 25.0,
+        "n": 5575,
+        "p90": 1156.0
+      },
+      "passages": 5575,
+      "passages_sha256": "8327294f771a38699959dba5527791db26ab214a014d75e498b88c7fad94b012",
+      "units": 3953,
+      "version": "1.5.1",
+      "word_vocab": 7331
+    },
+    {
+      "environment_key": "c9bbb7f375bcff73ace9003996b70051db6672be080358f840460237877a6ca3",
+      "identifier_vocab": 1890,
+      "library": "tornado",
+      "longest_passage": 1199,
+      "passage_chars": {
+        "max": 1199.0,
+        "mean": 429.6,
+        "median": 330.5,
+        "min": 23.0,
+        "n": 762,
+        "p90": 1021.3999999999999
+      },
+      "passages": 762,
+      "passages_sha256": "e6af8ccda3b95903c01ef1a6e34310c1db95feae018a41a5508af3cefb8b17dd",
+      "units": 691,
+      "version": "6.0",
+      "word_vocab": 2396
+    },
+    {
+      "environment_key": "cd1c1718c7ed16ba2f6e956752600f83ccc7776318847a36b225d52376e44af9",
+      "identifier_vocab": 3867,
+      "library": "scikit-learn",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 818.66,
+        "median": 935.0,
+        "min": 33.0,
+        "n": 3237,
+        "p90": 1168.0
+      },
+      "passages": 3237,
+      "passages_sha256": "adcc9361cb52325943fbcb1cfcaf0eec5bc85f8d903ffa9cf4ad99397115b48f",
+      "units": 1539,
+      "version": "1.2.0",
+      "word_vocab": 7104
+    },
+    {
+      "environment_key": "cd882a409f0537900d9be10e2de64f99b909346c32ddf490263747c691ae11c7",
+      "identifier_vocab": 7326,
+      "library": "matplotlib",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 453.26,
+        "median": 248.0,
+        "min": 22.0,
+        "n": 4606,
+        "p90": 1142.0
+      },
+      "passages": 4606,
+      "passages_sha256": "73aeaf1425d7ce5ee0f6626e31009a706fb6401487216e38866bfa52149c5fd7",
+      "units": 3655,
+      "version": "3.8.0",
+      "word_vocab": 6592
+    },
+    {
+      "environment_key": "d0758e6a89e0b297e7b1d232dc79f7aeadbbfe120f8df9c78592aa1473380e23",
+      "identifier_vocab": 8960,
+      "library": "pandas",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 570.38,
+        "median": 468.0,
+        "min": 25.0,
+        "n": 5573,
+        "p90": 1156.0
+      },
+      "passages": 5573,
+      "passages_sha256": "35928a7bdaec2bcfa4ec68fb9fa19a2dd0f1205b65909a3a7a7cbae388577f13",
+      "units": 3953,
+      "version": "1.5.0",
+      "word_vocab": 7340
+    },
+    {
+      "environment_key": "d08b91e75415513c9a291b258e1718e6cfb951993e456ffdb1ab305c33d8607c",
+      "identifier_vocab": 1405,
+      "library": "falcon",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 587.68,
+        "median": 601.5,
+        "min": 19.0,
+        "n": 840,
+        "p90": 1144.0
+      },
+      "passages": 840,
+      "passages_sha256": "a5e476b934e61df84b23801128265a3a582469032f9427cd733d207dc7d12229",
+      "units": 590,
+      "version": "3.0.0",
+      "word_vocab": 2496
+    },
+    {
+      "environment_key": "d2bc60f58a9c59e86d72564334431bc7dede12ea7797783c6797fd060d73f3d8",
+      "identifier_vocab": 1904,
+      "library": "tornado",
+      "longest_passage": 1199,
+      "passage_chars": {
+        "max": 1199.0,
+        "mean": 436.43,
+        "median": 325.0,
+        "min": 23.0,
+        "n": 775,
+        "p90": 1044.2
+      },
+      "passages": 775,
+      "passages_sha256": "6d728821f962af796276177d028e951e0025446e9365063409e6d27d8adbad0d",
+      "units": 696,
+      "version": "6.3",
+      "word_vocab": 2444
+    },
+    {
+      "environment_key": "d53e3219affbab9b2bdd9895ea540a6c276d467cd0ba09518b7b18325495ce47",
+      "identifier_vocab": 1408,
+      "library": "gradio",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 269.01,
+        "median": 173.0,
+        "min": 15.0,
+        "n": 789,
+        "p90": 699.0
+      },
+      "passages": 789,
+      "passages_sha256": "31b8a882d283ba214013e000817f0000c5676a27c3ed124b3ffee6a59c48cbec",
+      "units": 743,
+      "version": "3.36.0",
+      "word_vocab": 2173
+    },
+    {
+      "environment_key": "db47f361f9da788e9ca81093af9628edd9250dc44f607c9f94d18be124ecac2f",
+      "identifier_vocab": 24306,
+      "library": "plotly",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 389.84,
+        "median": 204.0,
+        "min": 33.0,
+        "n": 24557,
+        "p90": 1157.0
+      },
+      "passages": 24557,
+      "passages_sha256": "15fdcb78cb89596ba784d0bc09062f6e9953445047d6944d8833aeee08227c1a",
+      "units": 21221,
+      "version": "5.8.0",
+      "word_vocab": 4483
+    },
+    {
+      "environment_key": "df7e8b74069b3eade910fbed39302ef2da7dd2326a650d0fc07790bff851d619",
+      "identifier_vocab": 731,
+      "library": "seaborn",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 669.09,
+        "median": 734.0,
+        "min": 26.0,
+        "n": 370,
+        "p90": 1182.1
+      },
+      "passages": 370,
+      "passages_sha256": "cb22dc5c923e9691157e0b2dfebc969b27dd8be35c944e3155529ef29954291f",
+      "units": 230,
+      "version": "0.12.0",
+      "word_vocab": 1834
+    },
+    {
+      "environment_key": "e0270fba7fdd6e2abe931ca3f976ee8fcd6b3f3bcc75da0b4e89c3adf946146b",
+      "identifier_vocab": 13875,
+      "library": "plotly",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 364.02,
+        "median": 192.0,
+        "min": 28.0,
+        "n": 13824,
+        "p90": 1148.0
+      },
+      "passages": 13824,
+      "passages_sha256": "6743b2afc37a3bab2078a269cfdc1ee545461c9f35d62ba833a9895c7184c88c",
+      "units": 12194,
+      "version": "3.0.0",
+      "word_vocab": 3632
+    },
+    {
+      "environment_key": "e2b9d32c59865f7eeb198dddfe24b3b00980d92fd5dc265008c4a1f80dc978ac",
+      "identifier_vocab": 7518,
+      "library": "matplotlib",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 415.47,
+        "median": 229.0,
+        "min": 22.0,
+        "n": 4543,
+        "p90": 1127.0
+      },
+      "passages": 4543,
+      "passages_sha256": "0b375d5706cea10bdcc2c64a2e8077a58281dfa4d583265330245eebe8c26ee8",
+      "units": 3740,
+      "version": "3.4.0",
+      "word_vocab": 6724
+    },
+    {
+      "environment_key": "e5006b0b89bbe17fbc756f6c3a2b9bd6cde1ecf6cdadf1bae4455e35945b8e26",
+      "identifier_vocab": 122,
+      "library": "tqdm",
+      "longest_passage": 1192,
+      "passage_chars": {
+        "max": 1192.0,
+        "mean": 232.02,
+        "median": 121.5,
+        "min": 20.0,
+        "n": 48,
+        "p90": 529.2
+      },
+      "passages": 48,
+      "passages_sha256": "e078175293ec1cdefa5d117726aa4acab3cb0d7b4427b6c10386a10a48887ef0",
+      "units": 46,
+      "version": "4.28.0",
+      "word_vocab": 382
+    },
+    {
+      "environment_key": "e999e944ac886a5d888550ba5e8953b5d4a0bd2db7d6c8a4123c447806f6c8f9",
+      "identifier_vocab": 35972,
+      "library": "sympy",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 282.81,
+        "median": 89.0,
+        "min": 15.0,
+        "n": 19347,
+        "p90": 913.0
+      },
+      "passages": 19347,
+      "passages_sha256": "88c79dd361e622544b77019451d0dbdd8aae51f0d060a65eace292b9f12a1d80",
+      "units": 17727,
+      "version": "1.9",
+      "word_vocab": 23108
+    },
+    {
+      "environment_key": "efb01d2f6995f623106ea44edc8936c4587cb5924aa9b13e919df67af8c19070",
+      "identifier_vocab": 739,
+      "library": "gradio",
+      "longest_passage": 1197,
+      "passage_chars": {
+        "max": 1197.0,
+        "mean": 217.49,
+        "median": 150.0,
+        "min": 20.0,
+        "n": 473,
+        "p90": 495.40000000000003
+      },
+      "passages": 473,
+      "passages_sha256": "ad2f78d6f0b96a001789d5e627cc0a6823fc194ee4fafaf618fad5894a90840d",
+      "units": 469,
+      "version": "3.0",
+      "word_vocab": 996
+    },
+    {
+      "environment_key": "f28aad2f98849a7fe6c413848df38cc20ae9ccb465d725af2c53a377de4c4b19",
+      "identifier_vocab": 924,
+      "library": "pytest",
+      "longest_passage": 1180,
+      "passage_chars": {
+        "max": 1180.0,
+        "mean": 263.96,
+        "median": 152.0,
+        "min": 16.0,
+        "n": 373,
+        "p90": 614.4000000000001
+      },
+      "passages": 373,
+      "passages_sha256": "87da7a2e540041e52ec4776e8e77030a28f9339dc1ecdd02a73137a097d1124e",
+      "units": 356,
+      "version": "7.0.0",
+      "word_vocab": 1288
+    },
+    {
+      "environment_key": "f9c9252588dff4db43515fc2b016efee7af2e9334a522e5bc31cd6c8f26673c0",
+      "identifier_vocab": 1677,
+      "library": "pillow",
+      "longest_passage": 1197,
+      "passage_chars": {
+        "max": 1197.0,
+        "mean": 244.82,
+        "median": 104.0,
+        "min": 16.0,
+        "n": 831,
+        "p90": 671.0
+      },
+      "passages": 831,
+      "passages_sha256": "2a9ad3af746b039fb36084a8c057046eba9086dbdf13128a92fe75c5e7a32003",
+      "units": 794,
+      "version": "7.0.0",
+      "word_vocab": 2476
+    },
+    {
+      "environment_key": "faa48a81e462fe0d35a4c0daa7c0a0a8c1594423aabac2143d462994145af44d",
+      "identifier_vocab": 19321,
+      "library": "plotly",
+      "longest_passage": 1200,
+      "passage_chars": {
+        "max": 1200.0,
+        "mean": 378.84,
+        "median": 200.0,
+        "min": 33.0,
+        "n": 19173,
+        "p90": 1155.0
+      },
+      "passages": 19173,
+      "passages_sha256": "f5b66217f21db086dd34a49c93dfda562423d8b0e07a569c58b8b3dd6882315f",
+      "units": 16750,
+      "version": "4.0.0",
+      "word_vocab": 3866
+    },
+    {
+      "environment_key": "fae0715c570e6bf376ecedcc5f65039fd278288ab6b34b6186fb0f39227babde",
+      "identifier_vocab": 1247,
+      "library": "gradio",
+      "longest_passage": 1197,
+      "passage_chars": {
+        "max": 1197.0,
+        "mean": 277.38,
+        "median": 171.0,
+        "min": 21.0,
+        "n": 706,
+        "p90": 754.5
+      },
+      "passages": 706,
+      "passages_sha256": "58d6315bb0fc65711a55f05b22ea53803fd5b6e147e34a4564ba0670f6c70a8f",
+      "units": 664,
+      "version": "3.24.0",
+      "word_vocab": 2093
+    }
+  ]
+}

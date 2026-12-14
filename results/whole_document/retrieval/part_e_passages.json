@@ -1,0 +1,26 @@
+{
+ "passages": 78819,
+ "pages": 34003,
+ "pages_without_passage": 0,
+ "pages_with_one_passage": 26748,
+ "passages_per_page": {
+  "median": 1.0,
+  "p90": 3.0,
+  "max": 369
+ },
+ "passage_chars": {
+  "mean": 731.5,
+  "median": 849.0,
+  "p90": 1195.0,
+  "max": 1200
+ },
+ "non_space_characters_covered_share": 1.0,
+ "segmentation_events": {
+  "oversized_blocks": 5748,
+  "oversized_blocks_cut_by_ast": 1,
+  "units_split_at_lines": 5747,
+  "single_lines_cut": 5455
+ },
+ "max_chars": 1200,
+ "passages_sha256": "60d73bd97e4d2bb1daafa38c4df60fa2a81c7193b3a411b49e574994430b5991"
+}

@@ -1,0 +1,1463 @@
+{
+ "fields": [
+  "docs_libmatch_top1",
+  "docs_libmatch_share5",
+  "docs_api_overlap_top1",
+  "docs_log_score_top1",
+  "docs_retained_share_top1",
+  "docs_over_prefix_top1",
+  "docs_absent_share5",
+  "stackoverflow_libmatch_top1",
+  "stackoverflow_libmatch_share5",
+  "stackoverflow_api_overlap_top1",
+  "stackoverflow_log_score_top1",
+  "stackoverflow_retained_share_top1",
+  "stackoverflow_over_prefix_top1",
+  "stackoverflow_absent_share5",
+  "github_libmatch_top1",
+  "github_libmatch_share5",
+  "github_api_overlap_top1",
+  "github_log_score_top1",
+  "github_retained_share_top1",
+  "github_over_prefix_top1",
+  "github_absent_share5"
+ ],
+ "features_sha256": "72aa57d555e4b0aad997dce8ea004fc9f9ba7f3c5df1555d3a1ca52bf19a275b",
+ "rows": [
+  {
+   "policy": "FI supervised +R",
+   "pass": 0.408,
+   "vs_original_pp": [
+    -2.6,
+    -4.35624874200876,
+    -0.9248796313146894
+   ],
+   "vs_best_fixed_pp": [
+    -3.3000000000000003,
+    -5.246928859552622,
+    -1.3984276161214555
+   ],
+   "per_fold_vs_best_fixed_pp": [
+    -1.5228426395939088,
+    -3.349282296650718,
+    -1.0362694300518136,
+    -7.462686567164178,
+    -3.0
+   ],
+   "action_shares": [
+    0.278,
+    0.157,
+    0.121,
+    0.058,
+    0.091,
+    0.134,
+    0.161
+   ]
+  },
+  {
+   "policy": "FI LinUCB +R",
+   "pass": 0.413,
+   "vs_original_pp": [
+    -1.2,
+    -3.042208186445368,
+    0.5911330049261084
+   ],
+   "vs_best_fixed_pp": [
+    -2.8000000000000003,
+    -4.703507188169765,
+    -0.9402439618626891
+   ],
+   "per_fold_vs_best_fixed_pp": [
+    -1.015228426395939,
+    -3.349282296650718,
+    -1.0362694300518136,
+    -5.472636815920398,
+    -3.0
+   ],
+   "action_shares": [
+    0.263,
+    0.151,
+    0.122,
+    0.06,
+    0.104,
+    0.134,
+    0.166
+   ]
+  },
+  {
+   "policy": "FI LinTS +R",
+   "pass": 0.419,
+   "vs_original_pp": [
+    -0.8,
+    -2.5933684695134347,
+    0.989144166642183
+   ],
+   "vs_best_fixed_pp": [
+    -2.1999999999999997,
+    -3.9755503675196526,
+    -0.40649374767859375
+   ],
+   "per_fold_vs_best_fixed_pp": [
+    -2.030456852791878,
+    -3.827751196172249,
+    -3.1088082901554404,
+    -1.9900497512437811,
+    0.0
+   ],
+   "action_shares": [
+    0.3,
+    0.161,
+    0.123,
+    0.039,
+    0.095,
+    0.125,
+    0.157
+   ]
+  },
+  {
+   "policy": "ML supervised +R",
+   "pass": 0.41564999999999996,
+   "vs_original_pp": [
+    -0.38999999999999996,
+    -0.8021206992736132,
+    0.030560144520880447
+   ],
+   "vs_best_fixed_pp": [
+    -2.535,
+    -4.144896133558105,
+    -0.982079081632654
+   ],
+   "per_fold_vs_best_fixed_pp": [
+    -1.8020304568527916,
+    -2.9904306220095696,
+    -1.8134715025906734,
+    -2.2885572139303485,
+    -3.7249999999999996
+   ],
+   "action_shares": [
+    0.1773,
+    0.16105,
+    0.15165,
+    0.11315,
+    0.10895,
+    0.1363,
+    0.1516
+   ]
+  },
+  {
+   "policy": "ML LinUCB +R",
+   "pass": 0.4165,
+   "vs_original_pp": [
+    -0.27,
+    -0.7037540461506995,
+    0.17641710227452595
+   ],
+   "vs_best_fixed_pp": [
+    -2.45,
+    -4.066157519928593,
+    -0.8899029546674476
+   ],
+   "per_fold_vs_best_fixed_pp": [
+    -1.852791878172589,
+    -3.0143540669856463,
+    -1.6321243523316062,
+    -2.5373134328358207,
+    -3.15
+   ],
+   "action_shares": [
+    0.16415,
+    0.16105,
+    0.1478,
+    0.1202,
+    0.11605,
+    0.1377,
+    0.15305
+   ]
+  },
+  {
+   "policy": "ML LinTS +R",
+   "pass": 0.4153,
+   "vs_original_pp": [
+    -0.6149999999999999,
+    -1.0304345538720536,
+    -0.19269276284568357
+   ],
+   "vs_best_fixed_pp": [
+    -2.5700000000000003,
+    -4.166666666666666,
+    -1.0202483083769085
+   ],
+   "per_fold_vs_best_fixed_pp": [
+    -1.7512690355329947,
+    -3.2296650717703352,
+    -1.7616580310880832,
+    -2.3880597014925375,
+    -3.65
+   ],
+   "action_shares": [
+    0.1867,
+    0.1611,
+    0.14885,
+    0.10985,
+    0.09905,
+    0.1344,
+    0.16005
+   ]
+  },
+  {
+   "policy": "SS LinUCB +R",
+   "pass": 0.41985,
+   "vs_original_pp": [
+    -0.30000000000000004,
+    -0.8636903796215258,
+    0.25415651871365375
+   ],
+   "vs_best_fixed_pp": [
+    -2.1149999999999998,
+    -3.6660324844223413,
+    -0.5885237897976092
+   ],
+   "per_fold_vs_best_fixed_pp": [
+    -0.8883248730964464,
+    -2.6794258373205744,
+    -2.27979274611399,
+    -2.1641791044776117,
+    -2.5249999999999995
+   ],
+   "action_shares": [
+    0.16015,
+    0.15605,
+    0.1574,
+    0.1119,
+    0.10675,
+    0.1442,
+    0.16355
+   ]
+  },
+  {
+   "policy": "SS LinTS +R",
+   "pass": 0.41875,
+   "vs_original_pp": [
+    -0.5600000000000002,
+    -1.102722768578865,
+    -0.03524584060252766
+   ],
+   "vs_best_fixed_pp": [
+    -2.225,
+    -3.766214104017898,
+    -0.76394324853229
+   ],
+   "per_fold_vs_best_fixed_pp": [
+    -1.1421319796954315,
+    -3.1578947368421053,
+    -1.5544041450777202,
+    -1.5671641791044775,
+    -3.6249999999999996
+   ],
+   "action_shares": [
+    0.17465,
+    0.14095,
+    0.15345,
+    0.10235,
+    0.11265,
+    0.16025,
+    0.1557
+   ]
+  }
+ ],
+ "gate": "stop this formulation (upper limit below 1 point)",
+ "fixes_breaks_fi_supervised": [
+  30,
+  63
+ ],
+ "ss_lints_tuning": {
+  "0": {
+   "lam": 1.0,
+   "v": 0.5
+  },
+  "1": {
+   "lam": 10.0,
+   "v": 0.5
+  },
+  "2": {
+   "lam": 0.1,
+   "v": 1.0
+  },
+  "3": {
+   "lam": 10.0,
+   "v": 0.25
+  },
+  "4": {
+   "lam": 10.0,
+   "v": 0.25
+  }
+ },
+ "infos": {
+  "FI supervised +R": [
+   {
+    "fold": 0,
+    "seed": null,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 1,
+    "seed": null,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 2,
+    "seed": null,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 3,
+    "seed": null,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 4,
+    "seed": null,
+    "C": 0.1,
+    "fallbacks": []
+   }
+  ],
+  "FI LinUCB +R": [],
+  "FI LinTS +R": [
+   {
+    "fold": 0,
+    "seed": null,
+    "lam": 10.0
+   },
+   {
+    "fold": 1,
+    "seed": null,
+    "lam": 0.1
+   },
+   {
+    "fold": 2,
+    "seed": null,
+    "lam": 10.0
+   },
+   {
+    "fold": 3,
+    "seed": null,
+    "lam": 10.0
+   },
+   {
+    "fold": 4,
+    "seed": null,
+    "lam": 10.0
+   }
+  ],
+  "ML supervised +R": [
+   {
+    "fold": 0,
+    "seed": 0,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 1,
+    "seed": 0,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 2,
+    "seed": 0,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 3,
+    "seed": 0,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 4,
+    "seed": 0,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 0,
+    "seed": 1,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 1,
+    "seed": 1,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 2,
+    "seed": 1,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 3,
+    "seed": 1,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 4,
+    "seed": 1,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 0,
+    "seed": 2,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 1,
+    "seed": 2,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 2,
+    "seed": 2,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 3,
+    "seed": 2,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 4,
+    "seed": 2,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 0,
+    "seed": 3,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 1,
+    "seed": 3,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 2,
+    "seed": 3,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 3,
+    "seed": 3,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 4,
+    "seed": 3,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 0,
+    "seed": 4,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 1,
+    "seed": 4,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 2,
+    "seed": 4,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 3,
+    "seed": 4,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 4,
+    "seed": 4,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 0,
+    "seed": 5,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 1,
+    "seed": 5,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 2,
+    "seed": 5,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 3,
+    "seed": 5,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 4,
+    "seed": 5,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 0,
+    "seed": 6,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 1,
+    "seed": 6,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 2,
+    "seed": 6,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 3,
+    "seed": 6,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 4,
+    "seed": 6,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 0,
+    "seed": 7,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 1,
+    "seed": 7,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 2,
+    "seed": 7,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 3,
+    "seed": 7,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 4,
+    "seed": 7,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 0,
+    "seed": 8,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 1,
+    "seed": 8,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 2,
+    "seed": 8,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 3,
+    "seed": 8,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 4,
+    "seed": 8,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 0,
+    "seed": 9,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 1,
+    "seed": 9,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 2,
+    "seed": 9,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 3,
+    "seed": 9,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 4,
+    "seed": 9,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 0,
+    "seed": 10,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 1,
+    "seed": 10,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 2,
+    "seed": 10,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 3,
+    "seed": 10,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 4,
+    "seed": 10,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 0,
+    "seed": 11,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 1,
+    "seed": 11,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 2,
+    "seed": 11,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 3,
+    "seed": 11,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 4,
+    "seed": 11,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 0,
+    "seed": 12,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 1,
+    "seed": 12,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 2,
+    "seed": 12,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 3,
+    "seed": 12,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 4,
+    "seed": 12,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 0,
+    "seed": 13,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 1,
+    "seed": 13,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 2,
+    "seed": 13,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 3,
+    "seed": 13,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 4,
+    "seed": 13,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 0,
+    "seed": 14,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 1,
+    "seed": 14,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 2,
+    "seed": 14,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 3,
+    "seed": 14,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 4,
+    "seed": 14,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 0,
+    "seed": 15,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 1,
+    "seed": 15,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 2,
+    "seed": 15,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 3,
+    "seed": 15,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 4,
+    "seed": 15,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 0,
+    "seed": 16,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 1,
+    "seed": 16,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 2,
+    "seed": 16,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 3,
+    "seed": 16,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 4,
+    "seed": 16,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 0,
+    "seed": 17,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 1,
+    "seed": 17,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 2,
+    "seed": 17,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 3,
+    "seed": 17,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 4,
+    "seed": 17,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 0,
+    "seed": 18,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 1,
+    "seed": 18,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 2,
+    "seed": 18,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 3,
+    "seed": 18,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 4,
+    "seed": 18,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 0,
+    "seed": 19,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 1,
+    "seed": 19,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 2,
+    "seed": 19,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 3,
+    "seed": 19,
+    "C": 0.1,
+    "fallbacks": []
+   },
+   {
+    "fold": 4,
+    "seed": 19,
+    "C": 0.1,
+    "fallbacks": []
+   }
+  ],
+  "ML LinUCB +R": [],
+  "ML LinTS +R": [
+   {
+    "fold": 0,
+    "seed": 0,
+    "lam": 10.0
+   },
+   {
+    "fold": 1,
+    "seed": 0,
+    "lam": 10.0
+   },
+   {
+    "fold": 2,
+    "seed": 0,
+    "lam": 10.0
+   },
+   {
+    "fold": 3,
+    "seed": 0,
+    "lam": 10.0
+   },
+   {
+    "fold": 4,
+    "seed": 0,
+    "lam": 10.0
+   },
+   {
+    "fold": 0,
+    "seed": 1,
+    "lam": 10.0
+   },
+   {
+    "fold": 1,
+    "seed": 1,
+    "lam": 10.0
+   },
+   {
+    "fold": 2,
+    "seed": 1,
+    "lam": 10.0
+   },
+   {
+    "fold": 3,
+    "seed": 1,
+    "lam": 10.0
+   },
+   {
+    "fold": 4,
+    "seed": 1,
+    "lam": 10.0
+   },
+   {
+    "fold": 0,
+    "seed": 2,
+    "lam": 10.0
+   },
+   {
+    "fold": 1,
+    "seed": 2,
+    "lam": 10.0
+   },
+   {
+    "fold": 2,
+    "seed": 2,
+    "lam": 10.0
+   },
+   {
+    "fold": 3,
+    "seed": 2,
+    "lam": 10.0
+   },
+   {
+    "fold": 4,
+    "seed": 2,
+    "lam": 10.0
+   },
+   {
+    "fold": 0,
+    "seed": 3,
+    "lam": 10.0
+   },
+   {
+    "fold": 1,
+    "seed": 3,
+    "lam": 10.0
+   },
+   {
+    "fold": 2,
+    "seed": 3,
+    "lam": 10.0
+   },
+   {
+    "fold": 3,
+    "seed": 3,
+    "lam": 10.0
+   },
+   {
+    "fold": 4,
+    "seed": 3,
+    "lam": 10.0
+   },
+   {
+    "fold": 0,
+    "seed": 4,
+    "lam": 10.0
+   },
+   {
+    "fold": 1,
+    "seed": 4,
+    "lam": 10.0
+   },
+   {
+    "fold": 2,
+    "seed": 4,
+    "lam": 10.0
+   },
+   {
+    "fold": 3,
+    "seed": 4,
+    "lam": 10.0
+   },
+   {
+    "fold": 4,
+    "seed": 4,
+    "lam": 10.0
+   },
+   {
+    "fold": 0,
+    "seed": 5,
+    "lam": 10.0
+   },
+   {
+    "fold": 1,
+    "seed": 5,
+    "lam": 10.0
+   },
+   {
+    "fold": 2,
+    "seed": 5,
+    "lam": 10.0
+   },
+   {
+    "fold": 3,
+    "seed": 5,
+    "lam": 10.0
+   },
+   {
+    "fold": 4,
+    "seed": 5,
+    "lam": 10.0
+   },
+   {
+    "fold": 0,
+    "seed": 6,
+    "lam": 10.0
+   },
+   {
+    "fold": 1,
+    "seed": 6,
+    "lam": 10.0
+   },
+   {
+    "fold": 2,
+    "seed": 6,
+    "lam": 10.0
+   },
+   {
+    "fold": 3,
+    "seed": 6,
+    "lam": 10.0
+   },
+   {
+    "fold": 4,
+    "seed": 6,
+    "lam": 10.0
+   },
+   {
+    "fold": 0,
+    "seed": 7,
+    "lam": 10.0
+   },
+   {
+    "fold": 1,
+    "seed": 7,
+    "lam": 10.0
+   },
+   {
+    "fold": 2,
+    "seed": 7,
+    "lam": 10.0
+   },
+   {
+    "fold": 3,
+    "seed": 7,
+    "lam": 10.0
+   },
+   {
+    "fold": 4,
+    "seed": 7,
+    "lam": 10.0
+   },
+   {
+    "fold": 0,
+    "seed": 8,
+    "lam": 10.0
+   },
+   {
+    "fold": 1,
+    "seed": 8,
+    "lam": 10.0
+   },
+   {
+    "fold": 2,
+    "seed": 8,
+    "lam": 10.0
+   },
+   {
+    "fold": 3,
+    "seed": 8,
+    "lam": 10.0
+   },
+   {
+    "fold": 4,
+    "seed": 8,
+    "lam": 10.0
+   },
+   {
+    "fold": 0,
+    "seed": 9,
+    "lam": 10.0
+   },
+   {
+    "fold": 1,
+    "seed": 9,
+    "lam": 10.0
+   },
+   {
+    "fold": 2,
+    "seed": 9,
+    "lam": 10.0
+   },
+   {
+    "fold": 3,
+    "seed": 9,
+    "lam": 10.0
+   },
+   {
+    "fold": 4,
+    "seed": 9,
+    "lam": 10.0
+   },
+   {
+    "fold": 0,
+    "seed": 10,
+    "lam": 10.0
+   },
+   {
+    "fold": 1,
+    "seed": 10,
+    "lam": 10.0
+   },
+   {
+    "fold": 2,
+    "seed": 10,
+    "lam": 10.0
+   },
+   {
+    "fold": 3,
+    "seed": 10,
+    "lam": 10.0
+   },
+   {
+    "fold": 4,
+    "seed": 10,
+    "lam": 10.0
+   },
+   {
+    "fold": 0,
+    "seed": 11,
+    "lam": 10.0
+   },
+   {
+    "fold": 1,
+    "seed": 11,
+    "lam": 10.0
+   },
+   {
+    "fold": 2,
+    "seed": 11,
+    "lam": 10.0
+   },
+   {
+    "fold": 3,
+    "seed": 11,
+    "lam": 10.0
+   },
+   {
+    "fold": 4,
+    "seed": 11,
+    "lam": 10.0
+   },
+   {
+    "fold": 0,
+    "seed": 12,
+    "lam": 10.0
+   },
+   {
+    "fold": 1,
+    "seed": 12,
+    "lam": 10.0
+   },
+   {
+    "fold": 2,
+    "seed": 12,
+    "lam": 10.0
+   },
+   {
+    "fold": 3,
+    "seed": 12,
+    "lam": 10.0
+   },
+   {
+    "fold": 4,
+    "seed": 12,
+    "lam": 10.0
+   },
+   {
+    "fold": 0,
+    "seed": 13,
+    "lam": 10.0
+   },
+   {
+    "fold": 1,
+    "seed": 13,
+    "lam": 10.0
+   },
+   {
+    "fold": 2,
+    "seed": 13,
+    "lam": 10.0
+   },
+   {
+    "fold": 3,
+    "seed": 13,
+    "lam": 10.0
+   },
+   {
+    "fold": 4,
+    "seed": 13,
+    "lam": 10.0
+   },
+   {
+    "fold": 0,
+    "seed": 14,
+    "lam": 10.0
+   },
+   {
+    "fold": 1,
+    "seed": 14,
+    "lam": 10.0
+   },
+   {
+    "fold": 2,
+    "seed": 14,
+    "lam": 10.0
+   },
+   {
+    "fold": 3,
+    "seed": 14,
+    "lam": 10.0
+   },
+   {
+    "fold": 4,
+    "seed": 14,
+    "lam": 10.0
+   },
+   {
+    "fold": 0,
+    "seed": 15,
+    "lam": 10.0
+   },
+   {
+    "fold": 1,
+    "seed": 15,
+    "lam": 10.0
+   },
+   {
+    "fold": 2,
+    "seed": 15,
+    "lam": 10.0
+   },
+   {
+    "fold": 3,
+    "seed": 15,
+    "lam": 10.0
+   },
+   {
+    "fold": 4,
+    "seed": 15,
+    "lam": 10.0
+   },
+   {
+    "fold": 0,
+    "seed": 16,
+    "lam": 10.0
+   },
+   {
+    "fold": 1,
+    "seed": 16,
+    "lam": 10.0
+   },
+   {
+    "fold": 2,
+    "seed": 16,
+    "lam": 10.0
+   },
+   {
+    "fold": 3,
+    "seed": 16,
+    "lam": 10.0
+   },
+   {
+    "fold": 4,
+    "seed": 16,
+    "lam": 10.0
+   },
+   {
+    "fold": 0,
+    "seed": 17,
+    "lam": 10.0
+   },
+   {
+    "fold": 1,
+    "seed": 17,
+    "lam": 10.0
+   },
+   {
+    "fold": 2,
+    "seed": 17,
+    "lam": 10.0
+   },
+   {
+    "fold": 3,
+    "seed": 17,
+    "lam": 10.0
+   },
+   {
+    "fold": 4,
+    "seed": 17,
+    "lam": 10.0
+   },
+   {
+    "fold": 0,
+    "seed": 18,
+    "lam": 10.0
+   },
+   {
+    "fold": 1,
+    "seed": 18,
+    "lam": 10.0
+   },
+   {
+    "fold": 2,
+    "seed": 18,
+    "lam": 10.0
+   },
+   {
+    "fold": 3,
+    "seed": 18,
+    "lam": 10.0
+   },
+   {
+    "fold": 4,
+    "seed": 18,
+    "lam": 10.0
+   },
+   {
+    "fold": 0,
+    "seed": 19,
+    "lam": 10.0
+   },
+   {
+    "fold": 1,
+    "seed": 19,
+    "lam": 10.0
+   },
+   {
+    "fold": 2,
+    "seed": 19,
+    "lam": 10.0
+   },
+   {
+    "fold": 3,
+    "seed": 19,
+    "lam": 10.0
+   },
+   {
+    "fold": 4,
+    "seed": 19,
+    "lam": 10.0
+   }
+  ]
+ },
+ "cpu_seconds": 119.523724
+}

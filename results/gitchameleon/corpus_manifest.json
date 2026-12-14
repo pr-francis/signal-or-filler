@@ -1,0 +1,4417 @@
+{
+  "environments": 62,
+  "failed": [],
+  "rows": [
+    {
+      "corpus_chars": 6237455,
+      "corpus_sha256": "7a486de393aca8f965e77a45ebad57b6430c0e7a3a0b738f2d6f0d613680e13e",
+      "elapsed_seconds": 5.6,
+      "environment_key": "084612c23431c0a0278e21737000f51e7844fd520070968f48f9d4304f3924bd",
+      "error": null,
+      "image_id": "sha256:1c197fb2b7f97941086c2f844d44c4665c8b1e44419607eaca07216e777b43b7",
+      "library": "plotly",
+      "module": "plotly",
+      "output_bytes": 9956854,
+      "status": "ok",
+      "units": 18482,
+      "version": "4.8.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 2,
+        "dropped_no_text": 48,
+        "import_error_count": 11,
+        "import_errors": [
+          [
+            "plotly.basewidget",
+            "ModuleNotFoundError"
+          ],
+          [
+            "plotly.config",
+            "ImportError"
+          ],
+          [
+            "plotly.dashboard_objs",
+            "ImportError"
+          ],
+          [
+            "plotly.express",
+            "ImportError"
+          ],
+          [
+            "plotly.figure_factory",
+            "ImportError"
+          ],
+          [
+            "plotly.grid_objs",
+            "ImportError"
+          ],
+          [
+            "plotly.matplotlylib",
+            "ModuleNotFoundError"
+          ],
+          [
+            "plotly.plotly",
+            "ImportError"
+          ],
+          [
+            "plotly.presentation_objs",
+            "ImportError"
+          ],
+          [
+            "plotly.session",
+            "ImportError"
+          ],
+          [
+            "plotly.widgets",
+            "ImportError"
+          ]
+        ],
+        "kinds": {
+          "class": 8977,
+          "function": 48,
+          "method": 145,
+          "module": 1176,
+          "property": 8136
+        },
+        "library_version": "4.8.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 20,
+          "2": 101,
+          "3": 496,
+          "4": 368,
+          "5": 161,
+          "6": 29
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.9.19",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 18482
+      }
+    },
+    {
+      "corpus_chars": 1337235,
+      "corpus_sha256": "7700dbed0fd2957151880fc480bfca547c7493674887797d30b96ef2695bdb9f",
+      "elapsed_seconds": 0.59,
+      "environment_key": "0a79a8b92abe1a6e28dcb8a58dc78967ab512c6f1dce9257b219f6b3567fea2f",
+      "error": null,
+      "image_id": "sha256:da212f67fe454b30eb9025f1f2eb434acf6300123b3f082b686ad268eb7d84cf",
+      "library": "networkx",
+      "module": "networkx",
+      "output_bytes": 1653669,
+      "status": "ok",
+      "units": 1471,
+      "version": "2.6",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 3,
+        "import_error_count": 0,
+        "import_errors": [],
+        "kinds": {
+          "class": 86,
+          "function": 881,
+          "method": 202,
+          "module": 278,
+          "property": 24
+        },
+        "library_version": "2.6",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 12,
+          "2": 141,
+          "3": 125
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 1471
+      }
+    },
+    {
+      "corpus_chars": 71276,
+      "corpus_sha256": "38fee16d1b8ee94090535f3c089418cfac8d1c52e8937643593768341f457459",
+      "elapsed_seconds": 1.25,
+      "environment_key": "11a98e07db16f7ff058c05572be69374f1c16ea905481948ee138d2911b4873a",
+      "error": null,
+      "image_id": "sha256:aab009ec1539d8d88c51fa8a78e403761da42a381b93779553c1fd64d26d0bf0",
+      "library": "lightgbm",
+      "module": "lightgbm",
+      "output_bytes": 94984,
+      "status": "ok",
+      "units": 126,
+      "version": "3.0.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 0,
+        "import_error_count": 1,
+        "import_errors": [
+          [
+            "lightgbm.lib_lightgbm",
+            "ImportError"
+          ]
+        ],
+        "kinds": {
+          "class": 14,
+          "function": 29,
+          "method": 64,
+          "module": 8,
+          "property": 11
+        },
+        "library_version": "3.0.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 7
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 126
+      }
+    },
+    {
+      "corpus_chars": 115925,
+      "corpus_sha256": "5d0daa213fdd1af3ffec044b7df507015f33207a754348997d0b8272c2b5dc93",
+      "elapsed_seconds": 2.61,
+      "environment_key": "1380377624ba0b94614c3c1b2db6162c677a0fb6d80a2f91b9b5ea4dec66234b",
+      "error": null,
+      "image_id": "sha256:28da85e708e919be26412c6229b69975885980d892e3287d2da8530c53695ff7",
+      "library": "gradio",
+      "module": "gradio",
+      "output_bytes": 252623,
+      "status": "ok",
+      "units": 656,
+      "version": "3.17.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 7,
+        "import_error_count": 0,
+        "import_errors": [],
+        "kinds": {
+          "class": 149,
+          "function": 116,
+          "method": 356,
+          "module": 35
+        },
+        "library_version": "3.17.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 34,
+          "2": 1
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 656
+      }
+    },
+    {
+      "corpus_chars": 4241350,
+      "corpus_sha256": "6ed2995b7ff3076d87036d16868a8f9f92e21be355ae037d8c2f7df5336d7e45",
+      "elapsed_seconds": 5.11,
+      "environment_key": "17d5eb55c0042919e54d650d6aee969971e0db50a1d9b061095ab46b4234de55",
+      "error": null,
+      "image_id": "sha256:edebf9caa05c1ee09a75f05df34295dde3df386a9bd983343c7143831e9bccf9",
+      "library": "sympy",
+      "module": "sympy",
+      "output_bytes": 5972324,
+      "status": "ok",
+      "units": 10307,
+      "version": "1.12",
+      "walk": {
+        "defaults_named_by_type": 9,
+        "docs_cut": 0,
+        "dropped_no_text": 1088,
+        "import_error_count": 15,
+        "import_errors": [
+          [
+            "sympy.galgebra",
+            "ImportError"
+          ],
+          [
+            "sympy.plotting.pygletplot.color_scheme",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.managed_window",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot",
+            "ImportError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_axes",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_camera",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_controller",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_curve",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_mode",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_mode_base",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_modes",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_rotation",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_surface",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_window",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.util",
+            "ModuleNotFoundError"
+          ]
+        ],
+        "kinds": {
+          "class": 1499,
+          "function": 2992,
+          "method": 4252,
+          "module": 741,
+          "property": 823
+        },
+        "library_version": "1.12",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 43,
+          "2": 441,
+          "3": 250,
+          "4": 21
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.9.19",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 10307
+      }
+    },
+    {
+      "corpus_chars": 4692184,
+      "corpus_sha256": "21d5f5b55758fc433b1dfaa4ef38b220456bcc06c8366f5d356a0eb7e0fd602e",
+      "elapsed_seconds": 5.12,
+      "environment_key": "1eee693eabf3ce57d3850dfdec46745245c4841201ca1702a532c879ae2163d6",
+      "error": null,
+      "image_id": "sha256:f91a815035c11de72ee1e059370a6c7f2c23008df4fa8ecec12565ea1afbcc98",
+      "library": "sympy",
+      "module": "sympy",
+      "output_bytes": 6576309,
+      "status": "ok",
+      "units": 11201,
+      "version": "1.13.0",
+      "walk": {
+        "defaults_named_by_type": 10,
+        "docs_cut": 0,
+        "dropped_no_text": 1132,
+        "import_error_count": 15,
+        "import_errors": [
+          [
+            "sympy.galgebra",
+            "ImportError"
+          ],
+          [
+            "sympy.plotting.pygletplot.color_scheme",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.managed_window",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot",
+            "ImportError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_axes",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_camera",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_controller",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_curve",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_mode",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_mode_base",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_modes",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_rotation",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_surface",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_window",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.util",
+            "ModuleNotFoundError"
+          ]
+        ],
+        "kinds": {
+          "class": 1560,
+          "function": 3078,
+          "method": 4759,
+          "module": 775,
+          "property": 1029
+        },
+        "library_version": "1.13.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 43,
+          "2": 454,
+          "3": 269,
+          "4": 25
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.9.19",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 11201
+      }
+    },
+    {
+      "corpus_chars": 2485487,
+      "corpus_sha256": "28bb4b37404ba1a088bf1fc0b4d85cf9787cd2ef6c7e9c47fbc1db4cc033a756",
+      "elapsed_seconds": 1.79,
+      "environment_key": "2365494418aa7ec5d4c05b426cbe0269b847a8641f5a851cabf39082e7acdb48",
+      "error": null,
+      "image_id": "sha256:3a98348efa356ad1d44cc168f74ab8284360558dcdd624c400a23c9bfac9b5c4",
+      "library": "pandas",
+      "module": "pandas",
+      "output_bytes": 3334930,
+      "status": "ok",
+      "units": 3820,
+      "version": "2.0.0",
+      "walk": {
+        "defaults_named_by_type": 1,
+        "docs_cut": 0,
+        "dropped_no_text": 388,
+        "import_error_count": 3,
+        "import_errors": [
+          [
+            "pandas.io.formats.style",
+            "ImportError"
+          ],
+          [
+            "pandas.io.formats.style_render",
+            "ImportError"
+          ],
+          [
+            "pandas.core.arrays.arrow.extension_types",
+            "ModuleNotFoundError"
+          ]
+        ],
+        "kinds": {
+          "attribute": 59,
+          "class": 435,
+          "function": 735,
+          "method": 1928,
+          "module": 220,
+          "property": 443
+        },
+        "library_version": "2.0.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 10,
+          "2": 71,
+          "3": 142,
+          "4": 6
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 3820
+      }
+    },
+    {
+      "corpus_chars": 1654423,
+      "corpus_sha256": "b190da608c05575e132de1a0cd929693546751d984d48b9b4a119554c58b1e14",
+      "elapsed_seconds": 1.73,
+      "environment_key": "3145deb76269ece22567cf5c32189fa711c380714587e17303269e54abb3cbac",
+      "error": null,
+      "image_id": "sha256:452befff8c29078676f4ffc3b25e15bb50a62f979fcd698dda610e2ae8b64b87",
+      "library": "matplotlib",
+      "module": "matplotlib",
+      "output_bytes": 2299038,
+      "status": "ok",
+      "units": 3813,
+      "version": "3.5.0",
+      "walk": {
+        "defaults_named_by_type": 3,
+        "docs_cut": 1,
+        "dropped_no_text": 150,
+        "import_error_count": 25,
+        "import_errors": [
+          [
+            "matplotlib.backends.backend_cairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_gtk3",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_gtk3agg",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_gtk3cairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_gtk4",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_gtk4agg",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_gtk4cairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_macosx",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_nbagg",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.backend_qt",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qt5",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qt5agg",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qt5cairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qtagg",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qtcairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_tkagg",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_tkcairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_webagg",
+            "RuntimeError"
+          ],
+          [
+            "matplotlib.backends.backend_wx",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.backend_wxagg",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.backend_wxcairo",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.qt_compat",
+            "ImportError"
+          ],
+          [
+            "matplotlib.sphinxext.mathmpl",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.sphinxext.plot_directive",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.qt_editor.figureoptions",
+            "ImportError"
+          ]
+        ],
+        "kinds": {
+          "class": 475,
+          "function": 590,
+          "method": 2533,
+          "module": 96,
+          "property": 119
+        },
+        "library_version": "3.5.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 64,
+          "2": 26,
+          "3": 7
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.7.17",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 3813
+      }
+    },
+    {
+      "corpus_chars": 5554417,
+      "corpus_sha256": "b827a42fb51bf1983188a78dcfbd7eb7b8d71a5146ed939e7f97af5c61206ba5",
+      "elapsed_seconds": 40.18,
+      "environment_key": "378c1a98c80c5a03dd867d9623e3736e2ae75ae6a413f7a41c45df7652e8f172",
+      "error": null,
+      "image_id": "sha256:e965f7e4e22842304d9fa84d3f020851a72004cc47b6db5d33e6b03457112445",
+      "library": "plotly",
+      "module": "plotly",
+      "output_bytes": 8763380,
+      "status": "ok",
+      "units": 16750,
+      "version": "4.0.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 1,
+        "dropped_no_text": 43,
+        "import_error_count": 11,
+        "import_errors": [
+          [
+            "plotly.basewidget",
+            "ModuleNotFoundError"
+          ],
+          [
+            "plotly.config",
+            "ImportError"
+          ],
+          [
+            "plotly.dashboard_objs",
+            "ImportError"
+          ],
+          [
+            "plotly.express",
+            "ModuleNotFoundError"
+          ],
+          [
+            "plotly.figure_factory",
+            "ImportError"
+          ],
+          [
+            "plotly.grid_objs",
+            "ImportError"
+          ],
+          [
+            "plotly.matplotlylib",
+            "ModuleNotFoundError"
+          ],
+          [
+            "plotly.plotly",
+            "ImportError"
+          ],
+          [
+            "plotly.presentation_objs",
+            "ImportError"
+          ],
+          [
+            "plotly.session",
+            "ImportError"
+          ],
+          [
+            "plotly.widgets",
+            "ImportError"
+          ]
+        ],
+        "kinds": {
+          "class": 8139,
+          "function": 43,
+          "method": 127,
+          "module": 1067,
+          "property": 7374
+        },
+        "library_version": "4.0.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 18,
+          "2": 91,
+          "3": 455,
+          "4": 330,
+          "5": 145,
+          "6": 27
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.9.19",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 16750
+      }
+    },
+    {
+      "corpus_chars": 1956679,
+      "corpus_sha256": "7e32daa778e7094c90c84a7514d3144db063940f6f3aac54a00ff12ce674023a",
+      "elapsed_seconds": 1.35,
+      "environment_key": "37a0e19eebb6a919ea9a9dce4f4d401f29e6dc278c4d6cf0563439174033e142",
+      "error": null,
+      "image_id": "sha256:bba8ba26d7ea17ab0e973de1c9829266f2917b6b5caf171ab1adc8b2e8eb063f",
+      "library": "numpy",
+      "module": "numpy",
+      "output_bytes": 2378087,
+      "status": "ok",
+      "units": 2400,
+      "version": "1.25.0",
+      "walk": {
+        "defaults_named_by_type": 8,
+        "docs_cut": 0,
+        "dropped_no_text": 72,
+        "import_error_count": 5,
+        "import_errors": [
+          [
+            "numpy.core.cversions",
+            "ModuleNotFoundError"
+          ],
+          [
+            "numpy.core.generate_numpy_api",
+            "ModuleNotFoundError"
+          ],
+          [
+            "numpy.core.setup_common",
+            "FileNotFoundError"
+          ],
+          [
+            "numpy.core.umath_tests",
+            "RuntimeError"
+          ],
+          [
+            "numpy.distutils.msvc9compiler",
+            "ModuleNotFoundError"
+          ]
+        ],
+        "kinds": {
+          "attribute": 85,
+          "class": 189,
+          "function": 1413,
+          "method": 533,
+          "module": 153,
+          "property": 27
+        },
+        "library_version": "1.25.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 20,
+          "2": 96,
+          "3": 36
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 2400
+      }
+    },
+    {
+      "corpus_chars": 47605,
+      "corpus_sha256": "4026b0ee2de7c4f25945bdce45c1af515c0224f07076dab1463d89e8e0e4be51",
+      "elapsed_seconds": 2.26,
+      "environment_key": "3fd2426b38e501f91fa47460115504d82432dc153a450ab6fe137347dedb1a8b",
+      "error": null,
+      "image_id": "sha256:d5e68920b53464edc9fa8628abb97ca1948bd6e008d8f96825f4e163a7d52882",
+      "library": "gradio",
+      "module": "gradio",
+      "output_bytes": 109135,
+      "status": "ok",
+      "units": 404,
+      "version": "2.9.2",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 0,
+        "import_error_count": 0,
+        "import_errors": [],
+        "kinds": {
+          "class": 61,
+          "function": 86,
+          "method": 234,
+          "module": 23
+        },
+        "library_version": "2.9.2",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 22
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 404
+      }
+    },
+    {
+      "corpus_chars": 200047,
+      "corpus_sha256": "74ef02c3f7c1a2043fda416ed9e9050dffe661f3965a7f31a2be272ae8d3648b",
+      "elapsed_seconds": 1.38,
+      "environment_key": "4288a7b1e16875f93342e4fb6999798ba8736608438c83c35ecadac500b76c83",
+      "error": null,
+      "image_id": "sha256:8b8c57650ad68eb4d282bd41bccf249deb3367d744e43aca4c56ca9345ee3dea",
+      "library": "seaborn",
+      "module": "seaborn",
+      "output_bytes": 249851,
+      "status": "ok",
+      "units": 230,
+      "version": "0.12.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 19,
+        "import_error_count": 0,
+        "import_errors": [],
+        "kinds": {
+          "class": 39,
+          "function": 97,
+          "method": 65,
+          "module": 23,
+          "property": 6
+        },
+        "library_version": "0.12.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 16,
+          "2": 7
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 230
+      }
+    },
+    {
+      "corpus_chars": 220526,
+      "corpus_sha256": "99be37a9cc767b23d997510b8bad944c57d7c060f1d557ccb087a3af39c11021",
+      "elapsed_seconds": 0.44,
+      "environment_key": "42b0a3b44357cbd0eb2cfebb4f3f60227e9e3b548740631319fc5072c0d948d8",
+      "error": null,
+      "image_id": "sha256:d131a1a976064f84b18d5c675c6a0d696463ed641a190380a6b61284674b6956",
+      "library": "falcon",
+      "module": "falcon",
+      "output_bytes": 284742,
+      "status": "ok",
+      "units": 355,
+      "version": "2.0.0",
+      "walk": {
+        "defaults_named_by_type": 2,
+        "docs_cut": 0,
+        "dropped_no_text": 107,
+        "import_error_count": 8,
+        "import_errors": [
+          [
+            "falcon.bench.dj.dj.settings",
+            "ModuleNotFoundError"
+          ],
+          [
+            "falcon.bench.dj.dj.urls",
+            "ModuleNotFoundError"
+          ],
+          [
+            "falcon.bench.dj.dj.wsgi",
+            "ModuleNotFoundError"
+          ],
+          [
+            "falcon.bench.dj.hello.apps",
+            "ModuleNotFoundError"
+          ],
+          [
+            "falcon.bench.dj.hello.views",
+            "ModuleNotFoundError"
+          ],
+          [
+            "falcon.bench.nuts.nuts.app",
+            "ModuleNotFoundError"
+          ],
+          [
+            "falcon.bench.nuts.nuts.model",
+            "ModuleNotFoundError"
+          ],
+          [
+            "falcon.bench.nuts.nuts.controllers.root",
+            "ModuleNotFoundError"
+          ]
+        ],
+        "kinds": {
+          "class": 86,
+          "function": 85,
+          "method": 114,
+          "module": 56,
+          "property": 14
+        },
+        "library_version": "2.0.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 24,
+          "2": 27,
+          "3": 12,
+          "4": 4
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 355
+      }
+    },
+    {
+      "corpus_chars": 929679,
+      "corpus_sha256": "02f456eadb2b09fa745e3b16dd3f10554d560e38f5c907cdd2eec338c03bb324",
+      "elapsed_seconds": 2.35,
+      "environment_key": "442c3a740431f527a3810ee9934afc00971739bb0eabf855f36996c8616fdc6b",
+      "error": null,
+      "image_id": "sha256:e6b29dc5fa27ca04f634fd9425c676af0d48ccc65352a4c693dbc04de9c56f52",
+      "library": "nltk",
+      "module": "nltk",
+      "output_bytes": 1502735,
+      "status": "ok",
+      "units": 3626,
+      "version": "3.5",
+      "walk": {
+        "defaults_named_by_type": 3,
+        "docs_cut": 0,
+        "dropped_no_text": 33,
+        "import_error_count": 17,
+        "import_errors": [
+          [
+            "nltk.book",
+            "LookupError"
+          ],
+          [
+            "nltk.app.chartparser_app",
+            "ImportError"
+          ],
+          [
+            "nltk.app.chunkparser_app",
+            "ImportError"
+          ],
+          [
+            "nltk.app.collocations_app",
+            "ImportError"
+          ],
+          [
+            "nltk.app.concordance_app",
+            "ImportError"
+          ],
+          [
+            "nltk.app.nemo_app",
+            "ImportError"
+          ],
+          [
+            "nltk.app.rdparser_app",
+            "ImportError"
+          ],
+          [
+            "nltk.app.srparser_app",
+            "ImportError"
+          ],
+          [
+            "nltk.app.wordfreq_app",
+            "ModuleNotFoundError"
+          ],
+          [
+            "nltk.draw.cfg",
+            "ImportError"
+          ],
+          [
+            "nltk.draw.table",
+            "ImportError"
+          ],
+          [
+            "nltk.draw.tree",
+            "ImportError"
+          ],
+          [
+            "nltk.draw.util",
+            "ImportError"
+          ],
+          [
+            "nltk.tokenize.nist",
+            "LookupError"
+          ],
+          [
+            "nltk.twitter.twitter_demo",
+            "ImportError"
+          ],
+          [
+            "nltk.twitter.twitterclient",
+            "ModuleNotFoundError"
+          ],
+          [
+            "nltk.twitter.util",
+            "ModuleNotFoundError"
+          ]
+        ],
+        "kinds": {
+          "class": 688,
+          "function": 576,
+          "method": 2063,
+          "module": 262,
+          "property": 37
+        },
+        "library_version": "3.5",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 43,
+          "2": 169,
+          "3": 50
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 3626
+      }
+    },
+    {
+      "corpus_chars": 945721,
+      "corpus_sha256": "7244dcd12df556a60cb51ed8a5e41af9861dec2bd4737beba654b2ff0af85991",
+      "elapsed_seconds": 2.31,
+      "environment_key": "45423dafa2449383cbf0bc88beef78fd99ac5bfae064a70e6f4a07a71215991d",
+      "error": null,
+      "image_id": "sha256:14f96808d1c2e30ea2a5db43aacc796f3405f497e3951b3e9601474723d71b31",
+      "library": "nltk",
+      "module": "nltk",
+      "output_bytes": 1517759,
+      "status": "ok",
+      "units": 3611,
+      "version": "3.6.3",
+      "walk": {
+        "defaults_named_by_type": 3,
+        "docs_cut": 0,
+        "dropped_no_text": 33,
+        "import_error_count": 17,
+        "import_errors": [
+          [
+            "nltk.book",
+            "LookupError"
+          ],
+          [
+            "nltk.app.chartparser_app",
+            "ImportError"
+          ],
+          [
+            "nltk.app.chunkparser_app",
+            "ImportError"
+          ],
+          [
+            "nltk.app.collocations_app",
+            "ImportError"
+          ],
+          [
+            "nltk.app.concordance_app",
+            "ImportError"
+          ],
+          [
+            "nltk.app.nemo_app",
+            "ImportError"
+          ],
+          [
+            "nltk.app.rdparser_app",
+            "ImportError"
+          ],
+          [
+            "nltk.app.srparser_app",
+            "ImportError"
+          ],
+          [
+            "nltk.app.wordfreq_app",
+            "ModuleNotFoundError"
+          ],
+          [
+            "nltk.draw.cfg",
+            "ImportError"
+          ],
+          [
+            "nltk.draw.table",
+            "ImportError"
+          ],
+          [
+            "nltk.draw.tree",
+            "ImportError"
+          ],
+          [
+            "nltk.draw.util",
+            "ImportError"
+          ],
+          [
+            "nltk.tokenize.nist",
+            "LookupError"
+          ],
+          [
+            "nltk.twitter.twitter_demo",
+            "ImportError"
+          ],
+          [
+            "nltk.twitter.twitterclient",
+            "ModuleNotFoundError"
+          ],
+          [
+            "nltk.twitter.util",
+            "ModuleNotFoundError"
+          ]
+        ],
+        "kinds": {
+          "class": 693,
+          "function": 568,
+          "method": 2049,
+          "module": 264,
+          "property": 37
+        },
+        "library_version": "3.6.3",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 43,
+          "2": 171,
+          "3": 50
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 3611
+      }
+    },
+    {
+      "corpus_chars": 2416503,
+      "corpus_sha256": "ccef13f2dbff84a4c5cb3711608b6ef0f7fd12e4c4a6e9bdf5eb695554b63c6e",
+      "elapsed_seconds": 2.04,
+      "environment_key": "46498cb58e5bea66ed948ff5f571f7c6a7c0bb81a409cd21ccb995622fdb0ea9",
+      "error": null,
+      "image_id": "sha256:0d1529ac61c17288edc11dbf1aefc3c8d56cd628fa875a4cb1ad10494f9c821f",
+      "library": "pandas",
+      "module": "pandas",
+      "output_bytes": 3232900,
+      "status": "ok",
+      "units": 3835,
+      "version": "1.4.0",
+      "walk": {
+        "defaults_named_by_type": 3,
+        "docs_cut": 0,
+        "dropped_no_text": 375,
+        "import_error_count": 2,
+        "import_errors": [
+          [
+            "pandas.io.formats.style",
+            "ImportError"
+          ],
+          [
+            "pandas.io.formats.style_render",
+            "ImportError"
+          ]
+        ],
+        "kinds": {
+          "attribute": 54,
+          "class": 408,
+          "function": 840,
+          "method": 1889,
+          "module": 208,
+          "property": 436
+        },
+        "library_version": "1.4.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 10,
+          "2": 72,
+          "3": 129,
+          "4": 4
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 3835
+      }
+    },
+    {
+      "corpus_chars": 147162,
+      "corpus_sha256": "9c5cd27b4c32b4f41ccb37bbafba0836713b92ca7c6eee70eb253dc460bd19a1",
+      "elapsed_seconds": 0.51,
+      "environment_key": "46d5f577cbefef2b2cd6935b494b76d8910f317b8817597c03a21a48499ccaaa",
+      "error": null,
+      "image_id": "sha256:c853a4935b84943218ce3d14234623b28c8b7535382dcce47695dde07a1ca25b",
+      "library": "tornado",
+      "module": "tornado",
+      "output_bytes": 206504,
+      "status": "ok",
+      "units": 410,
+      "version": "5.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 7,
+        "import_error_count": 16,
+        "import_errors": [
+          [
+            "tornado.auth",
+            "AttributeError"
+          ],
+          [
+            "tornado.curl_httpclient",
+            "ModuleNotFoundError"
+          ],
+          [
+            "tornado.http1connection",
+            "AttributeError"
+          ],
+          [
+            "tornado.httpclient",
+            "AttributeError"
+          ],
+          [
+            "tornado.httpserver",
+            "AttributeError"
+          ],
+          [
+            "tornado.httputil",
+            "AttributeError"
+          ],
+          [
+            "tornado.routing",
+            "AttributeError"
+          ],
+          [
+            "tornado.simple_httpclient",
+            "AttributeError"
+          ],
+          [
+            "tornado.testing",
+            "AttributeError"
+          ],
+          [
+            "tornado.web",
+            "AttributeError"
+          ],
+          [
+            "tornado.websocket",
+            "AttributeError"
+          ],
+          [
+            "tornado.wsgi",
+            "AttributeError"
+          ],
+          [
+            "tornado.platform.caresresolver",
+            "ModuleNotFoundError"
+          ],
+          [
+            "tornado.platform.kqueue",
+            "AssertionError"
+          ],
+          [
+            "tornado.platform.twisted",
+            "ModuleNotFoundError"
+          ],
+          [
+            "tornado.platform.windows",
+            "AttributeError"
+          ]
+        ],
+        "kinds": {
+          "class": 68,
+          "function": 73,
+          "method": 241,
+          "module": 26,
+          "property": 2
+        },
+        "library_version": "",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 19,
+          "2": 7
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 410
+      }
+    },
+    {
+      "corpus_chars": 71276,
+      "corpus_sha256": "38fee16d1b8ee94090535f3c089418cfac8d1c52e8937643593768341f457459",
+      "elapsed_seconds": 1.37,
+      "environment_key": "54bf1e89cb5778d861ec9da5fc509370b8b53d463ad7cae288f3d5d78b84449e",
+      "error": null,
+      "image_id": "sha256:0ffc17bcd4fab7bbab4c1757ac8326d2a32d2335d159795891f0c648944afb04",
+      "library": "lightgbm",
+      "module": "lightgbm",
+      "output_bytes": 94984,
+      "status": "ok",
+      "units": 126,
+      "version": "3.0.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 0,
+        "import_error_count": 1,
+        "import_errors": [
+          [
+            "lightgbm.lib_lightgbm",
+            "ImportError"
+          ]
+        ],
+        "kinds": {
+          "class": 14,
+          "function": 29,
+          "method": 64,
+          "module": 8,
+          "property": 11
+        },
+        "library_version": "3.0.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 7
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 126
+      }
+    },
+    {
+      "corpus_chars": 2140961,
+      "corpus_sha256": "194ba83ab915f9f31d5c568a1505b55de14530b02d4b64dde574adf122b8cab0",
+      "elapsed_seconds": 1.73,
+      "environment_key": "59711f9705c3756dfd016ef3a27d9561591c5ff6cc16048f896577b39fafde4d",
+      "error": null,
+      "image_id": "sha256:76d504253f4a8be9f316ebc55a7900c44e5d5183bce86a69e0b647e972a5da28",
+      "library": "scikit-learn",
+      "module": "sklearn",
+      "output_bytes": 2472665,
+      "status": "ok",
+      "units": 1456,
+      "version": "1.1.0",
+      "walk": {
+        "defaults_named_by_type": 1,
+        "docs_cut": 0,
+        "dropped_no_text": 23,
+        "import_error_count": 0,
+        "import_errors": [],
+        "kinds": {
+          "class": 284,
+          "function": 406,
+          "method": 624,
+          "module": 64,
+          "property": 78
+        },
+        "library_version": "1.1.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 39,
+          "2": 27
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 1456
+      }
+    },
+    {
+      "corpus_chars": 74283,
+      "corpus_sha256": "8e82809b0c256af6d5c6d9889c62d0657af4846401bf16c98c3145c9e4169e26",
+      "elapsed_seconds": 1.2,
+      "environment_key": "6d5f715d3ff6b6cfc7113e18af7c68964271d134c2c5df8ca2f61a9440582202",
+      "error": null,
+      "image_id": "sha256:e78809fb7f0f90c0206835d7bc47515da241caf485335ee85664f0d443daee80",
+      "library": "mitmproxy",
+      "module": "mitmproxy",
+      "output_bytes": 225537,
+      "status": "ok",
+      "units": 889,
+      "version": "7.0.0",
+      "walk": {
+        "defaults_named_by_type": 8,
+        "docs_cut": 0,
+        "dropped_no_text": 37,
+        "import_error_count": 6,
+        "import_errors": [
+          [
+            "mitmproxy.addons",
+            "ImportError"
+          ],
+          [
+            "mitmproxy.platform.windows",
+            "ModuleNotFoundError"
+          ],
+          [
+            "mitmproxy.tools.console",
+            "ImportError"
+          ],
+          [
+            "mitmproxy.tools.dump",
+            "ImportError"
+          ],
+          [
+            "mitmproxy.tools.web",
+            "ImportError"
+          ],
+          [
+            "mitmproxy.contrib.urwid.win32",
+            "ImportError"
+          ]
+        ],
+        "kinds": {
+          "class": 233,
+          "function": 195,
+          "method": 303,
+          "module": 113,
+          "property": 45
+        },
+        "library_version": "",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 32,
+          "2": 58,
+          "3": 31,
+          "4": 2
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 889
+      }
+    },
+    {
+      "corpus_chars": 1406289,
+      "corpus_sha256": "4058fb27fbadde4c2d91bad11a4a9ba4b92c14a8044f7640e3095b61ee65619f",
+      "elapsed_seconds": 0.56,
+      "environment_key": "7024d47b8ec4fe25dd4abd1570b1b350f31ff29fb3b1352c1bf37177ba6758b6",
+      "error": null,
+      "image_id": "sha256:4fb64b08d44435a6eddae0cc91bb03978f2f0b0315b6c16bf639f6a840be1527",
+      "library": "networkx",
+      "module": "networkx",
+      "output_bytes": 1727961,
+      "status": "ok",
+      "units": 1487,
+      "version": "2.7",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 3,
+        "import_error_count": 0,
+        "import_errors": [],
+        "kinds": {
+          "class": 89,
+          "function": 892,
+          "method": 203,
+          "module": 279,
+          "property": 24
+        },
+        "library_version": "2.7",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 13,
+          "2": 141,
+          "3": 125
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 1487
+      }
+    },
+    {
+      "corpus_chars": 1192136,
+      "corpus_sha256": "1a0c8901d0b6fa843cbf89fc5edb2bab0e4a8d99f944b5f283e14e2f537ea510",
+      "elapsed_seconds": 0.54,
+      "environment_key": "72d2d82bdc6c3760601dfc29296c9bb71240acaa7a826d48255a60f605274de8",
+      "error": null,
+      "image_id": "sha256:26f99005f81b655f39b90b0755123193f29541ede8e444ad0d2c191d48a3ee34",
+      "library": "networkx",
+      "module": "networkx",
+      "output_bytes": 1487988,
+      "status": "ok",
+      "units": 1403,
+      "version": "2.4",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 3,
+        "import_error_count": 0,
+        "import_errors": [],
+        "kinds": {
+          "class": 85,
+          "function": 831,
+          "method": 196,
+          "module": 267,
+          "property": 24
+        },
+        "library_version": "2.4",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 14,
+          "2": 134,
+          "3": 118
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 1403
+      }
+    },
+    {
+      "corpus_chars": 70239,
+      "corpus_sha256": "46bfc03a4d20d419ad58df5d1038b70587910c6d1c71da3baf2b0f6e1e6330bb",
+      "elapsed_seconds": 0.53,
+      "environment_key": "758c260ae8edfbb4352986bb64ee6404ea022dedcafc7d9d07c5255f8b46b199",
+      "error": null,
+      "image_id": "sha256:1c0ea2ef8d3ea5ab6efc31c64b8ad7fd0623edce57d0c958a58dd50ea722acc4",
+      "library": "pytest",
+      "module": "pytest",
+      "output_bytes": 128297,
+      "status": "ok",
+      "units": 361,
+      "version": "7.2.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 10,
+        "import_error_count": 0,
+        "import_errors": [],
+        "kinds": {
+          "class": 54,
+          "function": 17,
+          "method": 240,
+          "module": 1,
+          "property": 49
+        },
+        "library_version": "7.2.0",
+        "modules_by_depth": {
+          "0": 1
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 361
+      }
+    },
+    {
+      "corpus_chars": 83816,
+      "corpus_sha256": "460587b817d71ab779575a69ff9550fc8b09d3bdd935aa69aebc12172238ce9a",
+      "elapsed_seconds": 1.0,
+      "environment_key": "762299bfc06a29d7bae8673af3caca9b4044cee837b464e1e727d3b8021f2245",
+      "error": null,
+      "image_id": "sha256:d4dc28a61b1eafc23d2589e4c4e64c0df72deeaed5707d2a90aa4e0cb24417e1",
+      "library": "kymatio",
+      "module": "kymatio",
+      "output_bytes": 120347,
+      "status": "ok",
+      "units": 193,
+      "version": "0.3.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 4,
+        "import_error_count": 26,
+        "import_errors": [
+          [
+            "kymatio.keras",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.sklearn",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.tensorflow",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.backend.jax_backend",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.backend.tensorflow_backend",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.backend.torch_skcuda_backend",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.frontend.keras_frontend",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.frontend.sklearn_frontend",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.frontend.tensorflow_frontend",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.scattering1d.backend.jax_backend",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.scattering1d.backend.tensorflow_backend",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.scattering1d.backend.torch_skcuda_backend",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.scattering1d.frontend.keras_frontend",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.scattering1d.frontend.sklearn_frontend",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.scattering1d.frontend.tensorflow_frontend",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.scattering2d.backend.jax_backend",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.scattering2d.backend.tensorflow_backend",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.scattering2d.backend.torch_skcuda_backend",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.scattering2d.frontend.keras_frontend",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.scattering2d.frontend.sklearn_frontend",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.scattering2d.frontend.tensorflow_frontend",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.scattering3d.backend.jax_backend",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.scattering3d.backend.tensorflow_backend",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.scattering3d.backend.torch_skcuda_backend",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.scattering3d.frontend.sklearn_frontend",
+            "ModuleNotFoundError"
+          ],
+          [
+            "kymatio.scattering3d.frontend.tensorflow_frontend",
+            "ModuleNotFoundError"
+          ]
+        ],
+        "kinds": {
+          "class": 31,
+          "function": 31,
+          "method": 84,
+          "module": 47
+        },
+        "library_version": "0.3.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 11,
+          "2": 22,
+          "3": 24
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.7.17",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 193
+      }
+    },
+    {
+      "corpus_chars": 210101,
+      "corpus_sha256": "f1eb091d409871876134dd831a0e7955bd7305dfa0567342a0df9a1f53c35a63",
+      "elapsed_seconds": 1.35,
+      "environment_key": "7964e749f65542b850ff32504a70d2a96eb7d2846c37036a28929eaecc35e23c",
+      "error": null,
+      "image_id": "sha256:f57b4e9813e83938028265de78dfe4995bcfe1a1096fd08dd98e1a81d14db7da",
+      "library": "seaborn",
+      "module": "seaborn",
+      "output_bytes": 262884,
+      "status": "ok",
+      "units": 238,
+      "version": "0.13.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 19,
+        "import_error_count": 0,
+        "import_errors": [],
+        "kinds": {
+          "class": 45,
+          "function": 97,
+          "method": 67,
+          "module": 23,
+          "property": 6
+        },
+        "library_version": "0.13.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 16,
+          "2": 7
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 238
+      }
+    },
+    {
+      "corpus_chars": 2279810,
+      "corpus_sha256": "2747c573d96d0fd3db8c9dfb41a374ecdecdc8abdd367aeed8ce97efd8ccc214",
+      "elapsed_seconds": 1.71,
+      "environment_key": "7be31c41a72458085cc62298e4e2baaac50d633eb1f3f144ab9c516243620413",
+      "error": null,
+      "image_id": "sha256:68585583d79237ca25e67eab068c952d0e745dadce24d5ff616e6318ef192e73",
+      "library": "scikit-learn",
+      "module": "sklearn",
+      "output_bytes": 2632351,
+      "status": "ok",
+      "units": 1514,
+      "version": "1.3.0",
+      "walk": {
+        "defaults_named_by_type": 2,
+        "docs_cut": 0,
+        "dropped_no_text": 28,
+        "import_error_count": 0,
+        "import_errors": [],
+        "kinds": {
+          "class": 303,
+          "function": 419,
+          "method": 666,
+          "module": 67,
+          "property": 59
+        },
+        "library_version": "1.3.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 39,
+          "2": 30
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 1514
+      }
+    },
+    {
+      "corpus_chars": 110117,
+      "corpus_sha256": "a60d29a92771994fe9b3da0b3f4bde730fd0871fe96df91adf418b4afc806231",
+      "elapsed_seconds": 0.83,
+      "environment_key": "80c6fee568833f706bb578b8c77e6ac9f2ce6e2b93ad781989e92e13d5a930cd",
+      "error": null,
+      "image_id": "sha256:313a124e142d31462211e69d2c814a0f7db99a240ab172dabb25e6bada68a7aa",
+      "library": "lightgbm",
+      "module": "lightgbm",
+      "output_bytes": 171546,
+      "status": "ok",
+      "units": 128,
+      "version": "4.3.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 0,
+        "import_error_count": 0,
+        "import_errors": [],
+        "kinds": {
+          "class": 14,
+          "function": 12,
+          "method": 79,
+          "module": 9,
+          "property": 14
+        },
+        "library_version": "4.3.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 8
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 128
+      }
+    },
+    {
+      "corpus_chars": 4086709,
+      "corpus_sha256": "57ffa8119ec014df31506afc35370e72571f4b3ac866a8899f8721b568114a5b",
+      "elapsed_seconds": 6.59,
+      "environment_key": "84400d080dadf9f6e6910482bf2cd949efc01635de4c7e116e531691617108e2",
+      "error": null,
+      "image_id": "sha256:69bf7f7e981b93046e3a1ed1224d8910767d105bddfac5a1eaceb37d50d12e37",
+      "library": "sympy",
+      "module": "sympy",
+      "output_bytes": 7192505,
+      "status": "ok",
+      "units": 17873,
+      "version": "1.10",
+      "walk": {
+        "defaults_named_by_type": 9,
+        "docs_cut": 0,
+        "dropped_no_text": 1094,
+        "import_error_count": 17,
+        "import_errors": [
+          [
+            "sympy.galgebra",
+            "ImportError"
+          ],
+          [
+            "sympy.testing.benchmarking",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.utilities.benchmarking",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.color_scheme",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.managed_window",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot",
+            "ImportError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_axes",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_camera",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_controller",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_curve",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_mode",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_mode_base",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_modes",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_rotation",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_surface",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_window",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.util",
+            "ModuleNotFoundError"
+          ]
+        ],
+        "kinds": {
+          "class": 1460,
+          "function": 10751,
+          "method": 4125,
+          "module": 756,
+          "property": 781
+        },
+        "library_version": "1.10",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 43,
+          "2": 440,
+          "3": 252,
+          "4": 37
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.9.19",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 17873
+      }
+    },
+    {
+      "corpus_chars": 251138,
+      "corpus_sha256": "e1e45e6eb86b77a0b59f28bf1d3c6a705cef171c64ff14dc6f01d45f6aa525b5",
+      "elapsed_seconds": 3.72,
+      "environment_key": "8d1310aa677918901d3fc31b16841db78a136543c4931e49380d79c69c0ecc69",
+      "error": null,
+      "image_id": "sha256:741830990119a514751b396de04c085180194d9979696acdbd0976cdc1dabb9e",
+      "library": "spacy",
+      "module": "spacy",
+      "output_bytes": 656022,
+      "status": "ok",
+      "units": 1934,
+      "version": "3.5.0",
+      "walk": {
+        "defaults_named_by_type": 84,
+        "docs_cut": 0,
+        "dropped_no_text": 114,
+        "import_error_count": 0,
+        "import_errors": [],
+        "kinds": {
+          "attribute": 206,
+          "class": 202,
+          "function": 565,
+          "method": 423,
+          "module": 501,
+          "property": 37
+        },
+        "library_version": "3.5.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 30,
+          "2": 158,
+          "3": 314
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 1934
+      }
+    },
+    {
+      "corpus_chars": 1463742,
+      "corpus_sha256": "8c5bfdbe09c39696ca0f838c223fb4eb9bfc7246154d077c4835d3a925cb037d",
+      "elapsed_seconds": 2.25,
+      "environment_key": "90669a1929451c5b04ebfed8c1efe773fea5ddf380af9e7b9bc061bfe9f780c3",
+      "error": null,
+      "image_id": "sha256:9f0a34d3e44bd6e18e52bde48f7a13c6ca3e2ede2441ce4197c63e5ef60b25f6",
+      "library": "matplotlib",
+      "module": "matplotlib",
+      "output_bytes": 2044356,
+      "status": "ok",
+      "units": 3736,
+      "version": "3.4.0",
+      "walk": {
+        "defaults_named_by_type": 3,
+        "docs_cut": 1,
+        "dropped_no_text": 140,
+        "import_error_count": 24,
+        "import_errors": [
+          [
+            "matplotlib.backends.backend_cairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_gtk3",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_gtk3agg",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_gtk3cairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_macosx",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_nbagg",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.backend_qt4",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qt4agg",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qt4cairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qt5",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qt5agg",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qt5cairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_tkagg",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_tkcairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_webagg",
+            "RuntimeError"
+          ],
+          [
+            "matplotlib.backends.backend_webagg_core",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.backend_wx",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.backend_wxagg",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.backend_wxcairo",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.qt_compat",
+            "ImportError"
+          ],
+          [
+            "matplotlib.sphinxext.mathmpl",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.sphinxext.plot_directive",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.qt_editor.figureoptions",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.qt_editor.formsubplottool",
+            "ImportError"
+          ]
+        ],
+        "kinds": {
+          "class": 478,
+          "function": 614,
+          "method": 2442,
+          "module": 96,
+          "property": 106
+        },
+        "library_version": "3.4.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 66,
+          "2": 25,
+          "3": 7
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 3736
+      }
+    },
+    {
+      "corpus_chars": 1487382,
+      "corpus_sha256": "0e5a113bc4223c7b1d233345b873debf57bdd3a3bf6cf19c53d465e665a1b2ce",
+      "elapsed_seconds": 1.27,
+      "environment_key": "93495ee1ad01eb6a5ae5e0d5cea0e15e2ebe73547ec2d49b0beb80288a23fc0e",
+      "error": null,
+      "image_id": "sha256:649881f977785d7fd9479172573416860b43918cde1137c38509eb3175537351",
+      "library": "matplotlib",
+      "module": "matplotlib",
+      "output_bytes": 2075833,
+      "status": "ok",
+      "units": 3805,
+      "version": "3.2.0",
+      "walk": {
+        "defaults_named_by_type": 3,
+        "docs_cut": 1,
+        "dropped_no_text": 103,
+        "import_error_count": 25,
+        "import_errors": [
+          [
+            "matplotlib.backends.backend_cairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_gtk3",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_gtk3agg",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_gtk3cairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_macosx",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_nbagg",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.backend_qt4",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qt4agg",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qt4cairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qt5",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qt5agg",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qt5cairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_tkagg",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_tkcairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_webagg",
+            "RuntimeError"
+          ],
+          [
+            "matplotlib.backends.backend_webagg_core",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.backend_wx",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.backend_wxagg",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.backend_wxcairo",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.qt_compat",
+            "ImportError"
+          ],
+          [
+            "matplotlib.sphinxext.mathmpl",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.sphinxext.plot_directive",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.qt_editor.figureoptions",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.qt_editor.formlayout",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.qt_editor.formsubplottool",
+            "ImportError"
+          ]
+        ],
+        "kinds": {
+          "class": 510,
+          "function": 651,
+          "method": 2451,
+          "module": 96,
+          "property": 97
+        },
+        "library_version": "3.2.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 66,
+          "2": 25,
+          "3": 7
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.7.17",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 3805
+      }
+    },
+    {
+      "corpus_chars": 1840907,
+      "corpus_sha256": "6cd4f680154e53ce0a889cd5149d47c37db451343fb95ef60b9648226186a9a7",
+      "elapsed_seconds": 1.14,
+      "environment_key": "93fa01c2b2a7321ad2cb112b7b19d82cafac08454b501597601c0dc26bd3a658",
+      "error": null,
+      "image_id": "sha256:c0b90869f578b19d5d20b69aa856d2b9f5431710e5596c659cc19ac28d86ae90",
+      "library": "numpy",
+      "module": "numpy",
+      "output_bytes": 2227887,
+      "status": "ok",
+      "units": 2212,
+      "version": "1.21.0",
+      "walk": {
+        "defaults_named_by_type": 25,
+        "docs_cut": 0,
+        "dropped_no_text": 73,
+        "import_error_count": 3,
+        "import_errors": [
+          [
+            "numpy.core.cversions",
+            "ModuleNotFoundError"
+          ],
+          [
+            "numpy.core.generate_numpy_api",
+            "ModuleNotFoundError"
+          ],
+          [
+            "numpy.distutils.msvc9compiler",
+            "ModuleNotFoundError"
+          ]
+        ],
+        "kinds": {
+          "attribute": 84,
+          "class": 159,
+          "function": 1278,
+          "method": 515,
+          "module": 151,
+          "property": 25
+        },
+        "library_version": "1.21.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 18,
+          "2": 97,
+          "3": 35
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 2212
+      }
+    },
+    {
+      "corpus_chars": 1419931,
+      "corpus_sha256": "9ea9e4e141f7b39b07daa1d1bcb90dc6150b251310f4dd72c5ee5dd654ad43dc",
+      "elapsed_seconds": 0.58,
+      "environment_key": "9d859d9752def38237a0aaaa731d5ff5dedb388c273eef9a510c6ae36f6646a7",
+      "error": null,
+      "image_id": "sha256:7531938a03885ff5aa66843ed37868125fc8123315d53171dc412cffb048de66",
+      "library": "networkx",
+      "module": "networkx",
+      "output_bytes": 1742287,
+      "status": "ok",
+      "units": 1489,
+      "version": "2.8",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 3,
+        "import_error_count": 0,
+        "import_errors": [],
+        "kinds": {
+          "class": 89,
+          "function": 893,
+          "method": 203,
+          "module": 280,
+          "property": 24
+        },
+        "library_version": "2.8",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 13,
+          "2": 142,
+          "3": 125
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 1489
+      }
+    },
+    {
+      "corpus_chars": 71276,
+      "corpus_sha256": "38fee16d1b8ee94090535f3c089418cfac8d1c52e8937643593768341f457459",
+      "elapsed_seconds": 1.33,
+      "environment_key": "a0f82bf3c3b361bc92641f8511d4c69063e16f756a395637642cd1026301ed67",
+      "error": null,
+      "image_id": "sha256:0959ba9cb29bc37f131ebaf2a768167604ea742d3c92a25a1ece76a29f61d42b",
+      "library": "lightgbm",
+      "module": "lightgbm",
+      "output_bytes": 94984,
+      "status": "ok",
+      "units": 126,
+      "version": "3.0.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 0,
+        "import_error_count": 1,
+        "import_errors": [
+          [
+            "lightgbm.lib_lightgbm",
+            "ImportError"
+          ]
+        ],
+        "kinds": {
+          "class": 14,
+          "function": 29,
+          "method": 64,
+          "module": 8,
+          "property": 11
+        },
+        "library_version": "3.0.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 7
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 126
+      }
+    },
+    {
+      "corpus_chars": 1229217,
+      "corpus_sha256": "0dc7b5a0df4db1af5e4164a49335a67ca4520c0335a313ba8cf888e9a45a637d",
+      "elapsed_seconds": 0.56,
+      "environment_key": "a3360abac3ea41a76c74dbe0d672a959c9e092133b267e6c910f8ebf021a97d5",
+      "error": null,
+      "image_id": "sha256:8612673e688ee1c8b349c5abc9fd56460c279b190bd6035ca29ee9ca6e0a1f8c",
+      "library": "networkx",
+      "module": "networkx",
+      "output_bytes": 1535218,
+      "status": "ok",
+      "units": 1441,
+      "version": "2.5",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 3,
+        "import_error_count": 0,
+        "import_errors": [],
+        "kinds": {
+          "class": 85,
+          "function": 859,
+          "method": 198,
+          "module": 275,
+          "property": 24
+        },
+        "library_version": "2.5",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 14,
+          "2": 139,
+          "3": 122
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 1441
+      }
+    },
+    {
+      "corpus_chars": 8809,
+      "corpus_sha256": "25e54bf96714591f549a93babd51617272ebdc62c971728064c3818bde1fdea9",
+      "elapsed_seconds": 0.26,
+      "environment_key": "a599cac0ac992c98d1e68df23da39abfe46f6f4a0f90ded011f868d97fb42c78",
+      "error": null,
+      "image_id": "sha256:3c088b8f462b1a67a0e86486a0a2ed1d625a612ea6ff31b7699fffd9d6f461b4",
+      "library": "tqdm",
+      "module": "tqdm",
+      "output_bytes": 14403,
+      "status": "ok",
+      "units": 46,
+      "version": "4.29.0",
+      "walk": {
+        "defaults_named_by_type": 1,
+        "docs_cut": 0,
+        "dropped_no_text": 0,
+        "import_error_count": 0,
+        "import_errors": [],
+        "kinds": {
+          "class": 10,
+          "function": 6,
+          "method": 27,
+          "module": 3
+        },
+        "library_version": "4.29.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 2
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.7.17",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 46
+      }
+    },
+    {
+      "corpus_chars": 155194,
+      "corpus_sha256": "529cc29e92ee224d63d61824ca48cf8ec0806bc2b7fc54767b436f668ce69136",
+      "elapsed_seconds": 0.66,
+      "environment_key": "a6e10bbb863d5bb6fd36d874b070daf44994a3ba362563d3478b493bbc01b374",
+      "error": null,
+      "image_id": "sha256:3d0c9da7a46d6fc4677a88391df1483629f1bdff4cd241547ca3929c2e40fc99",
+      "library": "pillow",
+      "module": "PIL",
+      "output_bytes": 263672,
+      "status": "ok",
+      "units": 806,
+      "version": "7.1.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 36,
+        "import_error_count": 4,
+        "import_errors": [
+          [
+            "PIL.FpxImagePlugin",
+            "ModuleNotFoundError"
+          ],
+          [
+            "PIL.ImageTk",
+            "ImportError"
+          ],
+          [
+            "PIL.MicImagePlugin",
+            "ModuleNotFoundError"
+          ],
+          [
+            "PIL.PyAccess",
+            "ModuleNotFoundError"
+          ]
+        ],
+        "kinds": {
+          "class": 153,
+          "function": 202,
+          "method": 367,
+          "module": 83,
+          "property": 1
+        },
+        "library_version": "7.1.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 82
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.7.17",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 806
+      }
+    },
+    {
+      "corpus_chars": 7381220,
+      "corpus_sha256": "27886faeff89652b610f42fbad42e93095a3760047603bb2e235a7358cae02bb",
+      "elapsed_seconds": 6.36,
+      "environment_key": "a8250291967880f7046ad945e11fc2a93bd4a616ea93aab3b4496fad01eab570",
+      "error": null,
+      "image_id": "sha256:16f88c1fc0dd5bed41e5e45c9898dee9047f0b243aab6ad31d370c583eda28a5",
+      "library": "plotly",
+      "module": "plotly",
+      "output_bytes": 11709660,
+      "status": "ok",
+      "units": 21310,
+      "version": "5.10.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 3,
+        "dropped_no_text": 49,
+        "import_error_count": 11,
+        "import_errors": [
+          [
+            "plotly.basewidget",
+            "ModuleNotFoundError"
+          ],
+          [
+            "plotly.config",
+            "ImportError"
+          ],
+          [
+            "plotly.dashboard_objs",
+            "ImportError"
+          ],
+          [
+            "plotly.express",
+            "ImportError"
+          ],
+          [
+            "plotly.figure_factory",
+            "ImportError"
+          ],
+          [
+            "plotly.grid_objs",
+            "ImportError"
+          ],
+          [
+            "plotly.matplotlylib",
+            "ModuleNotFoundError"
+          ],
+          [
+            "plotly.plotly",
+            "ImportError"
+          ],
+          [
+            "plotly.presentation_objs",
+            "ImportError"
+          ],
+          [
+            "plotly.session",
+            "ImportError"
+          ],
+          [
+            "plotly.widgets",
+            "ImportError"
+          ]
+        ],
+        "kinds": {
+          "class": 10340,
+          "function": 55,
+          "method": 169,
+          "module": 1403,
+          "property": 9343
+        },
+        "library_version": "5.10.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 21,
+          "2": 105,
+          "3": 630,
+          "4": 444,
+          "5": 171,
+          "6": 31
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.9.19",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 21310
+      }
+    },
+    {
+      "corpus_chars": 110117,
+      "corpus_sha256": "a60d29a92771994fe9b3da0b3f4bde730fd0871fe96df91adf418b4afc806231",
+      "elapsed_seconds": 0.92,
+      "environment_key": "b862952af0d4195412388ec1ea18fdddc2e7f1db86dc5c9e71613dc8980932c4",
+      "error": null,
+      "image_id": "sha256:72b9b481ec301edccd679ea3ff42c985545afac7b5ba7b8970966fb6836df016",
+      "library": "lightgbm",
+      "module": "lightgbm",
+      "output_bytes": 171546,
+      "status": "ok",
+      "units": 128,
+      "version": "4.3.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 0,
+        "import_error_count": 0,
+        "import_errors": [],
+        "kinds": {
+          "class": 14,
+          "function": 12,
+          "method": 79,
+          "module": 9,
+          "property": 14
+        },
+        "library_version": "4.3.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 8
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 128
+      }
+    },
+    {
+      "corpus_chars": 4003341,
+      "corpus_sha256": "21af3163825d9ca21adebd66866894b378d9f65310f7b7ad306833d40bcf24fc",
+      "elapsed_seconds": 7.22,
+      "environment_key": "bce345f7e8754d69c2ee79d9913dae5edd99f972dd430e2aea244022f2c04f4a",
+      "error": null,
+      "image_id": "sha256:6f188bd7867d1280dd2da7b1e99999d79894a501a9ce794b4081f1f18ac0f86b",
+      "library": "sympy",
+      "module": "sympy",
+      "output_bytes": 7075553,
+      "status": "ok",
+      "units": 17725,
+      "version": "1.9",
+      "walk": {
+        "defaults_named_by_type": 10,
+        "docs_cut": 0,
+        "dropped_no_text": 1086,
+        "import_error_count": 17,
+        "import_errors": [
+          [
+            "sympy.galgebra",
+            "ImportError"
+          ],
+          [
+            "sympy.testing.benchmarking",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.utilities.benchmarking",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.color_scheme",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.managed_window",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot",
+            "ImportError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_axes",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_camera",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_controller",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_curve",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_mode",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_mode_base",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_modes",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_rotation",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_surface",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_window",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.util",
+            "ModuleNotFoundError"
+          ]
+        ],
+        "kinds": {
+          "class": 1434,
+          "function": 10754,
+          "method": 4027,
+          "module": 746,
+          "property": 764
+        },
+        "library_version": "1.9",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 43,
+          "2": 439,
+          "3": 244,
+          "4": 37
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.9.19",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 17725
+      }
+    },
+    {
+      "corpus_chars": 4126976,
+      "corpus_sha256": "048d2ff211087de848b6447fa2a6cc8e1ca3a1a91887c7195315d705c01f72ab",
+      "elapsed_seconds": 7.1,
+      "environment_key": "c137f2b7358695b41ca49801775c81e853832d38f215eeb6e7796369671d2d2c",
+      "error": null,
+      "image_id": "sha256:0d279286890d708ba4f424308111cdbdc1f61197c72aed88a825022ab3cfe711",
+      "library": "sympy",
+      "module": "sympy",
+      "output_bytes": 7251821,
+      "status": "ok",
+      "units": 17956,
+      "version": "1.11",
+      "walk": {
+        "defaults_named_by_type": 9,
+        "docs_cut": 0,
+        "dropped_no_text": 1088,
+        "import_error_count": 17,
+        "import_errors": [
+          [
+            "sympy.galgebra",
+            "ImportError"
+          ],
+          [
+            "sympy.testing.benchmarking",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.utilities.benchmarking",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.color_scheme",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.managed_window",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot",
+            "ImportError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_axes",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_camera",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_controller",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_curve",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_mode",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_mode_base",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_modes",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_rotation",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_surface",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_window",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.util",
+            "ModuleNotFoundError"
+          ]
+        ],
+        "kinds": {
+          "class": 1480,
+          "function": 10764,
+          "method": 4158,
+          "module": 755,
+          "property": 799
+        },
+        "library_version": "1.11",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 43,
+          "2": 437,
+          "3": 253,
+          "4": 38
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.9.19",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 17956
+      }
+    },
+    {
+      "corpus_chars": 130322,
+      "corpus_sha256": "25cb4ec8f69bfb046df96e8eb96c55714368d95385b7ff8cdf1e6049572575f7",
+      "elapsed_seconds": 1.91,
+      "environment_key": "c45f2b81811ff376b3a57cdb570933a012ea14abe7f99e6814050f4607310d3a",
+      "error": null,
+      "image_id": "sha256:7de47defe4d087c0a3d20001f935e6ad0ffe6cc7c5af0f099f589cebf7e5abc0",
+      "library": "mitmproxy",
+      "module": "mitmproxy",
+      "output_bytes": 495325,
+      "status": "ok",
+      "units": 2141,
+      "version": "9.0.1",
+      "walk": {
+        "defaults_named_by_type": 10,
+        "docs_cut": 0,
+        "dropped_no_text": 63,
+        "import_error_count": 3,
+        "import_errors": [
+          [
+            "mitmproxy.contentviews.http3",
+            "ModuleNotFoundError"
+          ],
+          [
+            "mitmproxy.platform.windows",
+            "ModuleNotFoundError"
+          ],
+          [
+            "mitmproxy.contrib.urwid.win32",
+            "ImportError"
+          ]
+        ],
+        "kinds": {
+          "class": 479,
+          "function": 315,
+          "method": 1079,
+          "module": 211,
+          "property": 57
+        },
+        "library_version": "",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 35,
+          "2": 113,
+          "3": 68,
+          "4": 9
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 2141
+      }
+    },
+    {
+      "corpus_chars": 970559,
+      "corpus_sha256": "3eec0747daaf3291d2c4da7085f229ec3083a0b4f038748664abb8e65f5b483b",
+      "elapsed_seconds": 2.25,
+      "environment_key": "c60967ed48a7a14113bba76b6b3ca0b32f59fe49f51645a471e57d9f7887edaa",
+      "error": null,
+      "image_id": "sha256:8f25b7d3ce31639fd5a991f6afa63bcdd85f833662299736bc1f45e6d993b7d7",
+      "library": "nltk",
+      "module": "nltk",
+      "output_bytes": 1549553,
+      "status": "ok",
+      "units": 3644,
+      "version": "3.7",
+      "walk": {
+        "defaults_named_by_type": 3,
+        "docs_cut": 0,
+        "dropped_no_text": 33,
+        "import_error_count": 17,
+        "import_errors": [
+          [
+            "nltk.book",
+            "LookupError"
+          ],
+          [
+            "nltk.app.chartparser_app",
+            "ImportError"
+          ],
+          [
+            "nltk.app.chunkparser_app",
+            "ImportError"
+          ],
+          [
+            "nltk.app.collocations_app",
+            "ImportError"
+          ],
+          [
+            "nltk.app.concordance_app",
+            "ImportError"
+          ],
+          [
+            "nltk.app.nemo_app",
+            "ImportError"
+          ],
+          [
+            "nltk.app.rdparser_app",
+            "ImportError"
+          ],
+          [
+            "nltk.app.srparser_app",
+            "ImportError"
+          ],
+          [
+            "nltk.app.wordfreq_app",
+            "ModuleNotFoundError"
+          ],
+          [
+            "nltk.draw.cfg",
+            "ImportError"
+          ],
+          [
+            "nltk.draw.table",
+            "ImportError"
+          ],
+          [
+            "nltk.draw.tree",
+            "ImportError"
+          ],
+          [
+            "nltk.draw.util",
+            "ImportError"
+          ],
+          [
+            "nltk.tokenize.nist",
+            "LookupError"
+          ],
+          [
+            "nltk.twitter.twitter_demo",
+            "ImportError"
+          ],
+          [
+            "nltk.twitter.twitterclient",
+            "ModuleNotFoundError"
+          ],
+          [
+            "nltk.twitter.util",
+            "ModuleNotFoundError"
+          ]
+        ],
+        "kinds": {
+          "class": 694,
+          "function": 571,
+          "method": 2069,
+          "module": 271,
+          "property": 39
+        },
+        "library_version": "3.7",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 43,
+          "2": 178,
+          "3": 50
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 3644
+      }
+    },
+    {
+      "corpus_chars": 2528799,
+      "corpus_sha256": "b371c2604dae5ea64473b79e87d8fa56c7b995dcfce6f7ae56f1fcdcc2d4572b",
+      "elapsed_seconds": 1.93,
+      "environment_key": "c6b6613c66db51dd0c0b0ad446c89a8e54c2b3e43a957a26e1598bc8e8836a8f",
+      "error": null,
+      "image_id": "sha256:9713ec1e2573fb7c11d60f08236da511db27c61b8f25be467970bb2cc5b7fec2",
+      "library": "pandas",
+      "module": "pandas",
+      "output_bytes": 3394922,
+      "status": "ok",
+      "units": 3953,
+      "version": "1.5.1",
+      "walk": {
+        "defaults_named_by_type": 2,
+        "docs_cut": 0,
+        "dropped_no_text": 359,
+        "import_error_count": 3,
+        "import_errors": [
+          [
+            "pandas.io.formats.style",
+            "ImportError"
+          ],
+          [
+            "pandas.io.formats.style_render",
+            "ImportError"
+          ],
+          [
+            "pandas.core.arrays.arrow.extension_types",
+            "ModuleNotFoundError"
+          ]
+        ],
+        "kinds": {
+          "attribute": 61,
+          "class": 440,
+          "function": 845,
+          "method": 1914,
+          "module": 220,
+          "property": 473
+        },
+        "library_version": "1.5.1",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 10,
+          "2": 74,
+          "3": 138,
+          "4": 6
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 3953
+      }
+    },
+    {
+      "corpus_chars": 252547,
+      "corpus_sha256": "cc3754a1f6b7f32eaa0627be92e1acb7cd4459dbe70b9d19095273be0db7e427",
+      "elapsed_seconds": 0.61,
+      "environment_key": "c9bbb7f375bcff73ace9003996b70051db6672be080358f840460237877a6ca3",
+      "error": null,
+      "image_id": "sha256:6b2eee9e5ea05b04aca4fc2629155eedf7d9c21abf9f169a38f8d531062c01d7",
+      "library": "tornado",
+      "module": "tornado",
+      "output_bytes": 379547,
+      "status": "ok",
+      "units": 691,
+      "version": "6.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 16,
+        "import_error_count": 4,
+        "import_errors": [
+          [
+            "tornado.curl_httpclient",
+            "ModuleNotFoundError"
+          ],
+          [
+            "tornado.platform.caresresolver",
+            "ModuleNotFoundError"
+          ],
+          [
+            "tornado.platform.twisted",
+            "ModuleNotFoundError"
+          ],
+          [
+            "tornado.platform.windows",
+            "AttributeError"
+          ]
+        ],
+        "kinds": {
+          "class": 114,
+          "function": 92,
+          "method": 439,
+          "module": 33,
+          "property": 13
+        },
+        "library_version": "",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 29,
+          "2": 4
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 691
+      }
+    },
+    {
+      "corpus_chars": 2226168,
+      "corpus_sha256": "df83c2d2ebdd1982addab5f562c06503d5ac1106a11be5ea32d7dbd99a8a7643",
+      "elapsed_seconds": 1.88,
+      "environment_key": "cd1c1718c7ed16ba2f6e956752600f83ccc7776318847a36b225d52376e44af9",
+      "error": null,
+      "image_id": "sha256:9d96ee87012277ae5519ca7300d8067ad593df169664d8458a66489ec00f95ee",
+      "library": "scikit-learn",
+      "module": "sklearn",
+      "output_bytes": 2574880,
+      "status": "ok",
+      "units": 1539,
+      "version": "1.2.0",
+      "walk": {
+        "defaults_named_by_type": 2,
+        "docs_cut": 0,
+        "dropped_no_text": 31,
+        "import_error_count": 0,
+        "import_errors": [],
+        "kinds": {
+          "class": 293,
+          "function": 411,
+          "method": 709,
+          "module": 65,
+          "property": 61
+        },
+        "library_version": "1.2.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 39,
+          "2": 28
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 1539
+      }
+    },
+    {
+      "corpus_chars": 1683974,
+      "corpus_sha256": "46ff3b7eb44afcc79201941441687dbd40da7ea98872904352e1189448633221",
+      "elapsed_seconds": 2.19,
+      "environment_key": "cd882a409f0537900d9be10e2de64f99b909346c32ddf490263747c691ae11c7",
+      "error": null,
+      "image_id": "sha256:4e54228b466ac0d06ece2aa76f4193825f2a3af25e9bcd1c02422829fc1006c8",
+      "library": "matplotlib",
+      "module": "matplotlib",
+      "output_bytes": 2329285,
+      "status": "ok",
+      "units": 3655,
+      "version": "3.8.0",
+      "walk": {
+        "defaults_named_by_type": 3,
+        "docs_cut": 0,
+        "dropped_no_text": 148,
+        "import_error_count": 26,
+        "import_errors": [
+          [
+            "matplotlib.backends.backend_cairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_gtk3",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_gtk3agg",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_gtk3cairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_gtk4",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_gtk4agg",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_gtk4cairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_macosx",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_nbagg",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.backend_qt",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qt5",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qt5agg",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qt5cairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qtagg",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qtcairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_tkagg",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_tkcairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_webagg",
+            "RuntimeError"
+          ],
+          [
+            "matplotlib.backends.backend_wx",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.backend_wxagg",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.backend_wxcairo",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.qt_compat",
+            "ImportError"
+          ],
+          [
+            "matplotlib.sphinxext.figmpl_directive",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.sphinxext.mathmpl",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.sphinxext.plot_directive",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.qt_editor.figureoptions",
+            "ImportError"
+          ]
+        ],
+        "kinds": {
+          "class": 448,
+          "function": 563,
+          "method": 2424,
+          "module": 90,
+          "property": 130
+        },
+        "library_version": "3.8.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 59,
+          "2": 25,
+          "3": 7
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 3655
+      }
+    },
+    {
+      "corpus_chars": 2531826,
+      "corpus_sha256": "cb3584e700ade55ac1c0d18e4644f44fd20f9a689e34439e01371d2e40b76775",
+      "elapsed_seconds": 2.01,
+      "environment_key": "d0758e6a89e0b297e7b1d232dc79f7aeadbbfe120f8df9c78592aa1473380e23",
+      "error": null,
+      "image_id": "sha256:38e52f40e82cf3ca7055abf1d21083a1e2163c1f3d64abd456e1e5bf7a609da3",
+      "library": "pandas",
+      "module": "pandas",
+      "output_bytes": 3397630,
+      "status": "ok",
+      "units": 3953,
+      "version": "1.5.0",
+      "walk": {
+        "defaults_named_by_type": 2,
+        "docs_cut": 0,
+        "dropped_no_text": 359,
+        "import_error_count": 3,
+        "import_errors": [
+          [
+            "pandas.io.formats.style",
+            "ImportError"
+          ],
+          [
+            "pandas.io.formats.style_render",
+            "ImportError"
+          ],
+          [
+            "pandas.core.arrays.arrow.extension_types",
+            "ModuleNotFoundError"
+          ]
+        ],
+        "kinds": {
+          "attribute": 61,
+          "class": 440,
+          "function": 845,
+          "method": 1914,
+          "module": 220,
+          "property": 473
+        },
+        "library_version": "1.5.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 10,
+          "2": 74,
+          "3": 138,
+          "4": 6
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 3953
+      }
+    },
+    {
+      "corpus_chars": 421448,
+      "corpus_sha256": "480277bdfafdb05cb372c35247d326359eace209d8613e9577a080b102af0b31",
+      "elapsed_seconds": 0.6,
+      "environment_key": "d08b91e75415513c9a291b258e1718e6cfb951993e456ffdb1ab305c33d8607c",
+      "error": null,
+      "image_id": "sha256:4b734cf4fdea144f082b3de3c50cc50cd2be33913827a32c05da4cf8018d5cdb",
+      "library": "falcon",
+      "module": "falcon",
+      "output_bytes": 528600,
+      "status": "ok",
+      "units": 590,
+      "version": "3.0.0",
+      "walk": {
+        "defaults_named_by_type": 2,
+        "docs_cut": 0,
+        "dropped_no_text": 176,
+        "import_error_count": 8,
+        "import_errors": [
+          [
+            "falcon.bench.dj.dj.settings",
+            "ModuleNotFoundError"
+          ],
+          [
+            "falcon.bench.dj.dj.urls",
+            "ModuleNotFoundError"
+          ],
+          [
+            "falcon.bench.dj.dj.wsgi",
+            "ModuleNotFoundError"
+          ],
+          [
+            "falcon.bench.dj.hello.apps",
+            "ModuleNotFoundError"
+          ],
+          [
+            "falcon.bench.dj.hello.views",
+            "ModuleNotFoundError"
+          ],
+          [
+            "falcon.bench.nuts.nuts.app",
+            "ModuleNotFoundError"
+          ],
+          [
+            "falcon.bench.nuts.nuts.model",
+            "ModuleNotFoundError"
+          ],
+          [
+            "falcon.bench.nuts.nuts.controllers.root",
+            "ModuleNotFoundError"
+          ]
+        ],
+        "kinds": {
+          "class": 150,
+          "function": 113,
+          "method": 234,
+          "module": 73,
+          "property": 20
+        },
+        "library_version": "3.0.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 30,
+          "2": 39,
+          "3": 12,
+          "4": 4
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 590
+      }
+    },
+    {
+      "corpus_chars": 259505,
+      "corpus_sha256": "f3f7ce58d0b851d1e1080afb8a50b24002715a1d5420f41a71ea8e99f0c34c7b",
+      "elapsed_seconds": 0.6,
+      "environment_key": "d2bc60f58a9c59e86d72564334431bc7dede12ea7797783c6797fd060d73f3d8",
+      "error": null,
+      "image_id": "sha256:5fcf30e45e28460df8c98664d7b373f23f52115fedbcee330a6c9cbf01c147f6",
+      "library": "tornado",
+      "module": "tornado",
+      "output_bytes": 391111,
+      "status": "ok",
+      "units": 696,
+      "version": "6.3",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 17,
+        "import_error_count": 3,
+        "import_errors": [
+          [
+            "tornado.curl_httpclient",
+            "ModuleNotFoundError"
+          ],
+          [
+            "tornado.platform.caresresolver",
+            "ModuleNotFoundError"
+          ],
+          [
+            "tornado.platform.twisted",
+            "ModuleNotFoundError"
+          ]
+        ],
+        "kinds": {
+          "class": 115,
+          "function": 91,
+          "method": 446,
+          "module": 31,
+          "property": 13
+        },
+        "library_version": "",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 30,
+          "2": 1
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 696
+      }
+    },
+    {
+      "corpus_chars": 121371,
+      "corpus_sha256": "6cee289afa42da6f0194ccce879ec72cca9a07c524d276b46b123f6a52b20e0e",
+      "elapsed_seconds": 2.9,
+      "environment_key": "d53e3219affbab9b2bdd9895ea540a6c276d467cd0ba09518b7b18325495ce47",
+      "error": null,
+      "image_id": "sha256:341fd111751b6f3fe0abf038daa82d54c840cabe764e7e755c67f11f5f6a94df",
+      "library": "gradio",
+      "module": "gradio",
+      "output_bytes": 303157,
+      "status": "ok",
+      "units": 743,
+      "version": "3.36.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 1,
+        "dropped_no_text": 11,
+        "import_error_count": 2,
+        "import_errors": [
+          [
+            "gradio.themes.app",
+            "FileNotFoundError"
+          ],
+          [
+            "gradio.themes.builder_app",
+            "AttributeError"
+          ]
+        ],
+        "kinds": {
+          "class": 173,
+          "function": 128,
+          "method": 355,
+          "module": 87
+        },
+        "library_version": "3.36.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 35,
+          "2": 46,
+          "3": 6
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 743
+      }
+    },
+    {
+      "corpus_chars": 7345404,
+      "corpus_sha256": "9e36ede7675464e6e622b6369ac4d7835e5053f5f0b90a0b20d0143e54529825",
+      "elapsed_seconds": 6.87,
+      "environment_key": "db47f361f9da788e9ca81093af9628edd9250dc44f607c9f94d18be124ecac2f",
+      "error": null,
+      "image_id": "sha256:b9fa76f11a5771843a42ce23960242467edeb655430791c400a9aedafa9127c3",
+      "library": "plotly",
+      "module": "plotly",
+      "output_bytes": 11656455,
+      "status": "ok",
+      "units": 21221,
+      "version": "5.8.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 3,
+        "dropped_no_text": 49,
+        "import_error_count": 11,
+        "import_errors": [
+          [
+            "plotly.basewidget",
+            "ModuleNotFoundError"
+          ],
+          [
+            "plotly.config",
+            "ImportError"
+          ],
+          [
+            "plotly.dashboard_objs",
+            "ImportError"
+          ],
+          [
+            "plotly.express",
+            "ImportError"
+          ],
+          [
+            "plotly.figure_factory",
+            "ImportError"
+          ],
+          [
+            "plotly.grid_objs",
+            "ImportError"
+          ],
+          [
+            "plotly.matplotlylib",
+            "ModuleNotFoundError"
+          ],
+          [
+            "plotly.plotly",
+            "ImportError"
+          ],
+          [
+            "plotly.presentation_objs",
+            "ImportError"
+          ],
+          [
+            "plotly.session",
+            "ImportError"
+          ],
+          [
+            "plotly.widgets",
+            "ImportError"
+          ]
+        ],
+        "kinds": {
+          "class": 10299,
+          "function": 55,
+          "method": 165,
+          "module": 1393,
+          "property": 9309
+        },
+        "library_version": "5.8.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 21,
+          "2": 105,
+          "3": 623,
+          "4": 441,
+          "5": 171,
+          "6": 31
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.9.19",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 21221
+      }
+    },
+    {
+      "corpus_chars": 200047,
+      "corpus_sha256": "74ef02c3f7c1a2043fda416ed9e9050dffe661f3965a7f31a2be272ae8d3648b",
+      "elapsed_seconds": 1.89,
+      "environment_key": "df7e8b74069b3eade910fbed39302ef2da7dd2326a650d0fc07790bff851d619",
+      "error": null,
+      "image_id": "sha256:171fb2d674e955b9239ced84d98489a4c714d16e72de877028870dae7b6bbd0d",
+      "library": "seaborn",
+      "module": "seaborn",
+      "output_bytes": 249851,
+      "status": "ok",
+      "units": 230,
+      "version": "0.12.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 19,
+        "import_error_count": 0,
+        "import_errors": [],
+        "kinds": {
+          "class": 39,
+          "function": 97,
+          "method": 65,
+          "module": 23,
+          "property": 6
+        },
+        "library_version": "0.12.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 16,
+          "2": 7
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 230
+      }
+    },
+    {
+      "corpus_chars": 3818260,
+      "corpus_sha256": "21e7860152c1369e3f9ea460732661bb9afcd5a3af764234f1c60b7f1b0f4920",
+      "elapsed_seconds": 3.99,
+      "environment_key": "e0270fba7fdd6e2abe931ca3f976ee8fcd6b3f3bcc75da0b4e89c3adf946146b",
+      "error": null,
+      "image_id": "sha256:1c373e2399d14f55b15e3fd09b6429e097c784547b8bf901ee457e78aa8d29c4",
+      "library": "plotly",
+      "module": "plotly",
+      "output_bytes": 6220830,
+      "status": "ok",
+      "units": 12194,
+      "version": "3.0.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 41,
+        "import_error_count": 4,
+        "import_errors": [
+          [
+            "plotly.basewidget",
+            "ModuleNotFoundError"
+          ],
+          [
+            "plotly.figure_factory",
+            "ModuleNotFoundError"
+          ],
+          [
+            "plotly.matplotlylib",
+            "ModuleNotFoundError"
+          ],
+          [
+            "plotly.widgets",
+            "ModuleNotFoundError"
+          ]
+        ],
+        "kinds": {
+          "class": 5890,
+          "function": 151,
+          "method": 109,
+          "module": 791,
+          "property": 5253
+        },
+        "library_version": "3.0.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 22,
+          "2": 79,
+          "3": 361,
+          "4": 245,
+          "5": 82,
+          "6": 2
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.9.19",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 12194
+      }
+    },
+    {
+      "corpus_chars": 1538254,
+      "corpus_sha256": "df4891f07c19ac39bbd4ed900eb34184e463dc35653d688d786180d0bc9025ef",
+      "elapsed_seconds": 1.39,
+      "environment_key": "e2b9d32c59865f7eeb198dddfe24b3b00980d92fd5dc265008c4a1f80dc978ac",
+      "error": null,
+      "image_id": "sha256:04bee73eefc8124f821f2093bae8b590c632038f00ca86ad8f0a21ad4487e116",
+      "library": "matplotlib",
+      "module": "matplotlib",
+      "output_bytes": 2121284,
+      "status": "ok",
+      "units": 3740,
+      "version": "3.4.0",
+      "walk": {
+        "defaults_named_by_type": 3,
+        "docs_cut": 1,
+        "dropped_no_text": 136,
+        "import_error_count": 24,
+        "import_errors": [
+          [
+            "matplotlib.backends.backend_cairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_gtk3",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_gtk3agg",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_gtk3cairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_macosx",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_nbagg",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.backend_qt4",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qt4agg",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qt4cairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qt5",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qt5agg",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_qt5cairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_tkagg",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_tkcairo",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.backend_webagg",
+            "RuntimeError"
+          ],
+          [
+            "matplotlib.backends.backend_webagg_core",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.backend_wx",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.backend_wxagg",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.backend_wxcairo",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.qt_compat",
+            "ImportError"
+          ],
+          [
+            "matplotlib.sphinxext.mathmpl",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.sphinxext.plot_directive",
+            "ModuleNotFoundError"
+          ],
+          [
+            "matplotlib.backends.qt_editor.figureoptions",
+            "ImportError"
+          ],
+          [
+            "matplotlib.backends.qt_editor.formsubplottool",
+            "ImportError"
+          ]
+        ],
+        "kinds": {
+          "class": 481,
+          "function": 614,
+          "method": 2442,
+          "module": 96,
+          "property": 107
+        },
+        "library_version": "3.4.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 66,
+          "2": 25,
+          "3": 7
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.7.17",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 3740
+      }
+    },
+    {
+      "corpus_chars": 8771,
+      "corpus_sha256": "f424f1580342abd6df5fccd32e5b63adcd9cb1b258f21c40e093c6be229dd27d",
+      "elapsed_seconds": 0.29,
+      "environment_key": "e5006b0b89bbe17fbc756f6c3a2b9bd6cde1ecf6cdadf1bae4455e35945b8e26",
+      "error": null,
+      "image_id": "sha256:bbbb1e8e8c02cb52cb9d6c29c6da355a9bfe69ffc65679d58bef65319797d660",
+      "library": "tqdm",
+      "module": "tqdm",
+      "output_bytes": 14353,
+      "status": "ok",
+      "units": 46,
+      "version": "4.28.0",
+      "walk": {
+        "defaults_named_by_type": 1,
+        "docs_cut": 0,
+        "dropped_no_text": 0,
+        "import_error_count": 0,
+        "import_errors": [],
+        "kinds": {
+          "class": 10,
+          "function": 6,
+          "method": 27,
+          "module": 3
+        },
+        "library_version": "4.28.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 2
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.7.17",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 46
+      }
+    },
+    {
+      "corpus_chars": 4003341,
+      "corpus_sha256": "352865d612231648309785fce8b3dee0b38596d0a8fc8015c109e812d0f02846",
+      "elapsed_seconds": 7.18,
+      "environment_key": "e999e944ac886a5d888550ba5e8953b5d4a0bd2db7d6c8a4123c447806f6c8f9",
+      "error": null,
+      "image_id": "sha256:bee6c7b4c88f3d1ebba357c73e2b31781fedf3b290a9e6d473a5da6dc7de39ef",
+      "library": "sympy",
+      "module": "sympy",
+      "output_bytes": 7075852,
+      "status": "ok",
+      "units": 17727,
+      "version": "1.9",
+      "walk": {
+        "defaults_named_by_type": 10,
+        "docs_cut": 0,
+        "dropped_no_text": 1086,
+        "import_error_count": 17,
+        "import_errors": [
+          [
+            "sympy.galgebra",
+            "ImportError"
+          ],
+          [
+            "sympy.testing.benchmarking",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.utilities.benchmarking",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.color_scheme",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.managed_window",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot",
+            "ImportError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_axes",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_camera",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_controller",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_curve",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_mode",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_mode_base",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_modes",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_rotation",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_surface",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.plot_window",
+            "ModuleNotFoundError"
+          ],
+          [
+            "sympy.plotting.pygletplot.util",
+            "ModuleNotFoundError"
+          ]
+        ],
+        "kinds": {
+          "class": 1436,
+          "function": 10754,
+          "method": 4027,
+          "module": 746,
+          "property": 764
+        },
+        "library_version": "1.9",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 43,
+          "2": 439,
+          "3": 244,
+          "4": 37
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.9.19",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 17727
+      }
+    },
+    {
+      "corpus_chars": 58853,
+      "corpus_sha256": "c40213b1dcacc66b3417dfa0c4b32bad3c80ccdf4975f9084d2629df94608ee9",
+      "elapsed_seconds": 2.75,
+      "environment_key": "efb01d2f6995f623106ea44edc8936c4587cb5924aa9b13e919df67af8c19070",
+      "error": null,
+      "image_id": "sha256:a3ec5d001a292b007aa2315708474abe9313339955c2df8b3aa5aac6a59926ff",
+      "library": "gradio",
+      "module": "gradio",
+      "output_bytes": 139894,
+      "status": "ok",
+      "units": 469,
+      "version": "3.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 0,
+        "import_error_count": 0,
+        "import_errors": [],
+        "kinds": {
+          "class": 106,
+          "function": 76,
+          "method": 262,
+          "module": 25
+        },
+        "library_version": "3.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 24
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 469
+      }
+    },
+    {
+      "corpus_chars": 66424,
+      "corpus_sha256": "434ea075a8f20376598a8b4b0a775815f49f615505ef19b3e948bfbe9c3325cd",
+      "elapsed_seconds": 0.49,
+      "environment_key": "f28aad2f98849a7fe6c413848df38cc20ae9ccb465d725af2c53a377de4c4b19",
+      "error": null,
+      "image_id": "sha256:5e47bd3ab298a016a27c0c81809f946d49e2bb350c9a1083b22d4f1fd2371d76",
+      "library": "pytest",
+      "module": "pytest",
+      "output_bytes": 123452,
+      "status": "ok",
+      "units": 356,
+      "version": "7.0.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 11,
+        "import_error_count": 0,
+        "import_errors": [],
+        "kinds": {
+          "class": 53,
+          "function": 18,
+          "method": 235,
+          "module": 2,
+          "property": 48
+        },
+        "library_version": "7.0.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 1
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 356
+      }
+    },
+    {
+      "corpus_chars": 153536,
+      "corpus_sha256": "81b69ad012f71f3992516b2b1a46fcbb2b4eddadcf358a0310d18d83fa92a21c",
+      "elapsed_seconds": 0.69,
+      "environment_key": "f9c9252588dff4db43515fc2b016efee7af2e9334a522e5bc31cd6c8f26673c0",
+      "error": null,
+      "image_id": "sha256:e99160716ee03efbb7909781087fa4b8c3cee3e4d8f2ab126ac95668e724fac1",
+      "library": "pillow",
+      "module": "PIL",
+      "output_bytes": 260356,
+      "status": "ok",
+      "units": 794,
+      "version": "7.0.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 0,
+        "dropped_no_text": 34,
+        "import_error_count": 5,
+        "import_errors": [
+          [
+            "PIL.FpxImagePlugin",
+            "ModuleNotFoundError"
+          ],
+          [
+            "PIL.ImageGrab",
+            "ImportError"
+          ],
+          [
+            "PIL.ImageTk",
+            "ImportError"
+          ],
+          [
+            "PIL.MicImagePlugin",
+            "ModuleNotFoundError"
+          ],
+          [
+            "PIL.PyAccess",
+            "ModuleNotFoundError"
+          ]
+        ],
+        "kinds": {
+          "class": 153,
+          "function": 198,
+          "method": 361,
+          "module": 82
+        },
+        "library_version": "7.0.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 81
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.7.17",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 794
+      }
+    },
+    {
+      "corpus_chars": 5554417,
+      "corpus_sha256": "b827a42fb51bf1983188a78dcfbd7eb7b8d71a5146ed939e7f97af5c61206ba5",
+      "elapsed_seconds": 40.15,
+      "environment_key": "faa48a81e462fe0d35a4c0daa7c0a0a8c1594423aabac2143d462994145af44d",
+      "error": null,
+      "image_id": "sha256:64b5f41f355dba9b8bee9fa5ed457a05d1545211793b3cbf57a32931d48bc9a4",
+      "library": "plotly",
+      "module": "plotly",
+      "output_bytes": 8763380,
+      "status": "ok",
+      "units": 16750,
+      "version": "4.0.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 1,
+        "dropped_no_text": 43,
+        "import_error_count": 11,
+        "import_errors": [
+          [
+            "plotly.basewidget",
+            "ModuleNotFoundError"
+          ],
+          [
+            "plotly.config",
+            "ImportError"
+          ],
+          [
+            "plotly.dashboard_objs",
+            "ImportError"
+          ],
+          [
+            "plotly.express",
+            "ModuleNotFoundError"
+          ],
+          [
+            "plotly.figure_factory",
+            "ImportError"
+          ],
+          [
+            "plotly.grid_objs",
+            "ImportError"
+          ],
+          [
+            "plotly.matplotlylib",
+            "ModuleNotFoundError"
+          ],
+          [
+            "plotly.plotly",
+            "ImportError"
+          ],
+          [
+            "plotly.presentation_objs",
+            "ImportError"
+          ],
+          [
+            "plotly.session",
+            "ImportError"
+          ],
+          [
+            "plotly.widgets",
+            "ImportError"
+          ]
+        ],
+        "kinds": {
+          "class": 8139,
+          "function": 43,
+          "method": 127,
+          "module": 1067,
+          "property": 7374
+        },
+        "library_version": "4.0.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 18,
+          "2": 91,
+          "3": 455,
+          "4": 330,
+          "5": 145,
+          "6": 27
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.9.19",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 16750
+      }
+    },
+    {
+      "corpus_chars": 117330,
+      "corpus_sha256": "05e4d1bb833f3b9c23b6fc8073b66d723ed2efc53e9c914b34fd754e5585cdd8",
+      "elapsed_seconds": 3.13,
+      "environment_key": "fae0715c570e6bf376ecedcc5f65039fd278288ab6b34b6186fb0f39227babde",
+      "error": null,
+      "image_id": "sha256:07006fab173fb0a0936f7e7cb03bd407c90f480d2ff16a5170757a6c87ac3458",
+      "library": "gradio",
+      "module": "gradio",
+      "output_bytes": 266264,
+      "status": "ok",
+      "units": 664,
+      "version": "3.24.0",
+      "walk": {
+        "defaults_named_by_type": 0,
+        "docs_cut": 1,
+        "dropped_no_text": 7,
+        "import_error_count": 2,
+        "import_errors": [
+          [
+            "gradio.themes.app",
+            "ModuleNotFoundError"
+          ],
+          [
+            "gradio.themes.builder",
+            "KeyError"
+          ]
+        ],
+        "kinds": {
+          "class": 163,
+          "function": 113,
+          "method": 341,
+          "module": 47
+        },
+        "library_version": "3.24.0",
+        "modules_by_depth": {
+          "0": 1,
+          "1": 33,
+          "2": 8,
+          "3": 6
+        },
+        "modules_cut_by_depth": 0,
+        "modules_not_walked": 0,
+        "python": "3.10.14",
+        "status": "ok",
+        "stopped_by": "",
+        "text_timeouts": 0,
+        "units": 664
+      }
+    }
+  ],
+  "units_total": 275675,
+  "walk_settings": {
+    "import_seconds": 20,
+    "max_depth": 6,
+    "max_doc_chars": 20000,
+    "max_seconds": 240,
+    "max_units": 60000
+  },
+  "worker_sha256": "52f5b5879627cad7505ada5065737215c61d09dc430c523f6f499aa972d218c9"
+}

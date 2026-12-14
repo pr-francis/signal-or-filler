@@ -1,0 +1,429 @@
+{
+ "field": "name_of_class_or_func",
+ "model": "qwen-7b",
+ "primary_175": {
+  "B_minus_A0": {
+   "a_rate": 0.45714285714285713,
+   "b_rate": 0.3942857142857143,
+   "breaks": 11,
+   "ci_pp": [
+    -1.342281879194631,
+    14.28754578754576
+   ],
+   "diff_pp": 6.2857142857142865,
+   "fixes": 22,
+   "groups": 19,
+   "holm": 0.34196580341965804,
+   "missing": 0,
+   "n": 175,
+   "p_signflip": 0.17098290170982902,
+   "unscored_pairs": 0
+  },
+  "B_minus_D": {
+   "a_rate": 0.45930232558139533,
+   "b_rate": 0.436046511627907,
+   "bounds_pp": [
+    0.5714285714285714,
+    4.0
+   ],
+   "breaks": 10,
+   "ci_pp": [
+    -4.0230849340430455,
+    7.500247035573119
+   ],
+   "diff_pp": 2.3255813953488373,
+   "fixes": 14,
+   "groups": 18,
+   "holm": 0.5697430256974303,
+   "missing": 3,
+   "n": 172,
+   "p_signflip": 0.5697430256974303,
+   "unscored_pairs": 3
+  },
+  "accounting": {
+   "by_basis": {
+    "generated": 121,
+    "no_b_prompt": 52,
+    "reuse_d": 2
+   },
+   "classes_by_basis": {
+    "generated": {
+     "failed": 56,
+     "passed": 63,
+     "unavailable": 2
+    },
+    "no_b_prompt": {
+     "failed": 37,
+     "passed": 15
+    },
+    "reuse_d": {
+     "passed": 2
+    }
+   },
+   "classes_of_U_cells": {
+    "A0": {
+     "failed": 104,
+     "passed": 69,
+     "unavailable": 2
+    },
+    "D": {
+     "failed": 97,
+     "passed": 75,
+     "timeout": 2,
+     "unavailable": 1
+    },
+    "P": {
+     "failed": 110,
+     "passed": 64,
+     "unavailable": 1
+    }
+   },
+   "generated_scored": 119,
+   "generated_unscored": 2,
+   "scored": 173,
+   "tasks": 175,
+   "unscored": 2
+  },
+  "coverage": {
+   "best_tier": {
+    "exact": 41,
+    "no name": 17,
+    "none": 35,
+    "shortened": 24,
+    "suffix": 58
+   },
+   "note": "the shortened tier is a heuristic match, not verified API identity; its coverage is the three shortened-tier counts",
+   "tasks_whose_units_are_all_in_d": 21,
+   "tasks_whose_units_are_all_shortened_tier": 24,
+   "tasks_with_a_shortened_tier_unit": 24,
+   "tasks_with_no_unit_in_d": 80,
+   "tasks_with_units": 123,
+   "tasks_with_units_from_exact_or_suffix_only": 99,
+   "unit_tokens_kept": {
+    "B": 48821,
+    "D_same_tasks": 112588,
+    "D_units_same_tasks": 525
+   },
+   "units": 245,
+   "units_also_in_d": 55,
+   "units_by_tier": {
+    "exact": 75,
+    "shortened": 49,
+    "suffix": 121
+   },
+   "units_per_task": {
+    "0": 52,
+    "1": 48,
+    "2": 28,
+    "3": 47
+   },
+   "units_with_zero_score": 3
+  },
+  "mean_complete_prompt_tokens_on_tasks_with_b_documentation": {
+   "A0": 181.91869918699186,
+   "B": 648.7235772357724,
+   "D": 951.3414634146342
+  },
+  "only_tasks_matched_by_exact_or_suffix": {
+   "B_minus_A0": {
+    "a_rate": 0.5656565656565656,
+    "b_rate": 0.45454545454545453,
+    "breaks": 8,
+    "ci_pp": [
+     -2.43952419032387,
+     27.472527472527474
+    ],
+    "diff_pp": 11.11111111111111,
+    "fixes": 19,
+    "groups": 17,
+    "missing": 0,
+    "n": 99,
+    "p_signflip": 0.17098290170982902,
+    "unscored_pairs": 0
+   },
+   "B_minus_D": {
+    "a_rate": 0.5773195876288659,
+    "b_rate": 0.5360824742268041,
+    "bounds_pp": [
+     2.0202020202020203,
+     6.0606060606060606
+    ],
+    "breaks": 7,
+    "ci_pp": [
+     -6.8493150684931505,
+     12.087912087912088
+    ],
+    "diff_pp": 4.123711340206185,
+    "fixes": 11,
+    "groups": 16,
+    "missing": 2,
+    "n": 97,
+    "p_signflip": 0.5451454854514548,
+    "unscored_pairs": 2
+   },
+   "tasks": 99
+  },
+  "only_tasks_with_b_documentation": {
+   "B_minus_A0": {
+    "a_rate": 0.5284552845528455,
+    "b_rate": 0.43902439024390244,
+    "breaks": 11,
+    "ci_pp": [
+     -1.9049897470950101,
+     21.795454545454536
+    ],
+    "diff_pp": 8.94308943089431,
+    "fixes": 22,
+    "groups": 17,
+    "missing": 0,
+    "n": 123,
+    "p_signflip": 0.1650834916508349,
+    "unscored_pairs": 0
+   },
+   "B_minus_D": {
+    "a_rate": 0.5333333333333333,
+    "b_rate": 0.48333333333333334,
+    "bounds_pp": [
+     2.4390243902439024,
+     7.317073170731707
+    ],
+    "breaks": 7,
+    "ci_pp": [
+     -4.673721825178669,
+     11.458333333333332
+    ],
+    "diff_pp": 5.0,
+    "fixes": 13,
+    "groups": 16,
+    "missing": 3,
+    "n": 120,
+    "p_signflip": 0.38096190380961903,
+    "unscored_pairs": 3
+   },
+   "tasks": 123
+  },
+  "pass_rates": {
+   "A0": 0.3942857142857143,
+   "B": 0.45714285714285713,
+   "D": 0.42857142857142855,
+   "P": 0.3657142857142857
+  },
+  "reading": "B minus D compares two documentation-selection procedures; the passages, their number and their length may all differ, so it does not isolate retrieval quality. B is not an upper bound on what the right documentation could achieve. An inconclusive contrast does not locate a bottleneck.",
+  "tasks": 175,
+  "tasks_with_a_generated_b_prompt": 121,
+  "tasks_with_b_documentation": 123
+ },
+ "reuse_rule": "If a task's B prompt is byte-identical to its own frozen D prompt for the same model, no new answer is generated: the stored D answer and its stored score stand in for B. This is a defined reuse rule, fixed before the field is opened. It is not a claim that greedy generation would give the same answer again in another session.",
+ "sensitivity_184": {
+  "B_minus_A0": {
+   "a_rate": 0.483695652173913,
+   "b_rate": 0.41847826086956524,
+   "breaks": 11,
+   "ci_pp": [
+    -0.7198212018620395,
+    14.117647058823529
+   ],
+   "diff_pp": 6.521739130434782,
+   "fixes": 23,
+   "groups": 19,
+   "holm": 0.276972302769723,
+   "missing": 0,
+   "n": 184,
+   "p_signflip": 0.1384861513848615,
+   "unscored_pairs": 0
+  },
+  "B_minus_D": {
+   "a_rate": 0.4861878453038674,
+   "b_rate": 0.4585635359116022,
+   "bounds_pp": [
+    1.0869565217391304,
+    4.3478260869565215
+   ],
+   "breaks": 10,
+   "ci_pp": [
+    -3.268511351909184,
+    7.653122253686162
+   ],
+   "diff_pp": 2.7624309392265194,
+   "fixes": 15,
+   "groups": 18,
+   "holm": 0.4557544245575442,
+   "missing": 3,
+   "n": 181,
+   "p_signflip": 0.4557544245575442,
+   "unscored_pairs": 3
+  },
+  "accounting": {
+   "by_basis": {
+    "generated": 130,
+    "no_b_prompt": 52,
+    "reuse_d": 2
+   },
+   "classes_by_basis": {
+    "generated": {
+     "failed": 56,
+     "passed": 72,
+     "unavailable": 2
+    },
+    "no_b_prompt": {
+     "failed": 37,
+     "passed": 15
+    },
+    "reuse_d": {
+     "passed": 2
+    }
+   },
+   "classes_of_U_cells": {
+    "A0": {
+     "failed": 105,
+     "passed": 77,
+     "unavailable": 2
+    },
+    "D": {
+     "failed": 98,
+     "passed": 83,
+     "timeout": 2,
+     "unavailable": 1
+    },
+    "P": {
+     "failed": 110,
+     "passed": 73,
+     "unavailable": 1
+    }
+   },
+   "generated_scored": 128,
+   "generated_unscored": 2,
+   "scored": 182,
+   "tasks": 184,
+   "unscored": 2
+  },
+  "coverage": {
+   "best_tier": {
+    "exact": 44,
+    "no name": 17,
+    "none": 35,
+    "shortened": 24,
+    "suffix": 64
+   },
+   "note": "the shortened tier is a heuristic match, not verified API identity; its coverage is the three shortened-tier counts",
+   "tasks_whose_units_are_all_in_d": 21,
+   "tasks_whose_units_are_all_shortened_tier": 24,
+   "tasks_with_a_shortened_tier_unit": 24,
+   "tasks_with_no_unit_in_d": 89,
+   "tasks_with_units": 132,
+   "tasks_with_units_from_exact_or_suffix_only": 108,
+   "unit_tokens_kept": {
+    "B": 51709,
+    "D_same_tasks": 120148,
+    "D_units_same_tasks": 552
+   },
+   "units": 262,
+   "units_also_in_d": 55,
+   "units_by_tier": {
+    "exact": 83,
+    "shortened": 49,
+    "suffix": 130
+   },
+   "units_per_task": {
+    "0": 52,
+    "1": 51,
+    "2": 32,
+    "3": 49
+   },
+   "units_with_zero_score": 3
+  },
+  "mean_complete_prompt_tokens_on_tasks_with_b_documentation": {
+   "A0": 179.02272727272728,
+   "B": 640.2878787878788,
+   "D": 959.8939393939394
+  },
+  "only_tasks_matched_by_exact_or_suffix": {
+   "B_minus_A0": {
+    "a_rate": 0.6018518518518519,
+    "b_rate": 0.49074074074074076,
+    "breaks": 8,
+    "ci_pp": [
+     -1.4084507042253522,
+     26.08695652173913
+    ],
+    "diff_pp": 11.11111111111111,
+    "fixes": 20,
+    "groups": 17,
+    "missing": 0,
+    "n": 108,
+    "p_signflip": 0.14138586141385862,
+    "unscored_pairs": 0
+   },
+   "B_minus_D": {
+    "a_rate": 0.6132075471698113,
+    "b_rate": 0.5660377358490566,
+    "bounds_pp": [
+     2.7777777777777777,
+     6.481481481481481
+    ],
+    "breaks": 7,
+    "ci_pp": [
+     -5.309969873846733,
+     12.037037037037036
+    ],
+    "diff_pp": 4.716981132075472,
+    "fixes": 12,
+    "groups": 16,
+    "missing": 2,
+    "n": 106,
+    "p_signflip": 0.42225777422257776,
+    "unscored_pairs": 2
+   },
+   "tasks": 108
+  },
+  "only_tasks_with_b_documentation": {
+   "B_minus_A0": {
+    "a_rate": 0.5606060606060606,
+    "b_rate": 0.4696969696969697,
+    "breaks": 11,
+    "ci_pp": [
+     -1.0103586889301175,
+     20.863465749139817
+    ],
+    "diff_pp": 9.090909090909092,
+    "fixes": 23,
+    "groups": 17,
+    "missing": 0,
+    "n": 132,
+    "p_signflip": 0.13658634136586342,
+    "unscored_pairs": 0
+   },
+   "B_minus_D": {
+    "a_rate": 0.5658914728682171,
+    "b_rate": 0.5116279069767442,
+    "bounds_pp": [
+     3.0303030303030303,
+     7.575757575757576
+    ],
+    "breaks": 7,
+    "ci_pp": [
+     -3.5398230088495577,
+     11.429116684841867
+    ],
+    "diff_pp": 5.426356589147287,
+    "fixes": 14,
+    "groups": 16,
+    "missing": 3,
+    "n": 129,
+    "p_signflip": 0.295970402959704,
+    "unscored_pairs": 3
+   },
+   "tasks": 132
+  },
+  "pass_rates": {
+   "A0": 0.41847826086956524,
+   "B": 0.483695652173913,
+   "D": 0.45108695652173914,
+   "P": 0.3967391304347826
+  },
+  "reading": "B minus D compares two documentation-selection procedures; the passages, their number and their length may all differ, so it does not isolate retrieval quality. B is not an upper bound on what the right documentation could achieve. An inconclusive contrast does not locate a bottleneck.",
+  "tasks": 184,
+  "tasks_with_a_generated_b_prompt": 130,
+  "tasks_with_b_documentation": 132
+ }
+}

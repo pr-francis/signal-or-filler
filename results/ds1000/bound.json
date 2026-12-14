@@ -1,0 +1,73 @@
+{
+  "api_word_share_pct": {
+    "gd": 31.8,
+    "gp": 5.4,
+    "stored_whole_pages": 23.1
+  },
+  "by_benchmark_library": {
+    "matplotlib": 141,
+    "numpy": 152,
+    "pandas": 119,
+    "sklearn": 57,
+    "tensorflow": 44
+  },
+  "duplicates_skipped": 0,
+  "inputs": {
+    "crb_check_sha256": "6f8605c251abf4f595c75eccb8ddf81cda645a81d9226c329dd84f62e68d174f",
+    "crb_docs_sha256": "2ebb7de3b7c9dd0afc57d4187501343cdb0bb5018fadd8a76cfe29cc6a479a7e"
+  },
+  "placebo": {
+    "donor_libraries": {
+      "matplotlib": 90,
+      "numpy": 131,
+      "pandas": 205,
+      "scipy": 1,
+      "sklearn": 28,
+      "tensorflow": 58
+    },
+    "equal_to_its_real_prompt": 0,
+    "from_retriever_passages": 21,
+    "from_the_donor_pool": 4,
+    "same_lengths": 513,
+    "shares_a_unit_with_its_real_prompt": 0,
+    "without_donor": 0
+  },
+  "problems": 513,
+  "problems_whose_pages_have_more_than_5_passages": 212,
+  "problems_with_fewer_than_5_units": 272,
+  "prompt_tokens": {
+    "gd": {
+      "max": 3926.0,
+      "mean": 1381.86,
+      "median": 1445.0,
+      "n": 513,
+      "p90": 2007.2
+    },
+    "gp": {
+      "max": 3922.0,
+      "mean": 1377.39,
+      "median": 1436.0,
+      "n": 513,
+      "p90": 2011.6
+    },
+    "stored_whole_pages": {
+      "max": 3492.0,
+      "mean": 1005.32,
+      "median": 898.0,
+      "n": 513,
+      "p90": 1563.8000000000002
+    }
+  },
+  "status": "preparation; a bound derived from reference solutions; nothing frozen, no model called",
+  "stored_prompts_with_a_cut_page": 387,
+  "units": 1867,
+  "units_cut_at_512_tokens": 27,
+  "units_per_problem": {
+    "1": 57,
+    "2": 92,
+    "3": 71,
+    "4": 52,
+    "5": 241
+  },
+  "units_sharing_no_word_with_the_question": 4
+}

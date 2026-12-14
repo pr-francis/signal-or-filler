@@ -1,0 +1,100 @@
+{
+  "cells": 8026,
+  "conditions": {
+    "A0": {
+      "own_prompt": 1000,
+      "problems": 1000,
+      "prompt_shared_with": {},
+      "with_units": 0
+    },
+    "GD": {
+      "own_prompt": 513,
+      "problems": 513,
+      "prompt_shared_with": {},
+      "with_units": 513
+    },
+    "GP": {
+      "own_prompt": 513,
+      "problems": 513,
+      "prompt_shared_with": {},
+      "with_units": 513
+    },
+    "P2": {
+      "own_prompt": 888,
+      "problems": 1000,
+      "prompt_shared_with": {
+        "A0": 112
+      },
+      "with_units": 888
+    },
+    "P4": {
+      "own_prompt": 1000,
+      "problems": 1000,
+      "prompt_shared_with": {},
+      "with_units": 1000
+    },
+    "P6": {
+      "own_prompt": 1000,
+      "problems": 1000,
+      "prompt_shared_with": {},
+      "with_units": 1000
+    },
+    "R2": {
+      "own_prompt": 888,
+      "problems": 1000,
+      "prompt_shared_with": {
+        "A0": 112
+      },
+      "with_units": 888
+    },
+    "R4": {
+      "own_prompt": 1000,
+      "problems": 1000,
+      "prompt_shared_with": {},
+      "with_units": 1000
+    },
+    "R6": {
+      "own_prompt": 1000,
+      "problems": 1000,
+      "prompt_shared_with": {},
+      "with_units": 1000
+    }
+  },
+  "conditions_file_sha256": "bb6379636702a8110590a63d497b38ec94afcbde315d05003a5c17106f85beff",
+  "decode_hash": "f6631cf60694e652bcc73d11529dee93e8eded84a1be22c03ea951b6574c0650",
+  "inputs_sha256": {
+    "bound.jsonl": "424485b8e9be48cf8c73aa68b9bbd91e720c1c8c44f6c0b958af57b434b5bf18",
+    "placebo.jsonl": "ac7074dde071610b6399fe85ff74cfb652c14ac6d68138dc49864ac793cf6dda",
+    "retrieval_v2.jsonl": "6d24744f5350a107400c9daf75359bdce072ad392ff7a168d19dd49c5f84767d"
+  },
+  "model": "qwen-14b",
+  "model_id": "qwen2.5-coder-14b-instruct-awq@hf-eb3172f06a6d+vllm-0.15.1-colab-t4",
+  "prompt_file": {
+    "rows": 7782,
+    "sha256": "43bae807887fc487c426aad1d7e7d2ef4c0d4d8d42caf094db97d9680bc40185"
+  },
+  "prompt_tokens": {
+    "max": 5656,
+    "median": 1874,
+    "total": 14055418
+  },
+  "provider_version": "vllm-0.15.1/Qwen/Qwen2.5-Coder-14B-Instruct-AWQ@eb3172f06a6d",
+  "require": {
+    "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+    "engine": "vllm==0.15.1",
+    "load": {
+      "dtype": "half",
+      "gpu_memory_utilization": 0.9,
+      "max_model_len": 8192,
+      "max_num_batched_tokens": 2048,
+      "max_num_seqs": 16,
+      "num_gpu_blocks_override": 1131,
+      "quantization": "awq_marlin",
+      "seed": 0
+    },
+    "model": "Qwen/Qwen2.5-Coder-14B-Instruct-AWQ",
+    "revision": "eb3172f06a6d6b3a15f08947b0668d782e4d2d2c",
+    "tokenizer": "Qwen/Qwen2.5-Coder-14B-Instruct-AWQ",
+    "tokenizer_revision": "eb3172f06a6d6b3a15f08947b0668d782e4d2d2c"
+  }
+}

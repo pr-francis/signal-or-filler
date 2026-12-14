@@ -1,0 +1,46 @@
+[project]
+name = "signal-or-filler"
+version = "0.1.0"
+description = "Placebo-controlled retrieval for Python code generation"
+requires-python = ">=3.11,<3.12"
+license = "MIT"
+dependencies = [
+    "numpy==2.4.6",
+    "scipy==1.17.1",
+    "pyyaml==6.0.3",
+    "packaging>=24",
+]
+
+[project.optional-dependencies]
+retrieval = [
+    "bm25s==0.3.15",
+    "pystemmer==3.1.0",
+    "huggingface-hub>=0.36.2,<1",
+    "pyarrow==26.0.0",
+    "transformers==4.57.6",
+]
+onnx = [
+    "onnxruntime==1.22.0",
+    "huggingface-hub>=0.36.2,<1",
+    "tokenizers>=0.22,<0.23",
+]
+
+[dependency-groups]
+verify = ["pytest==9.1.1", "bm25s==0.3.15", "pystemmer==3.1.0", "pyarrow==26.0.0"]
+dev = [{include-group = "verify"}, "ruff>=0.11"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = [
+    "integration: requires a sandbox image or an authorized benchmark snapshot",
+]
+addopts = "-m 'not integration'"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+extend-exclude = ["build"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]

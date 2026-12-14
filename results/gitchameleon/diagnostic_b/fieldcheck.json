@@ -1,0 +1,23 @@
+{
+ "access": {
+  "dataset_rows": 328,
+  "rows_passed_over_unread": 144,
+  "rows_whose_field_was_read": 184
+ },
+ "empty_or_no_name": 17,
+ "field": "name_of_class_or_func",
+ "names_in_all": 172,
+ "names_per_task": {
+  "0": 17,
+  "1": 162,
+  "2": 5
+ },
+ "names_with_a_dot": 94,
+ "proceed": true,
+ "tasks": 184,
+ "tasks_with_a_name": 167,
+ "types": {
+  "str": 184
+ },
+ "unexpected_types": {}
+}

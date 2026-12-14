@@ -1,0 +1,58 @@
+paths:
+  data_dir: data
+  artifacts_dir: artifacts/full
+  db: artifacts/full/adaptcode.db
+
+benchmark:
+  name: ds1000
+  hf_repo: xlangai/DS-1000
+  libraries: [Pandas, Numpy, Matplotlib, Sklearn, Scipy, Pytorch, Tensorflow]
+  per_library: null
+  prefer_perturbation: Origin
+  selection_seed: 0
+
+model:
+  id: qwen2.5-coder-7b-instruct-awq@selfhost-vllm-colab-t4
+  hf_repo: Qwen/Qwen2.5-Coder-7B-Instruct-AWQ
+  tokenizer: Qwen/Qwen2.5-Coder-7B-Instruct
+  tokenizer_revision: c03e6d358207e414f1eca0bb1891e29f1db0e242
+  temperature: 0
+  top_p: 1
+  max_tokens: 512
+  stop: ["```\n\n", "\nif __name__"]
+
+pipeline:
+  template_version: v1
+  extraction_rule_version: v2
+  truncation: {snippet: 512, context: 2600, rule: v1}
+
+corpora:
+  docs:
+    hf_repo: code-rag-bench/library-documentation
+    cap: null
+  stackoverflow:
+    hf_repo: code-rag-bench/stackoverflow-posts
+    cap: 200000
+    jsonl_files: [stackoverflow_0009.jsonl, stackoverflow_0008.jsonl, stackoverflow_0007.jsonl,
+                  stackoverflow_0006.jsonl, stackoverflow_0005.jsonl]
+    max_bytes_per_file: null
+  github:
+    hf_repo: code-rag-bench/github-repos-python
+    cap: 200000
+    jsonl_files: null
+    max_bytes_per_file: null
+  index_max_chars: 6000
+
+retrieval:
+  retriever: bm25s
+  bm25: {k1: 0.9, b: 0.4, method: lucene}
+  query: full_prompt
+
+sandbox:
+  image: adaptcode/ds1000-env:v2
+  slots: 2
+  memory: 2g
+  cpus: 1
+  pids_limit: 256
+  timeout_s: 120
+  hard_kill_s: 130

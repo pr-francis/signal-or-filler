@@ -1,0 +1,63 @@
+{
+ "arms": [
+  "A0",
+  "R2",
+  "R4",
+  "R6"
+ ],
+ "arms_chosen": {
+  "A0": 252,
+  "R2": 209,
+  "R4": 258,
+  "R6": 281
+ },
+ "best_fixed_pass": 0.554,
+ "folds": [
+  {
+   "C": 0.1,
+   "best_fixed": 0,
+   "fallbacks": [],
+   "fold": 0
+  },
+  {
+   "C": 0.1,
+   "best_fixed": 0,
+   "fallbacks": [],
+   "fold": 1
+  },
+  {
+   "C": 0.1,
+   "best_fixed": 0,
+   "fallbacks": [],
+   "fold": 2
+  },
+  {
+   "C": 0.1,
+   "best_fixed": 0,
+   "fallbacks": [],
+   "fold": 3
+  },
+  {
+   "C": 0.1,
+   "best_fixed": 0,
+   "fallbacks": [],
+   "fold": 4
+  }
+ ],
+ "model": "qwen-14b",
+ "problems": 1000,
+ "router_minus_best_fixed": {
+  "a_mean": 0.563,
+  "b_mean": 0.554,
+  "ci_pp": [
+   -1.1560972346865401,
+   2.9175050301810868
+  ],
+  "diff_pp": 0.8999999999999999,
+  "groups": 450,
+  "missing": 0,
+  "n": 1000,
+  "p_signflip": 0.44175582441755823
+ },
+ "router_pass": 0.563
+}

@@ -1,0 +1,7 @@
+{
+ "differing": [],
+ "model": "qwen-1.5b",
+ "passes_C3": true,
+ "re_executed": 50,
+ "same_verdict": 50
+}

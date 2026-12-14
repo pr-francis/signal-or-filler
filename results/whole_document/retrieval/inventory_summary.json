@@ -1,0 +1,468 @@
+{
+  "corpus": {
+    "docs": {
+      "documents": 34003,
+      "exact_duplicate_texts": 5011,
+      "library_composition": {
+        "matplotlib": 6383,
+        "numpy": 2181,
+        "other": 13648,
+        "pandas": 2409,
+        "pytorch": 2489,
+        "sklearn": 2677,
+        "tensorflow": 4216
+      },
+      "licences": {
+        "unknown": 34003
+      },
+      "longer_than_index_prefix": 1360
+    },
+    "github": {
+      "documents": 70166,
+      "exact_duplicate_texts": 57,
+      "library_composition": {
+        "matplotlib": 8699,
+        "numpy": 25970,
+        "other": 269,
+        "pandas": 6854,
+        "pytorch": 1975,
+        "scipy": 6010,
+        "sklearn": 4738,
+        "tensorflow": 15651
+      },
+      "licences": {
+        "apache-2.0": 23967,
+        "bsd-2-clause": 2460,
+        "bsd-3-clause": 15969,
+        "mit": 27770
+      },
+      "longer_than_index_prefix": 33854
+    },
+    "stackoverflow": {
+      "documents": 200000,
+      "exact_duplicate_texts": 0,
+      "library_composition": {
+        "matplotlib": 30209,
+        "numpy": 28498,
+        "other": 572,
+        "pandas": 90095,
+        "pytorch": 11094,
+        "scipy": 5975,
+        "sklearn": 10842,
+        "tensorflow": 22715
+      },
+      "licences": {
+        "CC BY-SA": 200000
+      },
+      "longer_than_index_prefix": 13881
+    }
+  },
+  "costs_seconds": {
+    "cells_s": 14.234,
+    "compat_probe_calls": 615,
+    "compat_probe_names": 3117,
+    "compat_probe_s": 6.284,
+    "corpus_scan_s": 49.224,
+    "full_doc_tokenisation_s": 4.709,
+    "identities_s": 2.015,
+    "prompt_rebuild_s": 84.928,
+    "rerun_retrieval_s": 15.826,
+    "total_s": 178.261
+  },
+  "identities": {
+    "database": {
+      "sha256": "621758059ee0c52f4e06e9fcb9fd7c8eb1bdc4c8f10927b16afc53e454a2c385"
+    },
+    "docstores": {
+      "docs": "f8da5e1892ee124eb924d5929e4eb7bbf17621dfa1f465e572d2f13f31ef2159",
+      "github": "2dcdec7329acda5454e85837693473a6b69734b3946f4af734194e50bfc4e61b",
+      "stackoverflow": "fbed2c2f154abce64d90d7759a3aa1f17081b23700e8b5779d691977ca5cda12"
+    },
+    "image": {
+      "id": "sha256:67237916399dfcc0dbcdd1285b0bf14cdcac1cdd1bcac97903e0966327983437",
+      "tag": "adaptcode/ds1000-env:v2"
+    },
+    "index_max_chars": 6000,
+    "indexes": {
+      "docs": {
+        "build_stats.json": "9e31ae7ba8c0b72c3d93965fe991a5e725e01ed81e09960b3d3b7e73f03f5a9e",
+        "data.csc.index.npy": "2ac5bc909aedf86aa7a7da063310f59f1c16fc0bcdd66a12dd4d10d849c2120f",
+        "indices.csc.index.npy": "88135e12831f2780a0bcb8f8f9dfe8257cdf4f6f453b5408622acbf38fd3461d",
+        "indptr.csc.index.npy": "bfcca6b57cd894a41a88d2dfc837c927c4d3baca6be25c74a9453c662be3b297",
+        "params.index.json": "ae887148a7ae50bfb4e109882f66021c4e37526cee7d1997982d6810008d44e6",
+        "stopwords.tokenizer.json": "a6051906a6dd4d7451588ddeb537e7086b4ccfe58edc8653af84670a2aa8d47b",
+        "vocab.index.json": "90d6aa07e74b75167bdd5c3b809573bf8c6dbd41c076a259799e0ce08bd2b767",
+        "vocab.tokenizer.json": "2c76ab798c683ec4ad731d06c52b16abf336a9f3f7765815c27510b61dcde6af"
+      },
+      "github": {
+        "build_stats.json": "1d290b48c8b1ec551340599bfde42beb7092d851568a26503876645ffdf1e948",
+        "data.csc.index.npy": "c85a57b93d9458405daeed71561944e1dc1629e61c1103f9bca18af0689e6816",
+        "indices.csc.index.npy": "e9e54b49527c555e4041e2cef872b64e0ad73e713c2d3867061105ad471f630e",
+        "indptr.csc.index.npy": "df48234d16b27319aefaa53720a24f6af614f5cb320b2ba978c5d1fee5cefd75",
+        "params.index.json": "cdb0ef1538bde2730b03ae1321ba90e2bacac297870982eb6aecde10b393cea0",
+        "stopwords.tokenizer.json": "a6051906a6dd4d7451588ddeb537e7086b4ccfe58edc8653af84670a2aa8d47b",
+        "vocab.index.json": "92152a6924393e69629bdaeba4e0791c2b1b963af7e033418077dff0f962266e",
+        "vocab.tokenizer.json": "34e34c00876898d8f7b49f5de5a91222187ea0f0adfb69713b84e1a067bfbc68"
+      },
+      "stackoverflow": {
+        "build_stats.json": "3a6de8538519c6f474f0ef94f28dc3446ec8df9877d04f337916b71f56596e97",
+        "data.csc.index.npy": "25050efbcaeeac5ec09a2ad9cdf5b8caec2fb39cff493cd0b27299418f964765",
+        "indices.csc.index.npy": "62f6b14e58bfa0625576f95889a279b63af6bf432bea5b9de919bd0138fd40a6",
+        "indptr.csc.index.npy": "bc40220fb7d2346bdcc85036bf85c29192015b6cda8fb3e5802256882db42f3e",
+        "params.index.json": "0a3dc58ff5d84443f525fb7694e9b2a2606f83dd790e4d41d71dd3d4afdcd24a",
+        "stopwords.tokenizer.json": "a6051906a6dd4d7451588ddeb537e7086b4ccfe58edc8653af84670a2aa8d47b",
+        "vocab.index.json": "d4a5462d79e5442a3806ffed055c020b88a6d80312881a3d864f53b8f06d2fba",
+        "vocab.tokenizer.json": "5e75e9331abe712781720b3d8404b3e8c87a8df908ec2713b4eb4d66bb084f0f"
+      }
+    },
+    "retrieval": {
+      "bm25": {
+        "b": 0.4,
+        "k1": 0.9,
+        "method": "lucene"
+      },
+      "query": "full_prompt",
+      "retriever": "bm25s"
+    },
+    "tokenizer": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "tokenizer_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+    "truncation": {
+      "context": 2600,
+      "rule": "v1",
+      "snippet": 512
+    }
+  },
+  "lineage": {
+    "prompt_rebuilt_equal": {
+      "docs:True": 2000,
+      "github:True": 2000,
+      "stackoverflow:True": 2000
+    },
+    "rerun_ms_median": {
+      "docs": 1.01,
+      "github": 2.228,
+      "stackoverflow": 6.226
+    },
+    "rerun_top5_equal": {
+      "docs:True": 1000,
+      "docs_top1:True": 1000,
+      "github:True": 1000,
+      "github_top1:True": 1000,
+      "stackoverflow:True": 1000,
+      "stackoverflow_top1:True": 1000
+    }
+  },
+  "per_library": {
+    "matplotlib": {
+      "docs": {
+        "top1_other_library_benchmark": 0.7226,
+        "top1_retained_below_half": 0.2903
+      },
+      "github": {
+        "top1_other_library_benchmark": 0.1871,
+        "top1_retained_below_half": 0.7484
+      },
+      "stackoverflow": {
+        "top1_other_library_benchmark": 0.0065,
+        "top1_retained_below_half": 0.4258
+      }
+    },
+    "numpy": {
+      "docs": {
+        "top1_other_library_benchmark": 0.3364,
+        "top1_retained_below_half": 0.4773
+      },
+      "github": {
+        "top1_other_library_benchmark": 0.6364,
+        "top1_retained_below_half": 0.9727
+      },
+      "stackoverflow": {
+        "top1_other_library_benchmark": 0.4182,
+        "top1_retained_below_half": 0.7182
+      }
+    },
+    "pandas": {
+      "docs": {
+        "top1_other_library_benchmark": 0.0687,
+        "top1_retained_below_half": 0.3883
+      },
+      "github": {
+        "top1_other_library_benchmark": 0.4914,
+        "top1_retained_below_half": 0.89
+      },
+      "stackoverflow": {
+        "top1_other_library_benchmark": 0.1684,
+        "top1_retained_below_half": 0.6598
+      }
+    },
+    "pytorch": {
+      "docs": {
+        "top1_other_library_benchmark": 0.2794,
+        "top1_retained_below_half": 0.5
+      },
+      "github": {
+        "top1_other_library_benchmark": 0.3088,
+        "top1_retained_below_half": 0.9412
+      },
+      "stackoverflow": {
+        "top1_other_library_benchmark": 0.1618,
+        "top1_retained_below_half": 0.5
+      }
+    },
+    "scipy": {
+      "docs": {
+        "top1_other_library_benchmark": 1.0,
+        "top1_retained_below_half": 0.434
+      },
+      "github": {
+        "top1_other_library_benchmark": 0.434,
+        "top1_retained_below_half": 0.9528
+      },
+      "stackoverflow": {
+        "top1_other_library_benchmark": 0.3491,
+        "top1_retained_below_half": 0.4906
+      }
+    },
+    "sklearn": {
+      "docs": {
+        "top1_other_library_benchmark": 0.2522,
+        "top1_retained_below_half": 0.7304
+      },
+      "github": {
+        "top1_other_library_benchmark": 0.2609,
+        "top1_retained_below_half": 0.9043
+      },
+      "stackoverflow": {
+        "top1_other_library_benchmark": 0.3043,
+        "top1_retained_below_half": 0.5391
+      }
+    },
+    "tensorflow": {
+      "docs": {
+        "top1_other_library_benchmark": 0.2,
+        "top1_retained_below_half": 0.5333
+      },
+      "github": {
+        "top1_other_library_benchmark": 0.1556,
+        "top1_retained_below_half": 0.8667
+      },
+      "stackoverflow": {
+        "top1_other_library_benchmark": 0.1778,
+        "top1_retained_below_half": 0.7111
+      }
+    }
+  },
+  "per_source": {
+    "docs": {
+      "calls_kw_k5": {
+        "accepted": 1681,
+        "rejected": 147,
+        "unknown": 775
+      },
+      "cells": 2000,
+      "cells_code_api_from_evidence": 96,
+      "cells_k5_with_absent_module_name": 191,
+      "duplicates_in_top5_cells": 7,
+      "empty": 0.0,
+      "names_full_index_retained_k5": [
+        31274,
+        20843,
+        12148
+      ],
+      "names_states_k5": {
+        "absent_class": 3,
+        "absent_module": 260,
+        "present": 11882,
+        "unknown": 3
+      },
+      "prompt_tokens_mean": {
+        "1": 927.0,
+        "5": 2988.9
+      },
+      "q_api_retained_share_mean_k1": 0.2482,
+      "q_api_retained_share_mean_k5": 0.4736,
+      "q_with_api_tokens": 0.986,
+      "stored_retrieval_ms_mean": 1.164,
+      "top1_other_library_benchmark": 0.369,
+      "top1_other_library_detected": 0.368,
+      "top1_over_index_prefix": 0.305,
+      "top1_retained_below_half": 0.451,
+      "top1_retained_char_share_median": 0.55985
+    },
+    "github": {
+      "calls_kw_k5": {
+        "accepted": 811,
+        "rejected": 68,
+        "unknown": 1128
+      },
+      "cells": 2000,
+      "cells_code_api_from_evidence": 103,
+      "cells_k5_with_absent_module_name": 381,
+      "duplicates_in_top5_cells": 10,
+      "empty": 0.0,
+      "names_full_index_retained_k5": [
+        52877,
+        27609,
+        14418
+      ],
+      "names_states_k5": {
+        "absent_class": 5,
+        "absent_module": 664,
+        "present": 13749,
+        "unknown": 0
+      },
+      "prompt_tokens_mean": {
+        "1": 943.3,
+        "5": 3099.0
+      },
+      "q_api_retained_share_mean_k1": 0.1995,
+      "q_api_retained_share_mean_k5": 0.4459,
+      "q_with_api_tokens": 0.986,
+      "stored_retrieval_ms_mean": 2.087,
+      "top1_other_library_benchmark": 0.416,
+      "top1_other_library_detected": 0.419,
+      "top1_over_index_prefix": 0.763,
+      "top1_retained_below_half": 0.897,
+      "top1_retained_char_share_median": 0.19025
+    },
+    "stackoverflow": {
+      "calls_kw_k5": {
+        "accepted": 1081,
+        "rejected": 91,
+        "unknown": 1181
+      },
+      "cells": 2000,
+      "cells_code_api_from_evidence": 217,
+      "cells_k5_with_absent_module_name": 180,
+      "duplicates_in_top5_cells": 0,
+      "empty": 0.0,
+      "names_full_index_retained_k5": [
+        23505,
+        22271,
+        12389
+      ],
+      "names_states_k5": {
+        "absent_class": 8,
+        "absent_module": 240,
+        "present": 12140,
+        "unknown": 1
+      },
+      "prompt_tokens_mean": {
+        "1": 939.8,
+        "5": 3067.9
+      },
+      "q_api_retained_share_mean_k1": 0.3749,
+      "q_api_retained_share_mean_k5": 0.6829,
+      "q_with_api_tokens": 0.986,
+      "stored_retrieval_ms_mean": 6.424,
+      "top1_other_library_benchmark": 0.233,
+      "top1_other_library_detected": 0.221,
+      "top1_over_index_prefix": 0.215,
+      "top1_retained_below_half": 0.596,
+      "top1_retained_char_share_median": 0.44220000000000004
+    }
+  },
+  "probe": {
+    "calls": {
+      "accepted": 373,
+      "rejected": 26,
+      "unknown": 216
+    },
+    "names": {
+      "absent_class": 8,
+      "absent_module": 320,
+      "present": 2786,
+      "unknown": 3
+    },
+    "versions": {
+      "keras": "3.12.4",
+      "matplotlib": "3.8.4",
+      "numpy": "1.26.4",
+      "pandas": "1.5.3",
+      "python": "3.10.22",
+      "scipy": "1.12.0",
+      "sklearn": "1.4.0",
+      "tensorflow": "2.16.1",
+      "torch": "2.2.0+cpu"
+    }
+  },
+  "query": {
+    "api_words_dropped_by_tokenizer": [
+      "for",
+      "that",
+      "the",
+      "this"
+    ],
+    "distinct_api_words": 525,
+    "lost_in_docs_query_most_common": {
+      "b_x": 3,
+      "dn1_dt_simple": 3,
+      "ecdf": 3,
+      "equalp": 4,
+      "get_distance_2": 3,
+      "getcol": 3,
+      "interp2d": 3,
+      "keywords_0": 4,
+      "keywords_1": 4,
+      "keywords_2": 4,
+      "keywords_3": 4,
+      "kstest": 7,
+      "load_dataset": 14,
+      "poisson_simul": 3,
+      "qu1": 5,
+      "qu2": 5,
+      "rankdata": 3,
+      "set_lr": 4,
+      "validate_single_space_name": 3,
+      "vec2matrix": 4
+    },
+    "lost_in_github_query_most_common": {
+      "count_special_char": 2,
+      "demod4": 2,
+      "dn1_dt_simple": 3,
+      "entitynum": 2,
+      "equalp": 4,
+      "get_distance_2": 3,
+      "get_term_frequency_inverse_data_frequency": 3,
+      "get_tf_idf_query_similarity": 3,
+      "keywords_0": 4,
+      "keywords_1": 4,
+      "keywords_2": 4,
+      "keywords_3": 4,
+      "poisson_simul": 3,
+      "qu1": 5,
+      "qu2": 5,
+      "ser_seed": 3,
+      "sumadvance": 2,
+      "that": 2,
+      "validate_single_space_name": 3,
+      "vec2matrix": 4
+    },
+    "lost_in_stackoverflow_query_most_common": {
+      "__weightmatrix__": 2,
+      "count_special_char": 2,
+      "demod4": 2,
+      "dn1_dt_simple": 3,
+      "entitynum": 2,
+      "equalp": 4,
+      "get_distance_2": 3,
+      "get_term_frequency_inverse_data_frequency": 3,
+      "get_tf_idf_query_similarity": 3,
+      "have_element": 2,
+      "keywords_3": 4,
+      "ndfx": 2,
+      "normaldistro": 2,
+      "poisson_simul": 3,
+      "ser_seed": 3,
+      "set_lr": 4,
+      "sumadvance": 2,
+      "that": 2,
+      "validate_single_space_name": 3,
+      "vec2matrix": 4
+    },
+    "tasks_losing_an_api_word_docs": 139,
+    "tasks_losing_an_api_word_github": 70,
+    "tasks_losing_an_api_word_stackoverflow": 63,
+    "tasks_with_api_tokens": 986
+  }
+}

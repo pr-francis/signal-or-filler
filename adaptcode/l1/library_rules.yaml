@@ -1,0 +1,43 @@
+# L1 library-detection rules (Tech Spec §3). Data, not code.
+libraries: [numpy, pandas, scipy, sklearn, matplotlib, tensorflow, pytorch, other]   # one-hot order (features 1-8)
+
+# Rule 1: explicit imports. Top-level module name -> library label.
+import_alias:
+  numpy: numpy
+  pandas: pandas
+  scipy: scipy
+  sklearn: sklearn
+  scikit_learn: sklearn
+  matplotlib: matplotlib
+  pylab: matplotlib
+  seaborn: matplotlib
+  tensorflow: tensorflow
+  keras: tensorflow
+  torch: pytorch
+  torchvision: pytorch
+
+# Fixed priority, most specific first (revision B).
+priority: [tensorflow, pytorch, sklearn, matplotlib, scipy, pandas, numpy]
+
+# Benchmark-label normalisation (DS-1000 metadata, lower-cased, then this map).
+label_alias:
+  numpy: numpy
+  pandas: pandas
+  scipy: scipy
+  sklearn: sklearn
+  scikit-learn: sklearn
+  matplotlib: matplotlib
+  tensorflow: tensorflow
+  pytorch: pytorch
+  torch: pytorch
+
+# Rule 2: keyword table, checked in order; first library with a hit wins.
+# Each entry: library -> list of case-insensitive regexes.
+keywords:
+  tensorflow: ['\btf\.', '\btensorflow\b', '\bkeras\b']
+  pytorch: ['\btorch\b', '\bpytorch\b']
+  sklearn: ['\bsklearn\b', '\bscikit-learn\b', '\bclassifier\b', '\bregressor\b', '\.fit\(', '\.predict\(', '\bfit_transform\b']
+  matplotlib: ['\bplt\.', '\bmatplotlib\b', '\bplot\b', '\bfigure\b', '\bseaborn\b', '\bsns\.', '\bhistogram\b', '\blegend\b']
+  scipy: ['\bscipy\b', '\bsparse matrix\b', '\binterpolat', '\boptimi[sz]e\b', '\bintegrate\b']
+  pandas: ['\bpd\.', '\bpandas\b', '\bdataframe\b', '\bgroupby\b', '\bseries\b']
+  numpy: ['\bnp\.', '\bnumpy\b', '\bndarray\b', '\barray\b']

@@ -1,0 +1,51 @@
+{
+  "approximate_hours": {
+    "L4": {
+      "ndonnxeval_first": 0.45,
+      "ndonnxeval_rebuilt": 0.53
+    },
+    "T4": {
+      "ds1000_1.5b_excluding_setup": 1.1,
+      "ds1000_14b_including_repeat": 5.9,
+      "ds1000_7b_including_setup": 7,
+      "gitchameleon_primary": 0.65,
+      "routing_controls_mixed": 5.2
+    }
+  },
+  "prose_receipts": {
+    "controls": {
+      "compilation_failures_on_both": 17,
+      "evaluation_python": "3.10.22",
+      "failing_modules_with_new_names": 0,
+      "requested_python": "3.11"
+    },
+    "gitchameleon": {
+      "environment_conflict": 42,
+      "initial_tasks": 328,
+      "preview_exposed": 36,
+      "reserved_libraries": 6,
+      "reserved_tasks": 102
+    },
+    "ndonnxeval": {
+      "documentation_characters": 5475,
+      "donor_tasks": 184,
+      "initial_tasks": 169,
+      "installed_units": 182,
+      "linked_exclusions": 3,
+      "numpy_donors": 15,
+      "published_examples": 2
+    }
+  },
+  "repeat_composition": {
+    "1.5B_and_7B": {
+      "R4": 148,
+      "R5": 364
+    },
+    "14B": {
+      "P2": 152,
+      "P4": 360
+    }
+  },
+  "scope": "Different setup and execution coverage; do not sum.",
+  "section": "A.3"
+}

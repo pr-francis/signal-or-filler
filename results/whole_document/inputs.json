@@ -1,0 +1,113 @@
+{
+  "code_sha256": {
+    "adaptcode/l1/features.py": "7f1f4cd28ef749959c006b4e87ba435c8d36851a3227d8e5c7e3bd74dda824b6",
+    "adaptcode/l1/library_rules.yaml": "45b9d9fcd831e956b8bef8b21ff66f33f8d113c97bf30fd27708ca74377241b3",
+    "adaptcode/matrix.py": "8aa754a5c1afe7210ab5a2ebf6dc9848035b8cff28ad43d5b28b4e0e3639066f",
+    "adaptcode/routing/groups.py": "912ca22f7bbd2ab6e476b873e537af566a92d58ef614116ab14b6b3f99a57433",
+    "analysis/results/step3/folds.csv": "07a26eb3db8b6314237310f024c384291328e3b5b57c0286c62a1eda961de1fd",
+    "analysis/results/step3/policies.csv": "e439cb8b0f671d9e52aff11192bfdb8ee735139738a7fc015a55f643c9afbbf1",
+    "analysis/step3_routing.py": "50b109d0a50918a915b96af5d18222b204c3595d5fef408a37f31241ddcc6ff4",
+    "bandits/__init__.py": "25c064182d7b1fb403916b1d4e037b68503b61efa2979a817113d53389048131",
+    "bandits/base.py": "96fdbd0bcf069b7674410063eb3674e690b9023f98454154170925bce03ca6ba",
+    "bandits/linucb.py": "2985f0ccd8820ba6cd7949285614cf11d9556944817f6f87f573ce81e00e4e54",
+    "bandits/ts.py": "3ba465224f8b92b327f72cfdf9dc1b25b617aa88f669eca30d177a552778bf1f"
+  },
+  "database": {
+    "checksum_seconds": 0.24,
+    "sha256": "621758059ee0c52f4e06e9fcb9fd7c8eb1bdc4c8f10927b16afc53e454a2c385"
+  },
+  "feature_extraction_seconds_1000_questions": 0.079,
+  "folds": {
+    "folds_csv_sha256": "4d84a8f132b20c7dbac7a1f9c284a5819e7ae54f0e24e52e0d444014f04e3116",
+    "inner_sizes": [
+      [
+        264,
+        264,
+        275
+      ],
+      [
+        262,
+        258,
+        271
+      ],
+      [
+        275,
+        269,
+        263
+      ],
+      [
+        265,
+        272,
+        262
+      ],
+      [
+        264,
+        259,
+        277
+      ]
+    ],
+    "outer_groups": [
+      90,
+      90,
+      90,
+      90,
+      90
+    ],
+    "outer_sizes": [
+      197,
+      209,
+      193,
+      201,
+      200
+    ],
+    "seed": 20261103
+  },
+  "frozen_on": "2026-11-03",
+  "groups": {
+    "closure_groups": 450,
+    "groups_csv_sha256": "18478ff3911115d23f02aa0a369a2fe2de3d467756cb608262d0cd9acf046f72",
+    "groups_joining_several_roots": {
+      "Matplotlib/q110": [
+        "Matplotlib/q110",
+        "Matplotlib/q111"
+      ],
+      "Pandas/q135": [
+        "Pandas/q135",
+        "Pandas/q177"
+      ]
+    },
+    "origin_roots": 452,
+    "per_library": {
+      "matplotlib": 115,
+      "numpy": 95,
+      "pandas": 99,
+      "pytorch": 22,
+      "scipy": 57,
+      "sklearn": 45,
+      "tensorflow": 17
+    },
+    "size_distribution": {
+      "1": 162,
+      "2": 122,
+      "3": 102,
+      "4": 42,
+      "5": 15,
+      "6": 5,
+      "7": 1,
+      "8": 1
+    }
+  },
+  "matrix": {
+    "R_int8_sha256": "516de41bb5b1ffa1013a6a804d45b5c1f573489817ae06cd87533ab335f86eb0",
+    "X_float64le_sha256": "2bcc6c3a262a94c6ba40bd3fa4a7bce553127e710521f320e17bcc8d15d2545c",
+    "problem_ids_sha256": "eb8e5037c3f4262b277e883af4504b578a9aee1576683a8087acd5b04382756f",
+    "shape": [
+      1000,
+      7
+    ]
+  },
+  "model": {
+    "frozen_decode_hash": "f6631cf60694e652bcc73d11529dee93e8eded84a1be22c03ea951b6574c0650",
+    "frozen_model_id": "qwen2.5-coder-7b-instruct-awq@selfhost-vllm-colab-t4"
+  }
+}

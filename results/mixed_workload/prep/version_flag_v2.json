@@ -1,0 +1,91 @@
+{
+ "families": {
+  "control": {
+   "by_benchmark_library": {
+    "humaneval": {
+     "flagged": 0,
+     "requests": 162
+    },
+    "mbpp": {
+     "flagged": 0,
+     "requests": 424
+    }
+   },
+   "flagged": 0,
+   "pinned_names": {},
+   "requests": 586
+  },
+  "ds1000": {
+   "by_benchmark_library": {
+    "matplotlib": {
+     "flagged": 0,
+     "requests": 155
+    },
+    "numpy": {
+     "flagged": 0,
+     "requests": 220
+    },
+    "pandas": {
+     "flagged": 2,
+     "requests": 291
+    },
+    "pytorch": {
+     "flagged": 0,
+     "requests": 68
+    },
+    "scipy": {
+     "flagged": 0,
+     "requests": 106
+    },
+    "sklearn": {
+     "flagged": 0,
+     "requests": 115
+    },
+    "tensorflow": {
+     "flagged": 45,
+     "requests": 45
+    }
+   },
+   "flagged": 47,
+   "pinned_names": {
+    "pandas": 2,
+    "tensorflow": 45
+   },
+   "requests": 1000
+  },
+  "version_pinned": {
+   "flagged": 184,
+   "pinned_names": {
+    "black": 1,
+    "chart-studio": 2,
+    "falcon": 21,
+    "gradio": 7,
+    "kymatio": 1,
+    "lightgbm": 9,
+    "matplotlib": 6,
+    "mitmproxy": 10,
+    "networkx": 9,
+    "nltk": 6,
+    "numpy": 64,
+    "packaging": 2,
+    "pandas": 17,
+    "pillow": 6,
+    "plotly": 9,
+    "pyparsing": 5,
+    "pytest": 9,
+    "scikit-learn": 14,
+    "scipy": 2,
+    "seaborn": 8,
+    "spacy": 3,
+    "sympy": 33,
+    "torch": 1,
+    "tornado": 8,
+    "tqdm": 2
+   },
+   "requests": 184
+  }
+ },
+ "note": "a description; never used to change the parser",
+ "parser_sha256": "d1096647f792d6a2491cf7b0c813e1efa3352c3a4191788194f93800e5013307",
+ "rule_version": "v2"
+}

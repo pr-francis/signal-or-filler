@@ -1,0 +1,75 @@
+{
+  "complete_prompt_tokens": {
+    "A0": {
+      "max": 384.0,
+      "mean": 179.16,
+      "median": 168.5,
+      "min": 131.0,
+      "n": 184,
+      "p90": 235.80000000000007
+    },
+    "D": {
+      "max": 1489.0,
+      "mean": 933.43,
+      "median": 960.5,
+      "min": 381.0,
+      "n": 184,
+      "p90": 1185.0
+    },
+    "P": {
+      "max": 1500.0,
+      "mean": 931.75,
+      "median": 951.0,
+      "min": 369.0,
+      "n": 184,
+      "p90": 1181.1000000000001
+    }
+  },
+  "conditions_file_sha256": "95793d548a457903c7f753a4357cb177ab465df744969fa60a680632077d7c7b",
+  "d_minus_p_complete_prompt_tokens": {
+    "equal": 2,
+    "largest_absolute": 38,
+    "summary": {
+      "max": 33.0,
+      "mean": 1.68,
+      "median": 1.0,
+      "min": -38.0,
+      "n": 184,
+      "p90": 18.700000000000017
+    },
+    "within_10": 106
+  },
+  "d_units": 552,
+  "decode_hash": "f722d3fede3173098eb0a9c9efd1d7ae8bc40a9e8f6e6a417560742b9431e2f3",
+  "model": "qwen-7b",
+  "model_id": "qwen2.5-coder-7b-instruct-awq@hf-8e8ed243bbe6+vllm-0.15.1-colab-t4",
+  "params": {
+    "max_tokens": 512,
+    "stop": [],
+    "temperature": 0,
+    "top_p": 1
+  },
+  "placebo_units_same_lengths": 184,
+  "prompt_file": {
+    "rows": 552,
+    "sha256": "7e3c6d4867011f4d54034b93c44f014647ee7447b78777347484a2e3786fa7a7"
+  },
+  "require": {
+    "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+    "engine": "vllm==0.15.1",
+    "load": {
+      "dtype": "half",
+      "gpu_memory_utilization": 0.82,
+      "max_model_len": 8192,
+      "num_gpu_blocks_override": 5539,
+      "quantization": "awq",
+      "seed": 0
+    },
+    "model": "Qwen/Qwen2.5-Coder-7B-Instruct-AWQ",
+    "revision": "8e8ed243bbe6f9a5aff549a0924562fc719b2b8a",
+    "tokenizer": "Qwen/Qwen2.5-Coder-7B-Instruct-AWQ",
+    "tokenizer_revision": "8e8ed243bbe6f9a5aff549a0924562fc719b2b8a"
+  },
+  "signature_only_d_units": 2,
+  "wrapper": "u-context-v1: header and block of DS-1000 template v1 in front of E's user message"
+}

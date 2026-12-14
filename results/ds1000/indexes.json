@@ -1,0 +1,192 @@
+{
+  "b": 0.4,
+  "indexes": [
+    {
+      "documents": 2181,
+      "identifier_vocab": 7487,
+      "library": "numpy",
+      "passages": 3941,
+      "seconds": 0.4,
+      "source": "docs",
+      "word_vocab": 8424
+    },
+    {
+      "documents": 2409,
+      "identifier_vocab": 7607,
+      "library": "pandas",
+      "passages": 3847,
+      "seconds": 0.3,
+      "source": "docs",
+      "word_vocab": 5301
+    },
+    {
+      "documents": 6383,
+      "identifier_vocab": 5113,
+      "library": "matplotlib",
+      "passages": 10005,
+      "seconds": 0.7,
+      "source": "docs",
+      "word_vocab": 8350
+    },
+    {
+      "documents": 2677,
+      "identifier_vocab": 2345,
+      "library": "sklearn",
+      "passages": 6662,
+      "seconds": 0.7,
+      "source": "docs",
+      "word_vocab": 7255
+    },
+    {
+      "library": "scipy",
+      "passages": 0,
+      "source": "docs"
+    },
+    {
+      "documents": 2489,
+      "identifier_vocab": 4262,
+      "library": "pytorch",
+      "passages": 4231,
+      "seconds": 0.4,
+      "source": "docs",
+      "word_vocab": 8603
+    },
+    {
+      "documents": 4216,
+      "identifier_vocab": 15046,
+      "library": "tensorflow",
+      "passages": 11753,
+      "seconds": 1.2,
+      "source": "docs",
+      "word_vocab": 14065
+    },
+    {
+      "documents": 42668,
+      "identifier_vocab": 136740,
+      "library": "numpy",
+      "passages": 73132,
+      "seconds": 9.8,
+      "source": "stackoverflow",
+      "word_vocab": 269454
+    },
+    {
+      "documents": 98308,
+      "identifier_vocab": 244759,
+      "library": "pandas",
+      "passages": 177243,
+      "seconds": 22.5,
+      "source": "stackoverflow",
+      "word_vocab": 489088
+    },
+    {
+      "documents": 35998,
+      "identifier_vocab": 122073,
+      "library": "matplotlib",
+      "passages": 64206,
+      "seconds": 8.3,
+      "source": "stackoverflow",
+      "word_vocab": 211869
+    },
+    {
+      "documents": 14878,
+      "identifier_vocab": 55216,
+      "library": "sklearn",
+      "passages": 24290,
+      "seconds": 3.2,
+      "source": "stackoverflow",
+      "word_vocab": 96759
+    },
+    {
+      "documents": 8415,
+      "identifier_vocab": 30014,
+      "library": "scipy",
+      "passages": 11680,
+      "seconds": 1.6,
+      "source": "stackoverflow",
+      "word_vocab": 63167
+    },
+    {
+      "documents": 11681,
+      "identifier_vocab": 56908,
+      "library": "pytorch",
+      "passages": 23341,
+      "seconds": 3.0,
+      "source": "stackoverflow",
+      "word_vocab": 81552
+    },
+    {
+      "documents": 23295,
+      "identifier_vocab": 84827,
+      "library": "tensorflow",
+      "passages": 53044,
+      "seconds": 6.5,
+      "source": "stackoverflow",
+      "word_vocab": 154142
+    },
+    {
+      "documents": 44181,
+      "identifier_vocab": 625461,
+      "library": "numpy",
+      "passages": 241967,
+      "seconds": 33.3,
+      "source": "github",
+      "word_vocab": 674656
+    },
+    {
+      "documents": 10516,
+      "identifier_vocab": 157795,
+      "library": "pandas",
+      "passages": 57276,
+      "seconds": 7.5,
+      "source": "github",
+      "word_vocab": 186491
+    },
+    {
+      "documents": 14239,
+      "identifier_vocab": 200152,
+      "library": "matplotlib",
+      "passages": 53129,
+      "seconds": 7.8,
+      "source": "github",
+      "word_vocab": 215304
+    },
+    {
+      "documents": 9089,
+      "identifier_vocab": 89994,
+      "library": "sklearn",
+      "passages": 34661,
+      "seconds": 4.6,
+      "source": "github",
+      "word_vocab": 105933
+    },
+    {
+      "documents": 10293,
+      "identifier_vocab": 91275,
+      "library": "scipy",
+      "passages": 29429,
+      "seconds": 4.2,
+      "source": "github",
+      "word_vocab": 120378
+    },
+    {
+      "documents": 2177,
+      "identifier_vocab": 48348,
+      "library": "pytorch",
+      "passages": 10184,
+      "seconds": 1.4,
+      "source": "github",
+      "word_vocab": 49331
+    },
+    {
+      "documents": 16147,
+      "identifier_vocab": 179801,
+      "library": "tensorflow",
+      "passages": 91977,
+      "seconds": 11.7,
+      "source": "github",
+      "word_vocab": 200066
+    }
+  ],
+  "k1": 0.9,
+  "library_rule": "passage"
+}

@@ -1,0 +1,92 @@
+{
+  "all_184": {
+    "best_tier": {
+      "exact": 44,
+      "no name": 17,
+      "none": 35,
+      "shortened": 24,
+      "suffix": 64
+    },
+    "names_per_task": {
+      "0": 17,
+      "1": 162,
+      "2": 5
+    },
+    "tasks": 184,
+    "tasks_whose_units_are_all_in_d": 21,
+    "tasks_whose_units_are_all_shortened_tier": 24,
+    "tasks_with_a_shortened_tier_unit": 24,
+    "tasks_with_no_unit_in_d": 89,
+    "tasks_with_units": 132,
+    "tasks_with_units_from_exact_or_suffix_only": 108,
+    "unit_tokens_kept": {
+      "B": 51709,
+      "D_same_tasks": 120148,
+      "D_units_same_tasks": 552
+    },
+    "units": 262,
+    "units_also_in_d": 55,
+    "units_by_tier": {
+      "exact": 83,
+      "shortened": 49,
+      "suffix": 130
+    },
+    "units_per_task": {
+      "0": 52,
+      "1": 51,
+      "2": 32,
+      "3": 49
+    },
+    "units_with_zero_score": 3,
+    "value_types": {
+      "str": 184
+    }
+  },
+  "field": "name_of_class_or_func",
+  "note": "the shortened tier is a heuristic match, not verified API identity; its coverage is given separately",
+  "primary_175": {
+    "best_tier": {
+      "exact": 41,
+      "no name": 17,
+      "none": 35,
+      "shortened": 24,
+      "suffix": 58
+    },
+    "names_per_task": {
+      "0": 17,
+      "1": 153,
+      "2": 5
+    },
+    "tasks": 175,
+    "tasks_whose_units_are_all_in_d": 21,
+    "tasks_whose_units_are_all_shortened_tier": 24,
+    "tasks_with_a_shortened_tier_unit": 24,
+    "tasks_with_no_unit_in_d": 80,
+    "tasks_with_units": 123,
+    "tasks_with_units_from_exact_or_suffix_only": 99,
+    "unit_tokens_kept": {
+      "B": 48821,
+      "D_same_tasks": 112588,
+      "D_units_same_tasks": 525
+    },
+    "units": 245,
+    "units_also_in_d": 55,
+    "units_by_tier": {
+      "exact": 75,
+      "shortened": 49,
+      "suffix": 121
+    },
+    "units_per_task": {
+      "0": 52,
+      "1": 48,
+      "2": 28,
+      "3": 47
+    },
+    "units_with_zero_score": 3,
+    "value_types": {
+      "str": 175
+    }
+  },
+  "top_k": 3,
+  "unit_tokens": 512
+}

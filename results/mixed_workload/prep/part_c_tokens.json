@@ -1,0 +1,76 @@
+{
+ "control_part_b": {
+  "0": {
+   "mean_prompt_tokens": 155.7,
+   "prompts": 586
+  },
+  "1": {
+   "mean_prompt_tokens": 434.4,
+   "prompts": 586
+  },
+  "2": {
+   "mean_prompt_tokens": 1477.1,
+   "prompts": 586
+  },
+  "3": {
+   "mean_prompt_tokens": 483.2,
+   "prompts": 586
+  },
+  "4": {
+   "mean_prompt_tokens": 1726.2,
+   "prompts": 586
+  },
+  "5": {
+   "mean_prompt_tokens": 459.7,
+   "prompts": 586
+  },
+  "6": {
+   "mean_prompt_tokens": 1624.0,
+   "prompts": 586
+  }
+ },
+ "ds1000_n_7b": {
+  "0": {
+   "mean_prompt_tokens": 393.3,
+   "prompts": 1000
+  },
+  "1": {
+   "mean_prompt_tokens": 713.8,
+   "prompts": 1000
+  },
+  "2": {
+   "mean_prompt_tokens": 1877.0,
+   "prompts": 1000
+  },
+  "3": {
+   "mean_prompt_tokens": 775.8,
+   "prompts": 1000
+  },
+  "4": {
+   "mean_prompt_tokens": 2241.9,
+   "prompts": 1000
+  },
+  "5": {
+   "mean_prompt_tokens": 743.9,
+   "prompts": 1000
+  },
+  "6": {
+   "mean_prompt_tokens": 2075.3,
+   "prompts": 1000
+  }
+ },
+ "version_pinned_u_7b": {
+  "A0": {
+   "mean_prompt_tokens": 179.2,
+   "prompts": 184
+  },
+  "D": {
+   "mean_prompt_tokens": 933.4,
+   "prompts": 184
+  },
+  "P": {
+   "mean_prompt_tokens": 931.8,
+   "prompts": 184
+  }
+ }
+}

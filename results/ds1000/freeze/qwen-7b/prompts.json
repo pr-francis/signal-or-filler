@@ -1,0 +1,138 @@
+{
+  "cells": 14026,
+  "conditions": {
+    "A0": {
+      "own_prompt": 1000,
+      "problems": 1000,
+      "prompt_shared_with": {},
+      "with_units": 0
+    },
+    "GD": {
+      "own_prompt": 513,
+      "problems": 513,
+      "prompt_shared_with": {},
+      "with_units": 513
+    },
+    "GP": {
+      "own_prompt": 513,
+      "problems": 513,
+      "prompt_shared_with": {},
+      "with_units": 513
+    },
+    "P1": {
+      "own_prompt": 888,
+      "problems": 1000,
+      "prompt_shared_with": {
+        "A0": 112
+      },
+      "with_units": 888
+    },
+    "P2": {
+      "own_prompt": 888,
+      "problems": 1000,
+      "prompt_shared_with": {
+        "A0": 112
+      },
+      "with_units": 888
+    },
+    "P3": {
+      "own_prompt": 1000,
+      "problems": 1000,
+      "prompt_shared_with": {},
+      "with_units": 1000
+    },
+    "P4": {
+      "own_prompt": 1000,
+      "problems": 1000,
+      "prompt_shared_with": {},
+      "with_units": 1000
+    },
+    "P5": {
+      "own_prompt": 1000,
+      "problems": 1000,
+      "prompt_shared_with": {},
+      "with_units": 1000
+    },
+    "P6": {
+      "own_prompt": 1000,
+      "problems": 1000,
+      "prompt_shared_with": {},
+      "with_units": 1000
+    },
+    "R1": {
+      "own_prompt": 888,
+      "problems": 1000,
+      "prompt_shared_with": {
+        "A0": 112
+      },
+      "with_units": 888
+    },
+    "R2": {
+      "own_prompt": 888,
+      "problems": 1000,
+      "prompt_shared_with": {
+        "A0": 112
+      },
+      "with_units": 888
+    },
+    "R3": {
+      "own_prompt": 1000,
+      "problems": 1000,
+      "prompt_shared_with": {},
+      "with_units": 1000
+    },
+    "R4": {
+      "own_prompt": 1000,
+      "problems": 1000,
+      "prompt_shared_with": {},
+      "with_units": 1000
+    },
+    "R5": {
+      "own_prompt": 1000,
+      "problems": 1000,
+      "prompt_shared_with": {},
+      "with_units": 1000
+    },
+    "R6": {
+      "own_prompt": 1000,
+      "problems": 1000,
+      "prompt_shared_with": {},
+      "with_units": 1000
+    }
+  },
+  "conditions_file_sha256": "0de694ca8df4fda5b4bcd83e1a25a58d7267c92fb67203dadc8ba85b6877d569",
+  "decode_hash": "f6631cf60694e652bcc73d11529dee93e8eded84a1be22c03ea951b6574c0650",
+  "inputs_sha256": {
+    "bound.jsonl": "424485b8e9be48cf8c73aa68b9bbd91e720c1c8c44f6c0b958af57b434b5bf18",
+    "placebo.jsonl": "ac7074dde071610b6399fe85ff74cfb652c14ac6d68138dc49864ac793cf6dda",
+    "retrieval_v2.jsonl": "6d24744f5350a107400c9daf75359bdce072ad392ff7a168d19dd49c5f84767d"
+  },
+  "model": "qwen-7b",
+  "model_id": "qwen2.5-coder-7b-instruct-awq@selfhost-vllm-colab-t4",
+  "prompt_file": {
+    "rows": 13546,
+    "sha256": "454066bf1c8e20dfdba65409aa9b121793301df2e47ddaf2f3cdcdbaeb9e2169"
+  },
+  "prompt_tokens": {
+    "max": 5656,
+    "median": 1195,
+    "total": 18416283
+  },
+  "provider_version": "vllm-0.15.1/Qwen/Qwen2.5-Coder-7B-Instruct-AWQ@8e8ed243bbe6",
+  "require": {
+    "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+    "engine": "vllm==0.15.1",
+    "load": {
+      "dtype": "half",
+      "gpu_memory_utilization": 0.82,
+      "max_model_len": 8192,
+      "num_gpu_blocks_override": 5539,
+      "quantization": "awq",
+      "seed": 0
+    },
+    "model": "Qwen/Qwen2.5-Coder-7B-Instruct-AWQ",
+    "revision": "8e8ed243bbe6f9a5aff549a0924562fc719b2b8a",
+    "tokenizer": "Qwen/Qwen2.5-Coder-7B-Instruct-AWQ",
+    "tokenizer_revision": "8e8ed243bbe6f9a5aff549a0924562fc719b2b8a"
+  }
+}

@@ -1,0 +1,113 @@
+{
+ "batches": 9,
+ "batches_per_piece": 8,
+ "canary": {
+  "batches": [
+   {
+    "batch": 0,
+    "keys_sha256": "c35c8d6b49342e0ca672d968a863c638a48ddc4a5de3b36a7da17b92d1b3f9c7",
+    "rows": 16
+   }
+  ],
+  "file": "pieces/canary.jsonl",
+  "id": "canary",
+  "rows": 16,
+  "sha256": "ada4c8535f8a04e3781f702db7d0185b7c786ab7b78a41ca5316d7487ebb77ab"
+ },
+ "format": "adaptcode-pieces-v1",
+ "label": "U-qwen-7b",
+ "pieces": [
+  {
+   "batches": [
+    {
+     "batch": 0,
+     "keys_sha256": "66a961b3c9d3ace51f4e13de55ed77966a78391f3a9ec79baf0226acf5b61af0",
+     "rows": 64
+    },
+    {
+     "batch": 1,
+     "keys_sha256": "495b5b3a19307989013ae47188154876669ed1d248a529c4bca9b658ba704a77",
+     "rows": 64
+    },
+    {
+     "batch": 2,
+     "keys_sha256": "d9ff6b2cac8c721962e9ec344911d80ce73958163761ebcb0813df937c2c468d",
+     "rows": 64
+    },
+    {
+     "batch": 3,
+     "keys_sha256": "a053f793f4d2921f1100037b8245fca94a805621d7c10627ee3e02a43c4280f3",
+     "rows": 64
+    },
+    {
+     "batch": 4,
+     "keys_sha256": "326f197ac6467b650cd60584af26d4cee1828e66fa5d98cc8b96198821a00b68",
+     "rows": 64
+    },
+    {
+     "batch": 5,
+     "keys_sha256": "22e7640aaafe7de835b974d05ad23ac13e5f106944152bfd18b720cbe8c2e11e",
+     "rows": 64
+    },
+    {
+     "batch": 6,
+     "keys_sha256": "086b282a440570d07d601ac05553546e32cb677eebcb60b97164bfc485caff7c",
+     "rows": 64
+    },
+    {
+     "batch": 7,
+     "keys_sha256": "3f8958d21e723768d8b54f2d75c7ae4ee9e676de2fed3669091bfbc70be7f161",
+     "rows": 64
+    }
+   ],
+   "file": "pieces/p001.jsonl",
+   "id": "p001",
+   "rows": 512,
+   "sha256": "969afa995124c5cb58547089f58a7dd92f1337ef50598bbf751835bb41b10a57"
+  },
+  {
+   "batches": [
+    {
+     "batch": 8,
+     "keys_sha256": "093302d12ada6446e54ff90bbb357994c0a13554d9fa69a5b813124a559c4a27",
+     "rows": 40
+    }
+   ],
+   "file": "pieces/p002.jsonl",
+   "id": "p002",
+   "rows": 40,
+   "sha256": "fd2dc9bd3aa57fc1f3652cfa63f0662ccbc557486ee037439c87473370ce0d0d"
+  }
+ ],
+ "pin": {
+  "batch_size": 64,
+  "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+  "engine": "vllm==0.15.1",
+  "env": {
+   "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+   "CUDA_VISIBLE_DEVICES": "0",
+   "VLLM_WORKER_MULTIPROC_METHOD": "spawn"
+  },
+  "gpu": "Tesla T4",
+  "load": {
+   "dtype": "half",
+   "gpu_memory_utilization": 0.82,
+   "max_model_len": 8192,
+   "num_gpu_blocks_override": 5539,
+   "quantization": "awq",
+   "seed": 0
+  },
+  "model": "Qwen/Qwen2.5-Coder-7B-Instruct-AWQ",
+  "provider_version": "vllm-0.15.1/Qwen/Qwen2.5-Coder-7B-Instruct-AWQ@8e8ed243bbe6",
+  "revision": "8e8ed243bbe6f9a5aff549a0924562fc719b2b8a",
+  "runner_sha256": "ae7d7b07c9412bca3c5d3c8c486c92624c671e878b773efdcb01ae27f562d0f0",
+  "tokenizer": "Qwen/Qwen2.5-Coder-7B-Instruct-AWQ",
+  "tokenizer_revision": "8e8ed243bbe6f9a5aff549a0924562fc719b2b8a"
+ },
+ "pin_sha256": "1500aaa5735ac7da5a1e95a974ebeb8bc1fa0c748cec3e5f27995d4a50a7b10e",
+ "prompt_file": {
+  "bytes": 2133002,
+  "rows": 552,
+  "sha256": "7e3c6d4867011f4d54034b93c44f014647ee7447b78777347484a2e3786fa7a7"
+ }
+}

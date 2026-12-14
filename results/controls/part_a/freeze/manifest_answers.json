@@ -1,0 +1,244 @@
+{
+ "batches": 32,
+ "batches_per_piece": 8,
+ "canary": {
+  "batches": [
+   {
+    "batch": 0,
+    "keys_sha256": "c35c8d6b49342e0ca672d968a863c638a48ddc4a5de3b36a7da17b92d1b3f9c7",
+    "rows": 16
+   }
+  ],
+  "file": "pieces/canary.jsonl",
+  "id": "canary",
+  "rows": 16,
+  "sha256": "ada4c8535f8a04e3781f702db7d0185b7c786ab7b78a41ca5316d7487ebb77ab"
+ },
+ "format": "adaptcode-pieces-v1",
+ "label": "W-A-qwen-7b",
+ "pieces": [
+  {
+   "batches": [
+    {
+     "batch": 0,
+     "keys_sha256": "abadd210aa965b64c9e469d633d177719aea7ca279b67c0a1a62e169fbb437fc",
+     "rows": 64
+    },
+    {
+     "batch": 1,
+     "keys_sha256": "c1c726de795874846dd54916f953a0117c8bbf4f83865d1261aed49fb3f8290d",
+     "rows": 64
+    },
+    {
+     "batch": 2,
+     "keys_sha256": "cb1a56a8d4b3f04440c99b96cb58d9458e21605b03241450886deb96b59401bf",
+     "rows": 64
+    },
+    {
+     "batch": 3,
+     "keys_sha256": "05ff4608be1cf4822fb22961cacfcb564e2215d6a8e36b0b9eedbb1048c75db5",
+     "rows": 64
+    },
+    {
+     "batch": 4,
+     "keys_sha256": "884f400d167ef5be10a94cb4675966cdcb3fe4d4f646444d93c8e29e89adba61",
+     "rows": 64
+    },
+    {
+     "batch": 5,
+     "keys_sha256": "89bb96fc367266fad830ce106069a3f76f6e0d71207194c296ee17cfd9d51a5c",
+     "rows": 64
+    },
+    {
+     "batch": 6,
+     "keys_sha256": "c9944bb44d3432c4eeaa2bd156b92d2a6d76c170cf69fc13fca7c546df260f56",
+     "rows": 64
+    },
+    {
+     "batch": 7,
+     "keys_sha256": "6e3b6165dde21c1e03d7a33437e93a0f9f11ed10bc79d0ea0abe3c3f23e87f5e",
+     "rows": 64
+    }
+   ],
+   "file": "pieces/p001.jsonl",
+   "id": "p001",
+   "rows": 512,
+   "sha256": "1a3a5736f8e7ae542c598ddb924c4745ac6e5cfaf5ee4639148ce40fd58db0ad"
+  },
+  {
+   "batches": [
+    {
+     "batch": 8,
+     "keys_sha256": "71d16fee77c7ebffd290dabae4cf2e4a6f31b907f7b9fbf6af3d897d419a5c42",
+     "rows": 64
+    },
+    {
+     "batch": 9,
+     "keys_sha256": "bcf29add4606dc466c999c9f93d434c8ba06ca355b1fea4155e80b6ba578aac7",
+     "rows": 64
+    },
+    {
+     "batch": 10,
+     "keys_sha256": "88516e1b893dd34a4b2c247b3cb5e88b4ea4c9bf541f99fd3608bf896bfa8b66",
+     "rows": 64
+    },
+    {
+     "batch": 11,
+     "keys_sha256": "42f57b20be202d4da0ae87dbc109855cad01ad4d97589ef160d0593fb204757f",
+     "rows": 64
+    },
+    {
+     "batch": 12,
+     "keys_sha256": "e361e7c16a6af8149e57d27ac634fa67893768324883abcad51f068c8970176d",
+     "rows": 64
+    },
+    {
+     "batch": 13,
+     "keys_sha256": "5b7082154deab93acc2d7d72176f990428551eecefaf2937f6cf77d007cfbaa5",
+     "rows": 64
+    },
+    {
+     "batch": 14,
+     "keys_sha256": "69a3bf3849b4d4be7292da5a2abb15dfb7a60a9da7ae140afcaa7d469677d7a3",
+     "rows": 64
+    },
+    {
+     "batch": 15,
+     "keys_sha256": "40d89c8ed32af9a3e3e9a0d7562304aa440f063ff637755742c2f64a6fb21815",
+     "rows": 64
+    }
+   ],
+   "file": "pieces/p002.jsonl",
+   "id": "p002",
+   "rows": 512,
+   "sha256": "9426fda47c2538ea82a96b01e197ba7d3b86f0014aaaabfed716687065f8f242"
+  },
+  {
+   "batches": [
+    {
+     "batch": 16,
+     "keys_sha256": "06df0c3fea03bcf2363820747be5e612e657e4fe523b68ce40d71040d5d5dbd3",
+     "rows": 64
+    },
+    {
+     "batch": 17,
+     "keys_sha256": "fac1d9a4fe4c4a822b49feb88f3967c101aacd90f046068f7ddf0edc10fcc42f",
+     "rows": 64
+    },
+    {
+     "batch": 18,
+     "keys_sha256": "a2fe995d7ec71a5b4a7a0828c9c1e47ff5d250a2890b0cafe352811e19ab48d5",
+     "rows": 64
+    },
+    {
+     "batch": 19,
+     "keys_sha256": "46d6d8f36d1f29ad42ad5503ab9629efcd557ed52230fbd130cfc252bbb57aba",
+     "rows": 64
+    },
+    {
+     "batch": 20,
+     "keys_sha256": "7452743b58abe7f82a11cd6b155eb35a1a1316ba1197e17c87b556c1baf3fa94",
+     "rows": 64
+    },
+    {
+     "batch": 21,
+     "keys_sha256": "fa7cc140710a51fd5c5852ebc2609dc9ef583f6e14c4d305b181e22e8adfe3a0",
+     "rows": 64
+    },
+    {
+     "batch": 22,
+     "keys_sha256": "2069d00cec0aaa52a14057e9bcc4e4196dd95408d04b13011d2cef2e6a91ed29",
+     "rows": 64
+    },
+    {
+     "batch": 23,
+     "keys_sha256": "208ca0c2fa525b88a9dc28fe0427a5b16ce0c1506eff13f69dfbaafa99f04ded",
+     "rows": 64
+    }
+   ],
+   "file": "pieces/p003.jsonl",
+   "id": "p003",
+   "rows": 512,
+   "sha256": "5c09a75637da81b0145ac034a50be150322c58f816b8cd621788d104146d9bad"
+  },
+  {
+   "batches": [
+    {
+     "batch": 24,
+     "keys_sha256": "f76e8f30b04a43311347bd4cd9c39d41448fad8a50b5e46296b1228480a2275b",
+     "rows": 64
+    },
+    {
+     "batch": 25,
+     "keys_sha256": "0d9f36d8555a3d74eef9770bc864324f73ee49348e1d8a9133bfdd40116f235f",
+     "rows": 64
+    },
+    {
+     "batch": 26,
+     "keys_sha256": "f17673914636320bd852b20e07dfeb41a619d2ba159ce934da973c0250e5bcd8",
+     "rows": 64
+    },
+    {
+     "batch": 27,
+     "keys_sha256": "db0bd0080a46bcb6320b039c4886b33642433bc9529d6278847eb52c14a138f0",
+     "rows": 64
+    },
+    {
+     "batch": 28,
+     "keys_sha256": "701f913e19ddeb5c52ed886cae4d00b1a99dd4ccaadec0b1782b7688a0419742",
+     "rows": 64
+    },
+    {
+     "batch": 29,
+     "keys_sha256": "5ccee55e474b220130a0b0b4511d8cd7b21c9a5660589a46ef2ae47698800924",
+     "rows": 64
+    },
+    {
+     "batch": 30,
+     "keys_sha256": "2fa771fa89cac79edc4114ed6a9976b724937b2f97d1ea185b33d9d38fa25968",
+     "rows": 64
+    },
+    {
+     "batch": 31,
+     "keys_sha256": "de57879942cd8368da7361e5200aa26b30ed1a33f3c306ace6742ec352092ba4",
+     "rows": 8
+    }
+   ],
+   "file": "pieces/p004.jsonl",
+   "id": "p004",
+   "rows": 456,
+   "sha256": "51ad1fd6bcb0430ab4301bc43dde26094bddf31c7867c8b06995a86221992f37"
+  }
+ ],
+ "pin": {
+  "batch_size": 64,
+  "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+  "engine": "vllm==0.15.1",
+  "env": {
+   "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+   "CUDA_VISIBLE_DEVICES": "0",
+   "VLLM_WORKER_MULTIPROC_METHOD": "spawn"
+  },
+  "gpu": "Tesla T4",
+  "load": {
+   "dtype": "half",
+   "gpu_memory_utilization": 0.82,
+   "max_model_len": 8192,
+   "num_gpu_blocks_override": 5539,
+   "quantization": "awq",
+   "seed": 0
+  },
+  "model": "Qwen/Qwen2.5-Coder-7B-Instruct-AWQ",
+  "provider_version": "vllm-0.15.1/Qwen/Qwen2.5-Coder-7B-Instruct-AWQ@8e8ed243bbe6",
+  "revision": "8e8ed243bbe6f9a5aff549a0924562fc719b2b8a",
+  "runner_sha256": "ae7d7b07c9412bca3c5d3c8c486c92624c671e878b773efdcb01ae27f562d0f0",
+  "tokenizer": "Qwen/Qwen2.5-Coder-7B-Instruct-AWQ",
+  "tokenizer_revision": "8e8ed243bbe6f9a5aff549a0924562fc719b2b8a"
+ },
+ "pin_sha256": "1500aaa5735ac7da5a1e95a974ebeb8bc1fa0c748cec3e5f27995d4a50a7b10e",
+ "prompt_file": {
+  "bytes": 21841605,
+  "rows": 1992,
+  "sha256": "5cdc5d0a6a45dc8e638563df68d4493d7020d1d4b764d62c7fbff453bc1f3b08"
+ }
+}
